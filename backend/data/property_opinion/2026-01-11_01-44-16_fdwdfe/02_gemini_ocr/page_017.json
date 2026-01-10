@@ -1,0 +1,38 @@
+{
+  "page": 17,
+  "doc_type": "Property Tax Receipt",
+  "text_english": "BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT\n2025-2026\nApplication No:\nWard No & Name as declared\nSAS Base Application No:\nPayment Location:\nPROPERTY TAX RECEIPT (M.A.R. 31A Rule 73)\nReceipt No:\nDate:\nResidential zone classification declared by tax payer\nNon Residential zone classification declared by tax payer\nOwner's Name:\nProperty Address:\nMode of payment\nPayment Details:\nPayment Transaction Number:\nOld PID No/ Khatha / Survey No:\nTax Paid Year\nProperty Tax\nCesses\nTotal Tax\nRebate Availed\nPenalty\nInterest\nSWM Cess & User Fee\nNet Tax to be Paid\nAdvance Tax\nBalance Tax Paid\nExcess amount to be adjusted\nAmount in Words: Rupees Seven Hundred And Five only\nPlease Note: This payment is accepted subject to verification of accounts. If payment instrument is dishonored, then action as per Negotiable Instruments Act will be initiated.\nFurther this payment is accepted subject to verification of the property by the BBMP. If the above declaration made under SAS is found to be false action as per BBMP Act 2020\nwill be initiated. If the tax-reassessed is more than 5% than the tax remitted under self-declaration, the evaded tax shall be payable together with a penalty equal to the tax\npayable along with interest for the difference amount payable calculated @ 9% p.a. (Note: interest @ 9% p.a. shall be applicable from the AY 2021-22 on wards).\nTerms and conditions: This computation of property tax caping the increase to 20%-25% is subject to verfication of property and verification of previous property tax returns\nfiled. The tax payer is liable to pay the balance property tax as per rules in all cases of discrepancies.\nThis is a computer generated receipt and does not require a seal and signature.",
+  "text_kannada": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆ\nಅರ್ಜಿ ಸಂಖ್ಯೆ\nಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು\nಎಸ್.ಎ.ಎಸ್. ಮೂಲ ಅರ್ಜಿ ಸಂಖ್ಯೆ\nಪಾವತಿಸಿದ ಸ್ಥಳ :\nಆಸ್ತಿ ತೆರಿಗೆ ರಸೀತಿ (ಎಂ.ಎ.ಆರ್. 31ಎ ನಿಯಮ 73)\nರಸೀತಿ ಸಂಖ್ಯೆ\nದಿನಾಂಕ:\nವಸತಿ ವಲಯ ವರ್ಗೀಕರಣ\nವಸತಿಯೇತರ ವಲಯ ವರ್ಗೀಕರಣ\nಮಾಲೀಕರ ಹೆಸರು :\nಸ್ವತ್ತಿನ ವಿಳಾಸ :\nಪಾವತಿ ವಿಧಾನ\nಪಾವತಿ ವಿವರ\nಪಾವತಿ ವ್ಯವಹಾರ ಸಂಖ್ಯೆ:\nಖಾತಾ/ಸಮೀಕ್ಷೆ ಸಂಖ್ಯೆ:\nತೆರಿಗೆ ಪಾವತಿ ವರ್ಷ\nಆಸ್ತಿ ತೆರಿಗೆ\nಉಪಕರಗಳು\nಒಟ್ಟು ತೆರಿಗೆ\nರಿಯಾಯಿತಿ ಪಡೆದಿರುವ\nದಂಡ\nಬಡ್ಡಿ\nಘನತ್ಯಾಜ್ಯ ಉಪಕರ ಮತ್ತು ಬಳಕೆದಾರ ಶುಲ್ಕ\nಪಾವತಿಸಬೇಕಾದ ನಿವ್ವಳ ತೆರಿಗೆ ಮೊತ್ತ\nಮುಂಗಡ ತೆರಿಗೆ\nಪಾವತಿಸಲಾದ ಬಾಕಿ ತೆರಿಗೆ ಮೊತ್ತ\nಹೊಂದಾಣಿಕೆ ಮಾಡಬೇಕಾದ ಮೊತ್ತ",
+  "names": [
+    "R. KRISHNA"
+  ],
+  "dates": [
+    "07-04-2025",
+    "2025-2026"
+  ],
+  "amounts": [
+    "705.00",
+    "288.00",
+    "74.88",
+    "362.88",
+    "18.14",
+    "0.00",
+    "0.00",
+    "360.00",
+    "0.00"
+  ],
+  "survey_numbers": [
+    "55-821-85"
+  ],
+  "addresses": [
+    "85 5TH CROSS KUMARSWAMY LAYOUT\n2ND STAGE GOVINAYAKANA HALLI SY\nNO 50,,",
+    "182-Padmanabhanagar"
+  ],
+  "key_data": {
+    "application_number": "1300062037",
+    "receipt_number": "25261080800",
+    "date": "07-04-2025",
+    "total_tax": "362.88",
+    "net_tax_to_be_paid": "705.00"
+  }
+}

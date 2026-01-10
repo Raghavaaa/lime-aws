@@ -1,0 +1,1260 @@
+
+=== Page 1 ===
+Document: property document
+Amounts: 55.74, 600
+Survey: S-73, S-86, S-84
+
+Kannada:
+ಜಿಲ್ಲೆ: ಬೆಂಗಳೂರು ನಗರ
+ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ
+ನಗರ: ಬಿ.ಬಿ.ಎಂ.ಪಿ
+ನಮೂನೆ - ಎ (ನಿಯಮ - 11)
+ಯುಎಲ್‌ಪಿಐಎನ್:
+ಖಚಿತ ಸ್ಥಳ ಸಂಕೇತ: 2096774
+ಸ್ಕೃತ್ತಿನ ಹಳೆ ಪಿ.ಐ.ಡಿ ಸಂಖ್ಯೆ
+ಸ್ವತ್ತಿನ ತರಹ, ಖಾಸಗಿ
+ಸ್ವತ್ತಿನ ವರ್ಗೀಕರಣ: ನಮೂನೆ - ಎ ವಹಿ
+ಸ್ಕೃತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ.ಡಿ ಸಂಖ್ಯೆ,
+ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು
+ಹೊಸ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು
+1558574285
+NA
+182 - ಪದ್ಮನಾಭನಗರ
+ಸ್ವತ್ತಿನ ಪ್ರಕಾರ
+ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ
+ಖಾಲಿ ನಿವೇಶನ
+ಸ್ವತ್ತಿನ ಸಂಖ್ಯೆ
+85
+NA ಮತ್ತು NA
+ನಿವೇಶನದ ಆಳತೆ(ಆಡಿ./ಮೀ.)
+ಕಟ್ಟಡದ ಪ್ರಿಂತ್ ಏರಿಯ (ಚ.ಮೀ)/(ಚ.ಅ)
+ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ(ಚ.ಮೀ.)/(ಚ.ಅ)
+55.74 / 600
+NA
+ಪೂರ್ವ-ಪಶ್ಚಿಮ X ಉತ್ತರ-ದಕ್ಷಿಣ
+20 X 30 / 6.1 X 9.14
+ಸ್ವತ್ತಿನ ವಿಳಾಸ
+5th Cross
+Road, Kumaraswamy Layout
+II Stage, 5th Cross Road, 5TH
+CROSS KUMARASWAMY
+LAYOUT 2ND
+STAGE, TEMPLE, 560078
+ಸ್ವತ್ತಿನ ವಿವರಗಳು (ಅಪಾರ್ಟೆಂಟ್ / ಬಹು ಮಾಲೀಕತ್ವದ ಕಟ್ಟಡಗಳಿಗೆ ಮಾತ್ರ)
+ಅವಿಭಜಿತ
+ಮಹಡಿ ಸಂಖ್ಯೆ/ಬ್ಯಾಕ್
+ಕಾರ್ಪೆಟ್
+ಸೂಪರ್ ಬಿಲಪ್
+ಅಡಿಷನಲ್‌ ಬಿಲ್ಡಪ್
+ನಿವೇಶನದ
+ಹೆಸರು
+ವಿస్త్రిణF
+ಏರಿಯಾ(ಚ.ಮೀ.)/
+ಏರಿಯಾ(ಚ.ಮೀ.)/(
+ಅವಿಭಜಿತ ನಿವೇಶನ ಪಾರ್ಕಿಂಗ್ ಪಾರ್ಕಿಂಗ್
+ಸಂಖ್ಯೆ
+ಫ್ರಾಟ್ ಸಂಖ್ಯೆ
+ಲಭ್ಯತೆ/ಯೂನಿಟ್ಸ್/ಏರಿಯ ಅನುಭೋಗ
+(..)/(5.
+೫.ಅಡಿ)
+೫.ಅಡಿ)
+ಅಳತೆ
+NA/NA/NA
+NA
+ಸ್ವತ್ತಿನ ವಿವರಗಳು (ಕಟ್ಟಡಗೆ ಮಾತ್ರ)
+ಮಹಡಿ ಸಂಖ್ಯೆ
+ವಿಸ್ತೀರ್ಣ(ಚ.ಮೀ)/( ತರಹೆ
+ಅನುಭೋಗ
+ಮೇಲ್ಮಾವಣೆ ತರಹೆ
+ನೆಲದ ವಿಧ
+ಬಳಸಿರುವ ಮರ
+ನಿರ್ಮಾಣದ
+ವರ್ಷ
+೫.ಅಡಿ)
+ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ
+ಚಕ್ಕುಬಂದಿ – ಪೂರ್ವ
+ಚಕ್ಕುಬಂದಿ – ಪಶ್ಚಿಮ
+ಚಕ್ಕುಬಂದಿ - ದಕ್ಷಿಣ
+S-73
+S-86
+S-84
+ROAD
+ಸ್ವಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು
+ಹಕ್ಕು ಬದಲಾವಣೆ ಕಡತದ ಸಂಖ್ಯೆ
+ಸ್ವತ್ತಿನ ಭಾವಚಿತ್ರ
+
+English:
+District: Bangalore City
+City: B.B.M.P
+ULPIN:
+Location Plus Code: 2096774
+Old PID No.
+Property Type, Private
+Property Classification: Form - A Vahi
+New EPID No.
+1558574285
+Form - A (Rule - 11)
+New Ward No. and Name
+NA
+182 - Padmanabhanagar
+Property Type
+Longitude and Latitude
+Property Number
+Vacant Site
+85
+NA, NA
+Depth of plot (ft/mt)
+Plot Area (Sq.mt)/(Sq.ft)
+Building Print Area (Sq.mt)/(Sq.ft)
+East-West X North-South
+20 X 30 / 6.1 X 9.14
+55.74 / 600
+NA
+5th Cross
+Property Address
+Road, Kumaraswamy Layout
+II Stage, 5th Cross Road, 5TH
+CROSS KUMARASWAMY
+LAYOUT 2ND
+STAGE, TEMPLE, 560078
+Property Details (Apartment / Multi-Ownership Buildings Only)
+Undivided
+Site Number
+Floor Number/ Flat
+Back
+Number
+Flat Number
+Carpet
+Area
+Additional Build Up Super Build Up
+Area (Sq.mt)/(Sq. Area (Sq.mt)/
+Ft)
+Sq. Ft)
+Undivided Site Parking Parking
+Area
+Availability/Units/Area
+Enjoyment
+NA/NA/NA
+NA
+Property Details (Building Only)
+Floor Number
+Area (Sq.mt)/
+Sq.Ft)
+Type
+Enjoyment
+Superstructure
+Type
+Type of Land
+Wood Used
+Year of Construction
+Boundaries – North
+Boundaries – East
+Boundaries – West
+Boundaries - South
+S-73
+S-86
+S-84
+ROAD
+Supporting Documents for Acquisition
+Number of Right Change File
+Property Picture
+
+=== Page 2 ===
+Document: type
+Names: ಪದ್ಮಾವತಿ, ಕೃಷ್ಣ ಆರ್, B RUDRESH, ಪದ್ಮನಾಭನಗರ
+Dates: OCT-24, 12-JUL-23, 08-FEB-06, 30-MAR-25, 2025-26, 07/04/2025, 07/05/2025
+Amounts: 74.88, 625
+
+Kannada:
+OCT-24, 803162/B/D/2023/021513,
+: 12-JUL-23,, & : BDA-1-09830-
+2005-06, ຫມ່ : 08-FEB-06, BDA-1-09830-
+2005-06 ຫມ່ : 1, ໖ : 30-MAR-25,
+DEED UPLOADED,
+:: BOOK NO-A-90
+PAGE NO-72, ໖ : 08-FEB-06, BOOK
+PAGE UPLOADED, ແມ່ : BOOK NO-A-90
+PAGE NO-72, ໖໖: 08-FEB-06, FAMILY
+TREE UPLOADED, ជាដ : BOOK NO-A-90
+PAGE NO-72, ជ : 08-FEB-06, DEATH
+CERTIFICATE UPLOADED, : BOOK NO-
+A-90 PAGE NO-72,
+2 ໖: 08-FEB-06, DEED
+UPLOADED, ໖ : BOOK NO-A-90 PAGE
+NO-72, ໖ : 08-FEB-06, NO EC
+UPLOADED (UPLOADED BOOK PAGE),
+: BOOK NO-A-90 PAGE NO-72, ม :
+08-FEB-06
+ಕ್ರ. ಸಂ.
+ಪದ್ಮಾವತಿ
+ಮಾಲೀಕರ ಹೆಸರು
+ಮಾಲೀಕರ ವಿವರಗಳು
+ತಂದೆ/ ತಾಯಿ/ ಗಂಡ/ ಹೆಂಡತಿ/
+ಪ್ರತಿನಿಧಿ
+W/O: ಕೃಷ್ಣ ಆರ್
+ಮಾಲೀಕರ ಗುರುತಿನ
+ದಾಖಲೆ
+ಆಧಾರ್
+XXXXXXXX4230
+ಆಧಾರ್ ಸಂಖ್ಯೆ
+ನಂ 20,ಎ ಎಮ್
+ರೋಡ್, ಕಲಾಸಿಪಾಳ್ಯಂ,ಬೆಂಗಳೂರು
+ಉತ್ತರ, ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ,
+:XXXXXXXX4230,560002
+ಗ್ರಾಮ / ನಗರ ಮಾಪನ
+ಸರ್ವೇ ನಂಬರ್ / ಸಿ.ಟಿ.ಎಸ್ ಸಂ
+ಋಣಗಳು
+ಹಕ್ಕುಗಳು
+ಆಸ್ತಿ ತೆರಿಗೆ ವಿವರಗಳು
+ಅಂತಿಮ ಆಸ್ತಿ ತೆರಿಗೆ
+ಸಂದಾಯವಾದ ನಿರ್ಧಾರಣೆ
+ಎಸ್.ಎ.ಎಸ್ ಅರ್ಜಿ ಸಂಖ್ಯೆ
+ಬ್ಯಾಂಕಿನ ಹೆಸರು /
+ಪಾವತಿಸಿರುವ ವಿವರಗಳು
+ತೆರಿಗೆ ಸಂದಾಯದ ದಿನಾಂಕ
+ಆಸ್ತಿ, ತೆರಿಗೆ ಮೊತ್ತ
+ಉಪಕರದ ಮೊತ್ತ
+ವರ್ಷ
+2025-26
+ನಮೂನೆ ವಿತರಿಸಿದ ದಿನಾಂಕ
+1300062037
+ನಮೂನೆ ಶುಲ್ಕ
+07/05/2025 11:05:40
+625
+ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ
+Online
+ಚಲನ್ ಸಂಖ್ಯೆ /
+ವಹಿವಾಟಿನ ಸಂಖ್ಯೆ
+070525947854
+2 of 3
+07/04/2025
+00:00:00
+ನಮೂನೆ ವಿತರಿಸಿದವರು
+Online
+288
+74.88
+ನಮೂನೆ ವಿತರಿಸಿದ ಸ್ಥಳ
+໖.໖..
+B RUDRESH
+ಸಹಾಯಕ ಕಂದಾಯ ಅಧಿಕಾರಿ
+ಪದ್ಮನಾಭನಗರ
+ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ
+
+English:
+...
+
+=== Page 3 ===
+Document: property document
+Names: ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆ, R. Krishna, N. Ramaiah
+Dates: Wednesday, 8 February, 2006, 08/02/2006
+Amounts: 39,346.00, 0.00
+Survey: 50, 85, 84
+
+Kannada:
+ಪ್ರಮಾಣಪತ್ರದ ಸಂಖ್ಯೆ : 667
+ಕರ್ನಾಟಕ ಸರ್ಕಾರ
+ನಮೂನೆ 15
+ಪ್ರಪತ್ರ ಸಂಖ್ಯೆ 15 (148ನೇ ನಿಯಮ)
+ಅರ್ಜಿ ಸಂಖ್ಯೆ : 676
+ಕೆಳಗೆ ತಿಳಿಸಿದ ಆಸ್ತಿಯ ಸಂಬಂಧದಲ್ಲಿ ಋಣಭಾರಗಳು ಏನಾದರೂ ಇದ್ದರೆ, ಮತ್ತು ನೋಂದಣಿಯಾದ ಕ್ರಮಗಳ ವಿವರಣೆಗಳ ಬಗ್ಗೆ ಒಂದು ಪ್ರಮಾಣಪತ್ರಕ್ಕಾಗಿ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಲಾಗಿದೆ.(ಅರ್ಜಿಯಲ್ಲಿ ಹೇಳಿದಂತೆ ತಿಳಿಸಬೇಕು ಮತ್ತು ವಿವರಿಸಬೇಕು)
+ಮೇಲೆ ತಿಳಿಸಿದ ಆಸ್ತಿಯ ವಿವರಗಳನ್ನು 08/02/2006 ರಿಂದ 08/02/2006 ರವರೆಗೆ 1 ರಲ್ಲಿ ಸೂಚಿಯಲ್ಲಿರುವುದನ್ನು ಶೋಧನೆ ನಡೆಸಲಾಯಿತು ಮತ್ತು ಈ ಶೋಧನೆಯಿಂದ ಕೆಳಗೆ ತೋರಿಸಿದ ಕ್ರಮಗಳು ಹಾಗೂ ಋಣಭಾರಗಳು ಕಂಡುಬಂದುವೆಂಬುದನ್ನು ಈ ಮೂಲಕ
+ಪ್ರಮಾಣೀಕರಿಸುತ್ತೇನೆ.
+ಕ್ರಮಾಂಕ
+(1)
+(ಎ) ಆಸ್ತಿಯ ವಿವರ
+ನಿರ್ವಹಣಾ
+ಜಾರಿಯ ದಿನಾಂಕ
+(ಬಿ) ದಸ್ತಾವೇಜಿನ
+ಸ್ವರೂಪ ಮತ್ತು
+ಕಕ್ಷಿಗಾರರ ಹೆಸರು
+ಸಂಪುಟ ಪುಟ
+ದಸ್ತಾವೇಜಿನ ಉಲ್ಲೇಖ
+(in Rs.)
+ಬರೆದು ಕೊಟ್ಟವರು
+ಬರೆಯಿಸಿಕೊಂಡವರು
+ಸಿ. ಡಿ. ಸಂಖ್ಯೆ
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+ಸಂಖ್ಯೆ ಮತ್ತು ವರ್ಷ
+(9)
+Village Name: ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆ
+Property Schedule Description:
+31405 (LAND MARK)ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆಯ 2ನೇ
+ಹಂತ, ಸರ್ವೆ ನಂ. 50, ಗೋವಿನಾಯಕನ ಹಳ್ಳಿ ಯಲ್ಲಿರುವ ಸೈಟ್ ನಂ.
+85. (Schedule A: ) ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆಯ 2ನೇ ಹಂತ,
+ಸರ್ವೆ ನಂ. 50, ಗೋವಿನಾಯಕನ ಹಳ್ಳಿ ಯಲ್ಲಿರುವ ಸೈಟ್ ನಂ. 85,
+ರಲ್ಲಿ
+(-3) 6.10 X (0-3) 9.15 2. (EAST) $ 86
+(WEST)ನಿವೇಶನ ಸಂಖ್ಯೆ 84 (SOUTH)ರಸ್ತೆ. (NORTH)ನಿವೇಶನ
+ಸಂಖ್ಯೆ 73
+ಉಪಕಾರ್ಯದರ್ಶಿ-2 ಪರವಾಗಿ
+()
+08/02/2006
+ಕ್ರಯ
+Market Value
+(1)ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+ಪರವಾಗಿ ಉಪಕಾರ್ಯದರ್ಶಿ-2
+(1)ಆರ್. ಕೃಷ್ಣ S/O ಎನ್. ರಾಮಯ್ಯ
+0,00
+(ಪ್ರಿನ್ಸಿಪಾಲ್)
+BDAD104
+7
+BDA-1-09830-2005-06
+Designed and Developed by C-DAC, ACTS, Pune
+
+English:
+Print Date/Time: Wednesday, 8 February, 2006 - 4:47:40PM
+Certificate Number: 667
+Form 15
+Form Number 15 (Rule 148)
+Application Number: 676
+An application has been made for a certificate regarding whether there are any encumbrances in connection with the property mentioned below and the details of the registered procedures. (It should be specified and explained as mentioned in the application)
+It is hereby certified that the details of the above mentioned property were searched in schedule 1 from 08/02/2006 to 08/02/2006 and the procedures and encumbrances shown below were found from this search.
+Serial number
+(1)
+(a) Details of property
+Administration
+Effective Date
+(b) Nature of the document and
+Name of the party
+Volume Page
+Reference of document
+(in Rs.)
+Written by
+Written by
+CD Number
+Name and year
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+Village Name: Kumaraswamy Layout
+Property Schedule Description:
+31405 (LAND MARK) 2nd Stage of Kumaraswamy Layout,
+Survey No. 50, Site No. 85 in Govinayakana Halli. (Schedule A: ) 2nd Stage of Kumaraswamy Layout,
+Survey No. 50, Site No. 85 in Govinayakana Halli,
+in
+(West) Site No. 84 (South) Road. (North) Site
+Number 73
+Consideration
+39,346.00
+08/02/2006
+Purchase
+Market Value
+0.00
+(1) Bangalore Development Authority
+on behalf of Deputy Secretary-2
+(Principal)
+(1)R. Krishna S/O N. Ramaiah
+(2)໖໖ລ on behalf of Deputy Secretary-2
+BDAD104
+7
+BDA-1-09830-2005-06
+(-3) 6.10 X (-3) 9.15 2. (East) $ 86
+Designed and Developed by C-DAC, ACTS, Pune
+
+=== Page 4 ===
+Document: property document
+
+Kannada:
+ಸದರಿ ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಪೂರ್ವೋಕ್ತ ಕ್ರಮಗಳ ಮತ್ತು ಋಣಭಾರಗಳ ಹೊರತು ಇತರೆ ಯಾವುದೇ ಕ್ರಮಗಳು, ಋಣಭಾರಗಳು ಉಂಟಾಗಿಲ್ಲವೆಂದು ಸಹ ಪ್ರಮಾಣೀಕರಿಸುತ್ತೇನೆ. ಶೋಧನೆ ನಡೆಸಿದವರು ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧಪಡಿಸಿದವರು.
+ಶೋಧನೆ ಪರಿವೀಕ್ಷಿಸಿದವರು ಮತ್ತು ಪ್ರಮಾಣಪತ್ರವನ್ನು ಪರಿವೀಕ್ಷಿಸಿದವರು ಶ್ರೀ
+ರುಜು (ಪದನಾಮ)...
+ಸ್ಥಳ :
+ರುಜು :
+ಮುದ್ರೆ
+ಸೂಚನೆ- (1) ಈ ಋಣಭಾರ ಪತ್ರಿಕೆಯಲ್ಲಿ ಕಂಡುಬರುವ ಕ್ರಮಗಳು ಮತ್ತು ಋಣಭಾರಗಳು ಆಸ್ತಿಗಳ ವಿವರಣೆಯ ಮೇಲೆ ಅರ್ಜಿದಾರನು ಕೊಟ್ಟ ಪ್ರಕಾರವೇ ಇದೆ. ಒಂದು ವೇಳೆ ನೋಂದಣಿಯಾದ ಪತ್ರಗಳಲ್ಲಿ ಅರ್ಜಿದಾರನು ಕೊಟ್ಟಿರುವ ಆಸ್ತಿಯ ವಿವರಣೆ ವ್ಯತ್ಯಾಸವಾಗಿದ್ದಲ್ಲಿ ಅಂತಹ
+ವಿವರಣೆಯು ಈ ಋಣಭಾರ ಪತ್ರಿಕೆಯಲ್ಲಿ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.
+(2) ನೋಂದಣಿ ಅಧಿನಿಯಮದ 57 ಪ್ರಕರಣ ಮತ್ತು ನಿಯಮ 138 (1)ರ ಪ್ರಕಾರ ಅರ್ಜಿದಾರನು ಇಚ್ಚಿಪಟ್ಟಲ್ಲಿ ನಿಗಧಿಪಡಿಸಿದ ಫೀಜನ್ನು ಕೊಟ್ಟಲ್ಲಿ, ತಾನೇ ಸ್ವತ: ನೋಂದಣಿ ಪುಸ್ತಕ ಮತ್ತು ಸೂಚಿಕೆಯನ್ನು ಋಣಭಾರ ಪತ್ರಿಕೆ ಮತ್ತು ಯಥಾ ನಕಲನ್ನು ತಯಾರುಮಾಡಲು ಅವರ ವಶಕ್ಕೆ
+ಕೊಡಲಾಗುವುದು.
+ಆದರೆ ಈ ಪ್ರಸ್ತುತ ಅರ್ಜಿಯ ಪ್ರಕಾರ ಅರ್ಜಿದಾರನು ಸ್ವತ: ಪರೀಕ್ಷಿಸಲು ಇಚ್ಚಿಪಡೆದಿದ್ದ ಕಾರಣ ಆಫೀಸಿನ ಸಿಬ್ಬಂದಿಯ ಶೋಧನೆಯನ್ನು ಆದಷ್ಟು ಜಾಗರೂಕತೆಯಿಂದ ಮಾಡಲಾಗಿದೆ. ಆದ್ದರಿಂದ ಈ ತತ್ಸಂಬಂಧವಾಗಿ ಯಾವುದೇ ತಪ್ಪುಗಳು ಶೋಧನೆಯಲ್ಲಿ
+(ಎ) ಕಂಡುಬಂದಲ್ಲಿ ಇಲಾಖೆಯು ಯಾವುದೇ ರೀತಿ ಜವಾಬ್ದಾರಿಯಾಗಿರುವುದಿಲ್ಲ.
+ಮತ್ತು ಈ ಪ್ರಸ್ತುತ ಅರ್ಜಿಯ ಪ್ರಕಾರ ಅರ್ಜಿದಾರನೇ ಸ್ವತ: ತಾವು ಋಣಭಾರೆಗಾಗಿ ಶೋಧನೆಯನ್ನು ಮಾಡಿರುವುದರಿಂದ ಈ ಋಣಭಾರೆ ಪತ್ರಿಕೆಯಲ್ಲಿ ಸದರಿ ಆಸ್ತಿಯ ವಿಚಾರದಲ್ಲಿ ಯಾವುದೇ ಲೋಪದೋಷಗಳು ಕಂಡುಬಂದಲ್ಲಿಯೂ ಸಹ ಇಲಾಖೆಯು
+(ಬಿ) ಯಾವರೀತಿಯಲ್ಲಿಯೂ ಜವಾಬ್ದಾರರಾಗುವುದಿಲ್ಲ.
+
+English:
+I also certify that no other procedures or encumbrances have occurred with respect to the said property other than the procedures and encumbrances mentioned above. Person who conducted the search and prepared the certificate.
+Person who supervised the search and person who reviewed the certificate Mr.
+Sign (Designation)...
+Place:
+Sign:
+Seal
+Note- (1) The procedures and encumbrances found in this encumbrance certificate are as per the description of the properties given by the applicant. If the description of the property given by the applicant in the registered documents is different, such a description cannot be included in this encumbrance certificate.
+(2) As per Section 57 of the Registration Act and Rule 138 (1), if the applicant wishes, he can pay the prescribed fee and hand over the registration book and index himself to prepare the encumbrance certificate and the exact copy.
+However, according to the present application, since the applicant wants to examine it himself, the office staff has conducted the search as carefully as possible. Therefore, in case of any errors in the search regarding this,
+(a) The department will not be responsible in any way.
+And according to this present application, since the applicant himself has conducted the search for the encumbrance, in case any omissions or errors are found in this encumbrance certificate regarding the said property, the department will not be responsible in any way.
+(b) Will not be responsible in any way.
+
+=== Page 5 ===
+Document: type
+Dates: 2000 2, 5-12-94
+Amounts: 50-00, 39,300-00, 375-001, 38,875-00
+Survey: 50d
+
+Kannada:
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+: -2:85:me>2:2000-01,
+ಆರೋ కృషణ :
+* ಲೇಟ್, ಎನ್ ರಾವಲಯ,
+నo-20:4, బ్రౌపద దేవసానద ఎదురు,
+ఎఎ0 రస్త్తె, కాలాసిపాళ్య,
+560 002.
+హంచికే పత్ర
+ఆయుక్తరవర కఛేరి
+బెంగుళూరు అభివృద్ధి ప్రాధికార
+టి.చౌడయ్య రస్త్తె, కుమార పార్క పశ్చిమ బెంగుళూరు-20
+దినాంకా :
+బడవణెయల్లి నివేశనద సంఖ్య 85
+నీవు సల్లిసిద అర్జియన్ను పరిషిలిసిదనంతర నిమగే కుమారసామి 2నే బడావణ
+బెంగుళూరు అభివృద్ధి ప్రాధికారద ఠరావు సంఖ్య 284196 అధ్యక్షర ఆదేశ/ఆమారియ ఆదేశసంత 2000 2, 5-12-94
+బెంగుళూరు అభివృద్ధి ప్రాధికారద (నివేశన హంచికే) నియమ 1984ర ప్రకారం ఈ కేళకండ షరత్తుగళిగొళపడుసి నివేశన హంచికే మాడలాగిదెయందు తెలిసు
+సంతోషిసుత్తెవే. ఈ నివేశనవన్ను నాగరభావి 2నే పంక 1 నే బ్యాక బడవణెయ నివేశన సంఖ్య :1 C2క్షే
+షరత్తుగళు : బదలియాగి హంచికే మారిరుత్తదె
+(అ) ఇదరొందిగే లగత్తిసిరువ నిగదిత స్వప్రమాణ పత్రద నమూనెయన్ను 15/- రూపా యియ ఛాపా కాగద (స్టాంప్ పేపర్) దల్లి ప్రమాణీకరిసి, లగత్తిసి
+కళిసలాద హెచ్చువరి మాహితీయ ప్రపత్రదల్లి (ఫార్మినల్లి) భర్తి మారి ఈ హంచికే పత్ర స్వీకరిసిద 15 దినగళోళగాగి సల్లిసతక్కద్దు. తప్పిదల్లి నిమగే
+హంచికేయాద నివేశనవన్ను నీవు నిరాకరిసిరువిరెండు భావసలాగువుదు.
+(ఆ) నివేశన ఒట్టు మౌల్యదల్లి గొత్తగె హణవాద రూ డి 50-00 -గళన్ను కళెదు ఉళిద మొబలగన్ను నీవు హంచికే పత్రవన్ను స్వీకరిసిద
+90 దినగళోళగాగి ప్రాధికారక్కె పావతి మాడతక్కద్దు. ఇల్లవాదల్లి నివేశనద హంచికేయన్ను యావుదే నోటిసు కొడదే రద్దు పడిసలాగువుదు.
+(ఇ) ఒందు వేళ నిగదిత 90 దినగళోళగాగి బాకి హణ పావతి మాడదే ఇద్ద పక్షదల్లి నీవు అర్జి సల్లిసి, 60 దినగళ కా లావధియన్ను శేకడా 18 రంతే
+మత్తు 150 దినగళ కాలావధియన్ను శేకడా 21 రంతే బడ్డి సేరి బాకి హణ పావతి మాడలు ఎస్తరిత అవధియన్ను లిఖిత ఉత్తరదల్లి పడయతక్కద్దు.
+నివేశన మంజూరుదారు నిగదిత 90 దినగళోళగాగి అథవా విస్తరిత దినగళోళగాగి బాకి హణవన్ను పావతి మాడదే ఇద్దల్లి, హంచికే మారిద
+నివేశనవన్ను యావుదే కారణ అథవా సూచనే నీడదే హంచికేయన్ను రద్దు పడిసి హిందె సందాయ మారిద నొందణి శుల్క హణవన్ను ముట్టగోలు
+హాకికొళ్ళలాగువుదు. (ఈ షరత్తు బదలి నివేశనక్కె అన్వయవాగువుదిల్ల.)
+(ఈ) పావతి మాడబేకాగిరువ మొబలగన్ను బేడికే హుండి (డిమాండ్ డ్రాప్స్ అథవా నగదు హణవన్ను బెంగుళూరు అభివృద్ధి ప్రాధికారద ఆవరణదల్లిరువ
+కెనరా బ్యాంక్ విస్తరణ ఉపశాఖె (ఎక్స్టెన్షన్ కౌంటర్) యల్లి పావతి మాడతక్కద్దు మత్తు ఈ బగ్గే బెంగుళూరు అభివృద్ధి ప్రాధికారక్కె మాహితీ
+నీడతక్కద్దు.
+(ఉ) మేలే హేళిద గొత్తగె హణవన్ను బిట్టు నివేశనద హణ పావతి మారిద నంతర నిబంధనెగళిగే ఒళపట్ట గొత్తగె తథా మారాట కరారు పత్రద నమూనెయన్ను
+కొడలాగువుదు. నివేశనద మంజూరుదారు అంథా గొత్తగె తథా మారాట కరారు పత్రవన్ను నోందణి మారిసతక్కద్దు.
+(ఊ) ఈ హంచికే పత్రదల్లి సూచిసిద నివేశనద అళతెగళ హక్కు పత్ర వహిసికొడువ సందర్భదల్లి పరిశీలనెగే ఒళపట్టిరుత్తదె. ప్రతి చదరగజ/చదర మీటరిగె
+రూ.గళంతే నివేశనద మౌల్యవు 39,300-00 రూ. గళాగిరుత్తదె.
+నివేశనద సంఖ్య
+మత్తు
+బడవణెయ హేసరు
+నివేశనద అళతె సరి
+సుమారు చదర గజ /
+చదర మీటర్ గళల్లి
+నివేశన మౌల్యద
+ఆరంభిక ఠేవణీయాగి
+సందాయవాగిరువ
+మొబలగు
+90 దినగళ అవధియోళగాగి
+పావతియాగబేకాగిరువ బాకి
+మొబలగు.
+* హత్తు వర్ష కంతుగళల్లి
+పావతి మాడబేకాగిరువ గొత్తగె హణ
+గొత్తగె హణ
+వార్షిక కంతు
+రూ.
+375-001
+38,875-00
+ప్ర.
+50-00
+4.2. స్వాతినొవ్ : 85,
+కుతరనాని 2నే
+హంత (సర్వే నం.50d
+గోజిన యంకనహళ్ళి )
+2030
+గమనిసి: 1. గొత్తగె మొబలగన్ను వార్షిక కంతుగళ మూలక పావతి మాడతక్కద్దు.
+2 నోందణి పత్ర (రిజిస్ట్రేషన్ కార్డ్! వన్ను హిందెతిరుగిసతక్కద్దు,
+3. గెజెటేడ్ అధికారిగళింద దృఢీకృత సహి/భావచిత్రవన్ను లగత్తిసిద నమూనెయల్లి
+కొడతక్కద్దు మత్తు 7 భావచిత్రగళన్ను కొడతక్కద్దు,
+4. విళాసద సాక్షగగగి పడితర చీటి అథవా ఇతరే దఖలేగళ నకలు ఒదగిసతక్కద్దు
+5. ఆర్థికవాగి హిందుళుదిద వర్గ/పరిశిష్టవర్గద
+సంచికెయాగిరువ ప్రకరణగళల్లి
+తహసీల్దార్ రవింద దృఢీకరిసిద ఆదాయపత/జాతిపత్ర, హాజరడిసతక్కద్దు.
+“ఆయుక్తర పరవాగి,
+అభివృద్ధి ప్రాధికార
+
+=== Page 6 ===
+Document: type
+Names: ಟಿ. ಚೌಡಯ್ಯ ರಸ್ತೆ, ಶ್ರೀ ಆರ., ಶ್ರೀ.ಎನ್ •, ವೆಂಕಟ ರಾಮನ್, ರಾಮ ರಾವ್
+Dates: 14-2-200C, 5-12-94, 6-10 2000, 8-2-2006
+Survey: 50, 86, 73
+
+Kannada:
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+ಎಲ್ಲ ಮೂಲ ಪ್ರತಿ
+ಟಿ. ಚೌಡಯ್ಯ ರಸ್ತೆ,, ಕುಮಾರ ಪಾರ್ಕ್ ಪಶ್ಚಿಮ, ಬೆಂಗಳೂರು-560 020,*ತು ಆದರದ ಹಾದಿ ರ ಬೆಂಗಳೂರು ವ
+** : 83831
+sored brod
+donecchord
+ಸ್ವಾಧೀನ ಪತ್ರ
+ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾತಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ವಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾವಿಣರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬಾಧಿತಿ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಸಾಫಿಗಳ ಬೆಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ನಗಳುರು ಆಸು ಪಾಧಿಕಾರ ಬೆಂಗಳೂರು
+.ಪಿ.ಸಿ.ಆ‌ರ್. ಸಂಖ್ಯೆ ಸಂಖ್ಯೆ ಗರು
+2: 14-2-200C
+ಅಂದ ಪ್ರಾಮಿಕ ಬೆಂಕಿಗಳೂ ಅಭಿಪಣ್ಣ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿಪಲ್ಲ
+ಬೆಂಗಳೂರು ಅಭಿ ವಿಕಾರ ಬೆಂಗಳಮ ಅರ್ನ ವ್ಯಾರ ಮಾಳೂರು ಆಭಿನ್ನಿಟ್ಟ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃಷ್ಟಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಪ್ತಿಗ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬೆಂಗಳೂರು ನೀವು ಸಲ್ಲಿಸಿದ ಅರ್ಜಿಯನ್ನು ಪರಿಶೀಲಿಸಿದ ನಂತರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರವು (ನಿವೇಶನ ಹಂಚಿಕೆ ನಿಯಮಾವಳಿದು,
+... 1984ರಲ್ಲಿನ ಷರತ್ತುಗೊಳಪಡಿಸಿ) ಹಂಚಿಕೆಯಾಗಿರುವ ನಿವೇಶನದ ಸ್ವಾಧೀನವನ್ನು ಕೆಳಕಂಡ ಚಕ್ಕುಬಂದಿಯಂತೆ ವಹಿಸಿಕೊಟ್ಟಿರುತ್ತದೆ ವಿಷದಿ
+ಬೆಂಗಳೂರು ಆಟವು ಜವಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿದ್ರವಿ ಪ್ರಕಾರ ಬೆಂಗಳೂರು ಅಪ್ಪದ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+1. ಹಂಚಿಕೆದಾರರ ಹೆಸರು:
+ಬೆಂಗಳೂರ 2
+ಮಂಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿಪಟ್ಟ
+ಶ್ರೀ ಆರ.
+ದಿವಂಗತ
+ವಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೈಗೆ ಪ್ರಾಥಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಸ್ವಪ್ಪಗಳೂರು ಅಭಿವೃದ್ಧಿ ಬ್ಯಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ತಾಖೆ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಅವರು ಇಂದು ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಜ್ಯಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭ್ಯವೃದ್ದಿ
+ಶ್ರೀ.ಎನ್ • పెనా ರ ರಾమం
+ಬೆಂಗ ' 92. 'ತಂದೆ/ಗಂಡನ ಹೆಸರು ಅಜವನ್ನು ಬ್ಯಾಹಾರ Mo
+ಬೆಂಗಳೂರು ಅಭಿನವಿಡಿ ಸ್ಪಾದ ಬಂಗಳೂರು ಜಿಲ್ಲದು
+ಮಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿಗು ಡಾಕಾರ ಜಿವನು ಆವನಿ ವ್ಯಾಗಿಕಾದ ಬೆಂಗಳೂರು ಅಭಿವೃಷ್ಟಿ ಸ್ವಾಧಿಕಾರ సంగరణలు అల్ట్రారృded
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಪ್ರಾಕಾರ ಬೆಂಗಳೂರು ಅಭಿದು mo
+85 ಅಭಿಟ್ಸ್, ವಿಭಾಗ ಬೆಂಗಳೂರು ಆಭಿದನ್ನು ಸುಧೀಕಾರ ಬೆಂಗಳೂರು ಅಭಿವು ಚಾಟ್ ಬಳೂರು ಅಭಿರು
+ಭಾಗ 23. ನಿವೇಶನದ ಸಂಖಳೂರು ಅದನ್ನು ಉ 2029 2 ಉತ್ತರೆ,
+ಕಾರ ಬೆಂಗಳೂಳು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿನ್ನ ಸಾಧಕರ ಬೆಂಗಳೂರು ಅಲ್ಲಿ ವೃದ್ಧಿ
+ಯ ಆರ್ಭಿನಿ ಆಸಾನ ಬೆಂಗಳೂರು ಅಭಿ ಪಾನಚರಿ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪಾ ಜಗ ಬೆಂಗಳೂರು ಅಥವು
+ಬೆಂಗ, 4. “ಬಡಾವಣೆಯ ಹೆಸರು ಅಭಿವನ್ನು ಪ್ರಕಾರ ಬೆಂಗಳೂ ಕಲಮರಸ್ಯ, ಸರ್ವೆ ನಂ. 50: ಗಾ ವಿನಾಂತುಕನಹಳ್ಳಿ
+" ಆಫಿ ಚಾಲಕ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಸಮಿತಿ
+ಬೇಗ ಮ ಅಭಿನಲ್ಲಿ ಬ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃಷ್ಟಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿದ್ರೆ ಈನೇಯ ಖಡನೇ ಹಂತ/ಘಟ್ಟರು. ೧೪ದು ನಾ ಬೆಂಗಳೂರನೇ ಫೇಸ್‌ ಭದೃಬ್ಬ
+ಬೆವರು ಅಭಿಕ್ಕು ಗ್ರಾಫಿಕಾರ ಬೆಂಗಳೂರು ಆಸಕ್ತರು ಉಳಿಕೆ ಬೆಂಗಳೂಪ) ಅ ಸ ಸ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅ ವೃದ್ಧಿ
+5. ನಿವೇಶನದ ಅಳತೆ -
+0ಾರ
+ಸೆಕರ್.
+ಪೂರ್ವ-ಪಶ್ಚಿಮ 6:10. ಗರ ಬೆಂಗಳೂರು ಮೀ, ಉತ್ತರ-ದಕ್ಷಿಣ.. ಆ 9:15.
+ಬೆಂಗಳೂರು 6
+ಬೆಂಕ್ ಆನಿ ಉಮ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ '' ಬೆಂಗಳೂರು ಆದ ವಾಕ್ಯಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅನಗು ನಾಗರ ಬೆಂಗಳೂರು ಅಂದು
+ಬೆಂಗ ಳೂರು ಅಭಿದ್ರೆ, ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಆಭಿ ಒಟ್ಟು ಅಳತೆಗಳನ್ನು ಅಭಿವದ್ಧಿ ಪದಕಾರ ಬೆಂಗಳೂರು ಅಬದಲ್ಲಿ ಕಾರಿಕಾರ ಬೆಂಗಳೂರು ಬಿದ್ದ ಕಾಳ ಸಚಳಮೀ ಅರವೃದ್ಧಿ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಸ್ವಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿದ ಮಿಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಗ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಬಿ ವೃದ್ಧಿ
+ادة العاليات القبالة الاعية لالة من المحاولة
+ಬೆಂಗಳೂರು ಅಭಿ ಬರಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಸಾಧೀನ ಬೆಂಗಳೂರು ಅಬಾನ ಬಂದಿಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬೆಂಗಳೂರು
+ಬೆಂಗು ಪೂರ್ವಕ್ಕೆ ಹರ ನೀ.ಸಂಗ 86.
+ಉತ್ತರಕ್ಕೆ .... సి. సంఖ్యా 73
+ಬೆಂಗಳೂರು ಅಭಿಮ್ಮ ಪ್ರಾತ
+పలిత్రిర అభివిచ్చి వ్యాధికార పారికారంటగళూరు శ్రీ భివృద్ధి సాధుత బెంగళూరు అభి
+మగళూరు అభివృద్చ మధికం బెంగళూరు అభివృద్ధి పథకారం తెలగనూరు చ
+వ్యాధికార బెంగళూరు అభివృద్ధి ప్రాಧಿಕాద బెంగళూరు : దృషి
+ಟಿಂn ಈ ನಿವೇಶನದ ಚಕ್ಕು ಬಂದಿ ಮತ್ತು ಅಳತೆಗಳನ್ನು ಪರೀಕ್ಷಿಸಲಾಗಿ ಖಚಿತ ಅಳತೆ ವರದಿಯಂತೆ ಅವುಗಳು ಸಮರ್ಪಕವಾಗಿರುತ್ತವೆಅಭಿದ್ರಪ್ರಿ
+* ಹಂಚಿಕೆ ಸಮಿತಿ/ಪ್ರಾಧಿಕಾರದ ಠರಾವು ಸಂಖ್ಯೆ.. : 284196 29684 5 12.94 date 26ರು ಆದವಿ
+*1 ಅಧ್ಯಕ್ಷರ/ಆಯುಕ್ತರ ಆದೇಶ ಸಂಖ್ಯೆ ಮತ್ತು ದಿನಾಂಕ: ಅಧ್ಯಕರ ಅದೇಶ ದಿನಾಂಕ 6+10 2000 -ತಾರ ಬೆಂಗಳೂರು ಅದು
+ಕಾವ ಬೆಂಗಳೂರು ಬಿಬಿದದ್ದಿ ಬಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಫಿಟಿತ ಬೆಂಗಳೂರು ಉದ್ಯದ್ದು
+ಈ ಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಬ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅದನ್ನಿ
+80976
+ಅರ್ಜಿ ಸಂಖ್ಯೆ.
+ನಿವೇಶನ ನೋಂದಣಿ ಸಂಖ್ಯೆ: 2,
+9830
+1643
+- ನೋಂದಣಿ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ
+యථා යුෂ්ඨ හා worst y 8-2-2006
+ನೋಂದಣಿ ದಿನಾಂಕ ಪದ
+ನೀರು ಕರ ಕಾರಕರು ಅಭಿವೃದ ಖ್ಯಾಧಿಕಾರ ಬೆಂಗಳೂರು ಬಳಿಯ ಪ್ರಾಯಾತ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಹಾದಿ ಉಪ ಕಾರ್ಯದರ್ಶಿ
+ಮೇಲಿದೂರಕರು ಆಡಳಿತ ವಿಭಾಗ
+we exis క్నొవేశాక జగరణరు ఆభవద్ద బాణింగళురూ లబిక
+ಜಿತ ., -560020. او بيان .ក 03-560020. 560020.
+ಪುರ್ಣ ಬೆಂಗಳೂರು ಅಭಿವಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೇಂಡು ಅಗಳೂರು- 20 ರಾವ ಂಗಳೂರು ಅಭಿದ್ದನ್ನು
+ಇವಿನಾಳ ಹಂಗರು ಅಭಿವೃದ್ದಿ ಬೆಳಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಸ್ವಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ವ್ಯಾಪ್ತಿ ಜಗಳೂರು ಅಭಿಯೋಗಿ,
+ತಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಬ್ಯಾಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ವ್ಯಾಧೀಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಬೆಂಗಳೂರು-
+ಈ ಮೇಲೆ ದಾಖಲು ಮಾಡಿರುವ ಚಕ್ಕುಬಂದಿಯಂತೆ ಹಂಚಿಕೆಯಾಗಿರುವ ನಿವೇಶನವನ್ನು ಅಭಿವದ್ದಿ
+ಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವನ್ನು ಪ್ರಾಪೀಡ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪಾರ್ಥಿನ ಬಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಸ್ವಾಧೀಶರ ಬೆಂಗಳೂರು ಅಭಿವ್ಯ
+ನನ್ನ ಸ್ವಾಧೀನಕ್ಕೆ ತೆಗೆದುಕೊಂಡಿರುತ್ತೇನೆ. ಆಭಿನ್ನವಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ab P ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿದೃಷ್ಟಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+೫೨ ಶೇವವಳು ಅಭಿದು ಹಸಿರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ರಾರ್ಧೀನ ಬೇಳೂರು ಅಭಿವೃದ್ದಿ ) ಬೆಂಗಳೂರು ಅಭಿದನ್ನು
+ಇಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿ… ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ದಿ ಬ್ಯಾನರ ಬೆಗಳೂರು ಅಭಿವೃದ್ಧಿ
+I ಬಭಿನ್ನ ಾಪಿರ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು
+ಆಷ) ಸರ ಬೆಂಗಳೂರು ಅಭಿವಿ ಪ್ರಾಧಿಕಾರ ಬೆಂಗಳೂರು
+R
+ಸಾಧಿಂದ ಅವರನ್ನು ಮಂದ ಬೆಂಗಳೂರು ಆರ್ಭಿಣ್ಯ ಪ್ರಾಧಿಕಾರ ಬೆಂಗ: ಹಂಚಿಕೆದಾರರ ಸಹಿಗ
+ಬೆಂಗಳೂರು-206
+
+English:
+Karnataka Property Document Page 6:
+
+This document is from the Bangalore Development Authority (BDA).
+
+It includes details such as the allottee's name, father/husband's name, site number, location, dimensions, and registration details.
+
+Key data:
+- Document Number: 83831
+- Date: 14-2-200C
+- Allottee Name: Sri R. Venkata Raman
+- Father/Husband's Name: Sri. N. Rama Rao
+- Site Number: 85
+- Layout Name: Kamakshipalya, Survey No. 50, Vrushabhavathi Nagar
+- Stage: 2nd Phase
+- Site Dimensions: East-West 6.10 m, North-South 9.15 m
+- Committee Resolution Numbers: 284/96, 296/84
+- Committee Resolution Date: 5-12-94
+- President's Order Date: 6-10-2000
+- Application Number: 80976
+- Site Registration Number: 71643
+- Registration Card Number: 98.30
+- Registration Date: 8-2-2006
+
+=== Page 7 ===
+Document: property document
+Names: ಎನ್. ರಾಮಯ್ಯ, ಆರ್. ಕೃಷ್ಣ
+Dates: 09-05-2003, 2005
+Survey: 20
+
+Kannada:
+9830
+ಈ ದಸ್ತಾವೇಜು ಹಾಳೆಯನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ !-
+ಆದೇಶ ಸಂಖ್ಯೆ ಕಂಇ 152 ಮುನೋದಣೆ 2003
+'ಕರ್ನಾಟಕ ಸರ್ಕಾರ ...
+ದಿನಾಂಕ 09-05-2003ರ ಪ್ರಕಾರ ಮುದ್ರಿಸಲಾಗಿದೆ - - Government of Karnataka
+ನೋಂದಣಿ ಹಾಗೂ ಮುದ್ರಾಂಕ ಇಲಾಖೆ
+Registration and Stamps Department
+ಈ ಹಾಳೆಯನ್ನು ಯಾವುದೇ ದಸ್ತಾವೇಜಿಗೆ ಉಪಯೋಗಿಸಬಹುದು
+This sheet can be used for any document
+ದಸ್ತಾವೇಜು ಹಾಳೆ
+Document Sheet
+ಬೆಲೆ : ರೂ. 2/-
+ಪಾವತಿಸಿದ ಒಟ್ಟು ಮುದ್ರಾಂಕ ಶುಲ್ಕ ರೂ.
+Total stamp duty paid Rs.
+ಈ ದಸ್ತಾವೇಜು ಸುmatಗೆ ಒಳಗೊಂಡಿದ್ದು
+1ನೇ ಪುಸ್ತಕದ 95 30 ಈ ದಸ್ತಾವೇಜಿನ 1ನೇ ಪುಟ
+2005-06
+ಉಪ ಕಾರ್ಯದರ್ಶಿ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+0-20.
+ಸನ್ 2005 ನೇ ತಿಂಗಳು .. ದಿನಾಂಕದಂದು
+ಶುದ್ಧ ಕ್ರಯ ಪತ್ರ
+ಮೊದಲನೇಯ ಪಕ್ಷಕಾರರಾದ ಈ ಪತ್ರದಲ್ಲಿ ಇನ್ನು ಮುಂದೆ ಮಾರಾಟಗಾರರು (ಮಾರಾಟಗಾರರು ಎಂಬ
+ಶಬ್ದವು ಅವರ ಉತ್ತರಾಧಿಕಾರಿಗಳು, ಹಸ್ತಾಂತರಣಕಾರರು ಮುಂತಾದವರನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ) ಎಂದು
+ಕರೆಯಲಾಗಿರುವ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ, ಬೆಂಗಳೂರು ಇದನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಅದರ
+ಉಪಕಾರ್ಯದರ್ಶಿಯವರು ಎರಡನೆಯ ಪಕ್ಷಕಾರರಾದ ಈ ಪತ್ರದಲ್ಲಿ ಇನ್ನು ಮುಂದೆ ಖರೀದಿದಾರ
+(ಖರೀದಿದಾರ ಎಂಬ ಶಬ್ದವು ಆತನ ವಾರಸುದಾರರು, ಉತ್ತರಾಧಿಕಾರಿಗಳು ಮತ್ತು ಹಸ್ತಾಂತರಣಕಾರರು
+ಮುಂತಾದವರನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ) ಎಂದು ಕರೆಯಲಾಗಿರುವ ನಂ. 20, ಎ.ಎಂ. ಬೀದಿ, ದೌಪತಿಯಮ್ಮ
+ದೇವಸ್ಥಾನದ ಎದುರು, ಕಲಾಸಿಪಾಳ್ಯ ಬೆಂಗಳೂರು 560 002 ລ,
+ದಿವಂಗತ ಶ್ರೀ ಎನ್. ರಾಮಯ್ಯ ಎಂಬುವವರ ಮಗನಾದ ಸುಮಾರು 50 ವರ್ಷ ವಯಸ್ಸಿನ
+ಶ್ರೀ ಆರ್. ಕೃಷ್ಣ ಎಂಬುವವರಿಗೆ ಬರೆದು ಕೊಟ್ಟ ಶುದ್ಧ ಕ್ರಯ ಪತ್ರದ ಕ್ರಮವೇನೆಂದರೆ :
+ಉಪ ಕಾರ್ಯದ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+βοπείρου-20
+
+English:
+...
+
+=== Page 8 ===
+Document: property document
+Names: ಶ್ರೀ ಆರ್. ಕೃಷ್ಣ, ಎನ್. ರಾಮಯ್ಯ, Suinanna
+Dates: 08-02-2006, 02-02 2006
+Amounts: 400.00, 210.00, 50.00, 660.00
+
+Kannada:
+1ನೇ ಪುಸ್ತಕದ 7830 ಕಾಲೇಜಿನ 2 ನೇ ಪುಟ
+ದಸ್ತಾವೇಜು ಸಂಖ್ಯೆ : 9830
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ರವರ ಕಚೇರಿಯಲ್ಲಿ ದಿನಾಂಕ 02-02 2006 ರಂದು 04:39:09 PM ಗಂಟೆಗೆ ಈ ಕೆಳಗೆ ವಿವರಿಸಿದ ಫೀಯೊಂದಿಗೆ
+ಕ್ರಮ ಸಂಖ್ಯೆ
+ವಿವರ
+ನೋಂದಣಿ ಶುಲ್ಕ
+ಸ್ಕ್ಯಾನಿಂಗ್ ಫೀ
+ಜಾಪನಾ ಪತ್ರದ ನಕಲು
+ಒಟ್ಟು :
+ಶ್ರೀ ಆರ್. ಕೃಷ್ಣ S/O ಎನ್. ರಾಮಯ್ಯ ಇವರಿಂದ ಹಾಜರ ಮಾಡಲ್ಪಟ್ಟಿದೆ
+ಹೆಸರು
+ಶ್ರೀ ಆರ್. ಕೃಷ್ಣ S/O ಎನ್. ರಾಮಯ್ಯ
+ಬರೆದುಕೊಟ್ಟಿದ್ದಾಗಿ ಒಪ್ಪಿರುತ್ತಾರೆ
+ಹೆಸರು
+ಬಿಡಿಎ ಉಪಕಾರ್ಯದರ್ಶಿ-2 ಪರವಾಗಿ
+(ವಿಡಿಂಟೋ).
+(ಬರೆದುಕೊಡುವವರು)
+ರಜಿಸ್ಟ್ರೇಷನ್ ಕಾಯ್ದೆ ಕಲಂ 88(i) ಪ್ರಕಾರ ಹಾಜರಾಗಲು ವಿನಾಯ್ತಿಯಿರುವ ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ಪರವಾಗಿ ಉಪಕಾರ್ಯದರ್ಶಿ-2 (ಪ್ರನ್ಸಿಪಾಲ್‌) . ಇವರು ದಸ್ತಾವೇಜನ್ನು ಬರೆದುಕೊಟ್ಟಿರುವಿದನ್ನು ನಾನು ಒಪ್ಪಿರುತ್ತೇನೆ.
+
+English:
+Additional District Registrar
+Print Date & Time: 08-02-2006 04:46:34 PM
+I admit that the person executing document is known to me.
+Registration act 88(i) is followed to register this document.
+The person has to present it in Bengaluru development authority.
+
+Deputy Secretary-2 has written this document and I admit it.
+
+=== Page 9 ===
+Document: type
+Dates: 09-05-2003, 23.10.2000, 05.01.2001, 31.01.2002
+Amounts: 39,346=00, 375/-, 25,000=00, 13,875=00
+Survey: 50
+
+Kannada:
+ಈ ದಸ್ತಾವೇಜು ಹಾಳೆಯನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ
+ఆదేశ 2028000. 152 .2003.
+దినాంశ 09-05-2003ర మదరస. Government of Karnataka
+నానీ మిని నందు రిలాజిస్
+Registration and Stamps Department
+ఓ బానలు ముండి ముంది నంది వివిందనం.
+This sheet can be used for any document
+దివి ఆనతి ముజోను మాందానము. ఆజమినోద జనాంగ జం
+Date of execution Total stamp duty paid As. 1
+మ్యూనిస్ట్ లోని 9870
+200206' అజ.నెంబే.ఎజి.ఎ
+మూంవివాణం కి విందా ముండానో దినోదనారం దురందానాథ్ మందావాస్
+2 ( 28. 50, గోవిందినగీనియాగియారా
+(ఎండబుల్) శ్రీ సింహాలి దిగింది. బెంఅఎన్
+2000-2001, అజంతో 23.10.2000 హరిత నీటి ఎండవలయం:(దిగింది బంది)
+వానావిస్ 1984రా దితంగారా నిమినివరాజం దిగిందో మూడోంగి. మూలంగొనడ
+వినియోగదారులు వివిందో విశ్విందంగీదిం రూ. 39,346=00 (బలసితివున్స్
+నానుడును ముందింది దిననింగి నినుడు. డి.డి. యాగి 1) పురావిగీదిం
+మిగీలి రూ. 375/- (మీరు నూరిన ఎగిరితేను నీవింగ్) మందిని మందావిగా 2) నూరిన
+288340, అజంతో 05.01.2001 రంగీతిరూ. 25,000=00 ఇనిను తివస్ దినీవిది
+నీవుందింది), 3)
+నిరంజనాదిదిగింది వినోదనం 24326, అజంతో 31.01.2002 అజంతో రూ. 13,875=00
+(మిమనుడు మీందిరి నింవనుడు నీవు నినుడు. దిననింది), 4) మంజునూరిదివిడి
+విశ్వాదర్వు నియోదిదిగిదిని
+మినంగినవాసిగీ అస్సే నీవింది
+వివింధననమనీది -20 అస్తివంది
+జీవనాశయంతో అజ్ఞాం
+
+English:
+This sheet can be used for any document
+Registration and Stamps Department
+Government of Karnataka
+
+=== Page 10 ===
+Document: type
+Names: ಗಂಗಾಧರ, ಪ್ರಕಾಶ್
+Dates: 8/02/06, 08-02-2006
+
+Kannada:
+ಗುರ್ತಿಸಲ್ಪಡುವವರು
+1ನೇ ಪುಸ್ತಕದ 9830
+8 ಸ್ತಾವೇಜಿನ ನೇ ಪುಟ
+200 106
+ಅ.ಭಿನೋ.ಬಿ.ಡಿ.ಎ
+ಕ್ರಮ
+ಸಂಖ್ಯೆ
+ಹೆಸರು ಮತ್ತು ವಿಳಾಸ
+ಸಹಿ
+1 ಗಂಗಾಧರ
+ನಂ. 2, 3ನೇ ಅಡ್ಡ ರಸ್ತೆ, 6ನೇ ಬ್ಲಾಕ್, ರಾಜಾಜಿನಗರ, ಬೆಂಗಳೂರು-10.
+2 ಪ್ರಕಾಶ್
+ಮನೆ ನಂ. 82, ಕ್ಯಾತ್ಸಂದ್ರ-1, ತುಮಕೂರು ತಾಲ್ಲೂಕು, ತುಮಕೂರು ಜಿಲ್ಲೆ,
+Gay
+kc. Proksh
+: . /2/85/2005-06, ໖ 8/02/06
+ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ
+- 1 ನೇ ಪುಸ್ತಕದ ದಸ್ತಾವೇಜು
+ລຳພơ BDA-1-09830-2005-06 ក
+ಸಿ.ಡಿ. ನಂಬರ BDAD104 ನೇದ್ದರಲ್ಲಿ.
+ದಿನಾಂಕ 08-02-2006 ರಂದು ನೋಂದಾಯಿಸಲಾಗಿದೆ
+Designed and Developed by C-DAC, ACTS, Pune
+ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ
+
+English:
+...
+
+=== Page 11 ===
+Document: type
+Dates: 11.07.2005, 09-05-2003
+Amounts: 96=00, 39,346=00
+
+Kannada:
+ಈ ದಸ್ತಾವೇಜು ಹಾಳೆಯನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದದ್ದು.
+ದಿನಾಂಕ 09-05-2003ರ ಪ್ರಕಾರ ಮುದ್ರಿಸಲಾಗಿದೆ.
+ನೋಂದಣಿ ಹಾಗೂ ಮುದ್ರಾಂಕ ಇಲಾಖೆ
+ಈ.ಹಾಳೆಯನ್ನು ಯಾವುದೇ ದಸ್ತಾವೇಜಿಗೆ ಉಪಯೋಗಿಸಬಹುದು
+ಪಾವತಿಸಿದ ಒಟ್ಟು ಮುದ್ರಾಂಕ ಶುಲ್ಕ ರೂ.
+ದಸ್ತಾವೇಜು ಹಾಳೆ
+ದಸ್ತಾವೇಜನ್ನು ಬರೆದುಕೊಟ್ಟ ದಿನಾಂಕ
+ದಿನಾಂಕ 11.07.2005 ರಂದು ರೂ. 96=00 (ತೊಂಬತ್ತಾರು ರೂಪಾಯಿ), ಗಳನ್ನು ಕೆನರಾ
+ಬ್ಯಾಂಕ್, ಬಿ.ಡಿ.ಎ. ವಿಸ್ತರಣಾ ಶಾಖೆ, ಕುಮಾರಪಾರ್ಕ್ ಪಶ್ಚಿಮ ಶಾಖೆ, ಬೆಂಗಳೂರು-
+560020 ಮೂಲಕ ಸಂದಾಯ ಮಾಡಿದ್ದು ಅದನ್ನು ಸ್ವೀಕರಿಸಿದ ಬಗ್ಗೆ ಮಾರಾಟಗಾರರು ಸ್ವೀಕೃತಿ
+ನೀಡಿದ್ದಾರೆ.
+ಈಗ ದಸ್ತಾವೇಜಿನ ಕ್ರಮ ಹೀಗಿದೆ : ಮಾರಾಟಗಾರರು ನಿವೇಶನದ ಮೌಲ್ಯವಾದ
+ರೂ. 39,346=00 (ಮೂವತ್ತೊಂಬತ್ತು ಸಾವಿರದ ಮೂರು ನೂರ ನಲವತ್ತಾರು ರೂಪಾಯಿ)
+ಗಳನ್ನು ಪಡೆದುಕೊಂಡು ಷೆಡ್ಯೂಲ್ ನಿವೇಶನದ ವಾಸ್ತವಿಕ ಸ್ವಾಧೀನತೆಯನ್ನು ಹಾಗೂ ಅದರ ಪೂರ್ಣ
+ಅಧಿಕಾರ, ಹಕ್ಕು ಮತ್ತು ಹಿತಾಸಕ್ತಿಯನ್ನು ಖರೀದಿದಾರರಿಗೆ ಈ ಮೂಲಕ ವಹಿಸಿ ಕೊಟ್ಟಿದ್ದಾರೆ.
+ಖರೀದಿದಾರರು ಎಲ್ಲಾ ಋಣಭಾರಗಳಿಂದ ಮುಕ್ತವಾದ ಷೆಡ್ಯೂಲ್ ಸ್ವತ್ತನ್ನು ತಮ್ಮ ಸ್ವಂತ ಮತ್ತು
+ಪರಿಪೂರ್ಣ ಸ್ವಾಮ್ಯಕ್ಕೆ ಒಳಪಟ್ಟ ಸ್ವತ್ತು ಎಂಬುದಾಗಿ ವಂಶಪಾರಂಪರವಾಗಿ ಸುಖದಿಂದ ಅನುಭವಿಸಿಕೊಂಡು
+ಹೋಗತಕ್ಕದ್ದು.
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+
+English:
+Government of Karnataka
+Registration and Stamps Department
+This sheet can be used for any document
+Total stamp duty paid Rs.
+
+=== Page 12 ===
+Document: property document
+Names: ಆರ್. ಕೃಷ್ಣ, ಎನ್. ರಾಮಯ್ಯ
+Dates: 08/02/2006, 08/02/06
+Amounts: 3600.00
+
+Kannada:
+ಕರ್ನಾಟಕ ಸರ್ಕಾರ
+ನೋಂದಣಿ ಹಾಗೂ ಮುದ್ರಾಂಕ ಇಲಾಖೆ
+ಪ್ರಮಾಣ ಪತ್ರ
+1957 ರ ಕರ್ನಾಟಕ ಮುದ್ರಾಂಕ ಕಾಯ್ದೆಯ ಕಲಂ 10 ಎ ಅಡಿಯಲ್ಲಿಯ ಪ್ರಮಾಣ ಪತ್ರ
+ಶ್ರೀ ಆರ್. ಕೃಷ್ಣ S/O ಎನ್. ರಾಮಯ್ಯ, ಇವರು 3600.00 ರೂಪಾಯಿಗಳನ್ನು ನಿಗದಿತ ಮುದ್ರಾಂಕ ಶುಲ್ಕವಾಗಿ
+ಪಾವತಿಸಿರುವದನ್ನು ದೃಡಿಕರಿಸಲಾಗಿದೆ
+ಪ್ರಕಾರ
+ಮೊತ್ತ (ರೂ.)
+ಹಣದ ಪಾವತಿಯ ವಿವರ
+ಇತರ ಬ್ಯಾಂಕ್‌ ಡಿ.ಡಿ.
+ಬಿಡಿ ನಂ. 927042, ದಿ. 08/02/06, ಕೆನರಾ ಬ್ಯಾಂಕ್, ಬೆಂಗಳೂರು-20.
+ಸ್ಥಳ : ಬೆಂಗಳೂರು
+ದಿನಾಂಕ : 08/02/2006
+
+English:
+Department of Stamps and Registration
+Designed and Developed by C-DAC ACTS Pune.
+
+=== Page 13 ===
+Document: property document
+Names: ಕುಮಾರಸ್ವಾಮಿ, S Logunaoni
+Dates: 09-05-2003, 200207
+Amounts: 6.10, 9.15, 55.81, 2
+Survey: 50, 85, 86, 84, 73
+
+Kannada:
+ಈ ದಸ್ತಾವೇಜು ಹಾಳೆಯನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ
+ಆದೇಶ ಸಂಖ್ಯೆ ಕಂಇ 152 ಮುನೋಮು 2003
+ದಿನಾಂಕ 09-05-2003ರ ಪ್ರಕಾರ ಮುದ್ರಿಸಲಾಗಿದೆ.
+ಕರ್ನಾಟಕ ಸರ್ಕಾರ
+ನೋಂದಣಿ ಹಾಗೂ ಮುದ್ರಾಂಕ ಇಲಾಖೆ
+ಈ ಹಾಳೆಯನ್ನು ಯಾವುದೇ ದಸ್ತಾವೇಜಿಗೆ ಉಪಯೋಗಿಸಬಹುದು
+ದಸ್ತಾವೇಜನ್ನು ಬರೆದುಕೊಟ್ಟ ದಿನಾಂಕ
+1ನೇ ಪುಸ್ತಕದ 7830 ನೇ ದಸ್ತಾವೇಜಿನ 7 ನೇ ಪು
+-4- 200207
+ಷೆಡ್ಯೂಲ್ ಅ.ಜಿ.ನೋ.ಬಿ.ಡಿ.ಎ
+ಕುಮಾರಸ್ವಾಮಿ ಬಡಾವಣೆಯ 2 (ಎರಡು) ನೇ ಹಂತ, ಸರ್ವೆ ನಂ. 50,
+ಗೋವಿನಾಯಕನ ಹಳ್ಳಿ ಯಲ್ಲಿರುವ 85 (ಎಂಬತ್ತೈದು) ನೇ ಸಂಖ್ಯೆಯುಳ್ಳ ಪೂರ್ವ-ಪಶ್ಚಿಮ 6.10
+(ಆರು ಪಾಯಿಂಟ್ ಒಂದು ಸೊನ್ನು ಮೀಟರ್‌ಗಳು, ಉತ್ತರ-ದಕ್ಷಿಣ 9.15 ಒಂಬತ್ತು ಪಾಯಿಂಟ್
+ಒಂದು ಐದು) ಮೀಟರ್‌ಗಳು, ಒಟ್ಟು 55.81 ಐವತ್ತೈದು ಪಾಯಿಂಟ್ ಎಂಟು ಒಂದು) ಚದರ
+ಮೀಟರ್‌ಗಳ ವಿಸ್ತೀರ್ಣವುಳ್ಳ ನಿವೇಶನವನ್ನು ಮತ್ತು ಭೂಮೇಲ್ಮನ ಕೆಳಭಾಗಕ್ಕೆ ಅಥವಾ ಮೇಲ್ಬಾಗಕ್ಕೆ
+ಸಂಬಂಧಿಸಿದ ಯಾವುದೇ ರೀತಿಯ ಸಕಲ ಹಕ್ಕುಗಳನ್ನು, ಉಪಹಕ್ಕುಗಳನ್ನು ಒಳಗೊಂಡ ಸ್ವತ್ತಿಗೆ ಚಕ್ಕುಬಂದಿ
+ಪೂರ್ವಕ್ಕೆ : ನಿವೇಶನ ಸಂಖ್ಯೆ 86 (ಎಂಬತ್ತಾರು).
+ಪಶ್ಚಿಮಕ್ಕೆ : ನಿವೇಶನ ಸಂಖ್ಯೆ 84 (ಎಂಬತ್ತ ನಾಲ್ಕು).
+ಉತ್ತರಕ್ಕೆ : ನಿವೇಶನ ಸಂಖ್ಯೆ 73 (ಎಪ್ಪತ್ತ ಮೂರು),
+ದಕ್ಷಿಣಕ್ಕೆ : ರಸ್ತೆ
+ಇದಕ್ಕೆ ಸಾಕ್ಷಿಯಾಗಿ ಮಾರಾಟಗಾರರು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮೇಲೆ ತಿಳಿಸಿದ ದಿನಾಂಕ, ತಿಂಗಳು
+ವರ್ಷದಂದು ತಮ್ಮ ಸಹಿಯನ್ನು ಹಾಕಿರುತ್ತಾರೆ.
+ಸಾಕ್ಷಿದಾರರು:
+1) Surname
+2) S Logunaoni
+ಮೇಲ್ವಿಚಾರಕರು
+ಆಡಳಿತ ವಿಭಾಗ
+ಬೆಂಗಳೂರ ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+ಬೆಂಗಳೂರು
+ಉಪ ಕಾರ್ಯದರ್ಶಿ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ
+ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ
+ಪ್ರಾಧಿಕಾರ,
+
+English:
+Government of Karnataka
+Registration and Stamps Department
+This sheet can be used for any document
+
+=== Page 14 ===
+Document: property document
+Names: R. ಕೃಷಣ
+Dates: 29/11/06, 12/12/06, 1-4-00, 2000-01, 2001-02, 2002-03, 2003-04, 2004-05, 2005-06, 2006-07
+Amounts: 1624.00, 173-00, 59.00, 232.00, 865, 173.00, 1211.00, 413.00
+
+Kannada:
+ಸಿ-821
+ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ
+ವಾಯ) 55 ಕೆಟಿಆರ್ 443/06-07
+ಸಂಖ್ಯೆ : ವಾಲೆ/ ಪಿಆರ್/ ಕೆಟಿಆರ್
+/ 200 -0
+M-TR 1121106-07.
+ಕಂದಾಯ ಇಲಾಖೆ
+ಖಾತಾ ನೋಂದಾವಣೆ
+ವಿಷಯ : ಖಾತಾ ನೋಂದಾವಣೆ ಮತ್ತು ಕರ ನಿರ್ಧಾರಣೆ ಬಗ್ಗೆ ವಿಶೇಷ ಸೂಚನೆ.
+ಉಲ್ಲೇಖ : ಖಾತಾ ನೋಂದಾವಣೆಗಾಗಿ ದಿನಾಂಕ 29/11/06 ರ ತಮ್ಮ ಪತ್ರ.
+ಪೌರ ನಿಗಮಗಳ ಕಾಯಿದೆ ೧೯೭೬ ರ ೧೪೩ ರ ಪ್ರಕರಣ ನಿಯಮ ೮ ಮತ್ತು ೯ ರ ಮೇರೆಗೆ, ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ
+ವಾರ್ಡ್ ನಂಬರ್ -55
+ಈ ಆಸ್ತಿಯು ಕರ ನಿರ್ಧಾರಣೆಯಿಂದ ಬಿಟ್ಟು ಹೋಗಿದ್ದು, ಇದಕ್ಕೆ ಮುನಿಸಿಪಲ್ ಸಂಖ್ಯೆ 85.
+ಮೌಲ್ಯವನ್ನು ನಿಗಧಿಪಡಿಸಿ, ಇದರ ಖಾತಾವನ್ನು ಶ್ರೀಮತಿ / ಶ್ರೀ R. ಕೃಷಣ
+ಇವರ ಹೆಸರಿಗೆ ನೋಂದಾವಣೆ ಮಾಡಲಾಗಿದೆಯೆಂದು, ಈ ಮೂಲಕ ಸೂಚನೆಯನ್ನು ಕೊಡಲಾಗಿದೆ. ಹಾಗೂ ಕೆಳಗೆ ನಮೂದಿಸಿರುವ ವಿವರಗಳಂತೆ
+ರೂ. ಗಳನ್ನು ದಿನಾಂಕ 1624.00
+1-4-00 ರಿಂದ ಜಾರಿಗೆ ಬರುವಂತೆ ನಿಗಧಿಪಡಿಸಲಾಗಿದೆ
+ಮತ್ತು ಈ ಹಣವನ್ನು ವಿಶೇಷ ಸೂಚನಾ ಪತ್ರ ತಲುಪಿದ ೧೫ ದಿನಗಳ ಒಳಗಾಗಿ ಸಂದಾಯ ಮಾಡತಕ್ಕದ್ದಾಗಿರುತ್ತದೆ. ತಪ್ಪಿದಲ್ಲಿ ಈ ತೆರಿಗೆಯನ್ನು
+ದಂಡ ಸಹಿತ ವಸೂಲು ಮಾಡಲು ಪೌರ ನಿಗಮಗಳ ಕಾಯಿದೆ ೧೯೭೬ ರ ಅನುಸಾರ ಕ್ರಮ ಕೈಗೊಳ್ಳಲಾಗುವುದು.
+ಆಸ್ತಿಯ ವಿವರಣೆ ವಾರ್ಷಿಕ ಮೌಲ್ಯ ಆಸ್ತಿ ತೆರಿಗೆ ಉಪಕರಗಳು ಒಟ್ಟು
+ವಸತಿ- VIL 865F
+173-00
+59.00
+232-00
+ವಸತಿತರ
+ಆಸ್ತಿ ತೆರಿಗೆ ವಿವರ :
+(ಅ) ನಿವೇಶನದ ಅಳತೆ : 20x30
+ಚ. ಅ.ಗಳು (ಆ) ಕಟ್ಟಡ ವಿಸ್ತೀರ್ಣ : 
+ಚ. ಅ.ಗಳು (ಇ) ವಲಯ ವಸತಿಯೇತರ
+(ಈ) ವರ್ಗ.. (ಈ) ಅನುಭವ (ಸ್ವಂತ / ಬಾಡಿಗೆಗೆ) (ಊ) ದರ: ವಸತಿ 12. ವಸತಿಯೇತರ
+ಮೇಲಿನ ಕರ ನಿರ್ಧಾರಣೆ ಬಗ್ಗೆ ಯಾವುದೇ ಆಕ್ಷೇಪಣೆಗಳಿದ್ದಲ್ಲಿ ಈ ವಿಶೇಷ ಸೂಚನೆಯನ್ನು ಸ್ವೀಕರಿಸಿದ ೩೦ ದಿವಸಗಳ ಒಳಗಾಗಿ ಆಯುಕ್ತರು
+ಅಥವಾ ಆಯಾ ಉಪವಿಭಾಗದ ಸಹಾಯಕ ಕಂದಾಯಾಧಿಕಾರಿ, ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ, ಇವರಿಗೆ ಲಿಖಿತ ಮೂಲಕ ಸಲ್ಲಿಸಬಹುದು.
+ತೆರಿಗೆಗಳ ವಿವರಗಳು
+ಕ್ರಮ ಸಂಖ್ಯೆ ವರ್ಷ ಆಸ್ತಿ ತೆರಿಗೆ ಉಪಕರ ಮೊತ್ತ
+1 2000-01 173-00 59.00 232.00
+2 2001-02 173.00 59.00 232.00
+3 2002-03 173.00 59.00 232.00
+4 2003-04 173.00 59.00 232.00
+5 2004-05 173.00 59.00 232.00
+6 2005-06 173.00 59.00 232.00
+7 2006-07- 173.00 59.00 232.00
+ಒಟ್ಟು ಮೊತ್ತ
+413.00 1624.00
+ನೋಂದಾವಣೆ ಒಂದು ವೇಳೆ ಬಿ.ಡಿ.
+ಅಥವಾ ಸರ್ಕಾರದ ವತಿಯಿಂದ ಭುಮಿ ಸ್ವಾಧೀನಗೊಂಡಿ
+ಅಥವಾ ಯಾರಿಂದಲಾದರೂ ತಂಟೆ ತಕರಾರು ಬಂದಲ್ಲಿ
+ನಿಮಗೆ ಮುನ್ಸೂಚನೆ ಇಲ್ಲದೆ ಖಾತೆ ರದ್ದು ಪಡಿಸ
+ಲಾಗುವುನೆಂಬ ಸರತಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತ ದೆ.
+
+English:
+C-821
+Bangalore Mahanagara Palike
+Subject: Special notice regarding khata registration and tax determination.
+Reference: Your letter dated 29/11/06 for khata registration.
+***
+According to Section 143, Rule 8 and 9 of the Municipal Corporation Act of 1976, Bangalore Mahanagara Palike
+Ward Number 55
+This property has been exempted from tax determination, and its municipal number is 85.
+The value is fixed, and its khata is registered in the name of Smt./Sri R. Krishna
+It is hereby notified that the following details are
+fixed from 1-4-00 to be Rs. 1624.00.
+And this money should be paid within 15 days of receipt of the special notice. Otherwise, this tax
+Action will be taken according to the Municipal Corporations Act of 1976 to recover it with penalty.
+Property Details Annual Value Property Tax Cess Total
+Residential VIL 865/173-00 59.00 232.00
+Non-residential
+Property Tax Details:
+(A) Size of the site: 20x30 sq. ft (B) Building area: sq. ft (C) Zone Non-residential
+) (E) Class (F) Experience (own/rent) (G) Rate: Residential 0.12 Non-residential
+If there are any objections to the above tax determination, the Commissioner should
+submit in writing to the Assistant Revenue Officer, Bangalore Mahanagara Palike.
+Details of taxes
+Serial Number Year Property Tax Cess Amount
+1 2000-01 173-00 59.00 232.00
+2 2001-02 173.00 59.00 232.00
+3 2002-03 173.00 59.00 232.00
+4 2003-04 173.00 59.00 232.00
+5 2004-05 173.00 59.00 232.00
+6 2005-06 173.00 59.00 232.00
+7 2006-07 173.00 59.00 232.00
+Total Amount 1211.00 413.00 1624.00
+Note: 1. This khata registration will be cancelled without prior notice to you if the property is acquired by the B.D.A.
+or on behalf of the government or if any trouble arises from anyone.
+
+=== Page 15 ===
+Document: Death Certificate
+Names: R KRISHNA, MUNIYAMMA, RAMAIAH, PADMAVATHI
+Dates: 24/03/2023, 10/04/2023, 15/04/2023, 12/07/2023, 1999
+
+Kannada:
+ನಂ. ಬಿ.ಬಿ.ಎಂ.ಪಿ 2712036
+ನಮೂನೆ - 6
+ಕರ್ನಾಟಕ ಸರ್ಕಾರ
+ಜನನ ಮತ್ತು ಮರಣಗಳ ಮುಖ್ಯ ರಿಜಿಸ್ಟ್ರಾರರು.
+ಮರಣ ಪ್ರಮಾಣ ಪತ್ರ
+(ನಮೂನೆ ಕಾಯಿದೆ ಅಧ್ಯಾಯ, 1969ರ 12/17ನೇ ವಿಧಿ ಮತ್ತು ಕರ್ನಾಟಕ ಜನನ ಮರಣ ನೋಂದಣಿ ಕಾಯಿದೆ ನಿಯಮ 1999ರ ಪ್ರಕಾರ ನೀಡಲಾಗಿದೆ)
+ಇದು ಬೆಂಗಳೂರು ಜಿಲ್ಲೆಯ ಬೆಂಗಳೂರು ಸ್ಥಳೀಯ ವಲಯದ ಮರಣದ ಮಾಹಿತಿಗಾಗಿ ನೀಡುವ ಪ್ರಮಾಣ ಪತ್ರ
+ಹೆಸರು
+ಲಿಂಗ ಗಂಡು
+ಸ್ಥಳ
+ತಾಯಿಯ ಹೆಸರು ತಂದೆಯ ಹೆಸರು
+ಗಂಡನ/ಹೆಂಡತಿಯ ಹೆಸರು ಖಾಯಂ ವಿಳಾಸ
+ಮರಣದ ಸಮಯದಲ್ಲಿ ಮೃತರ ವಿಳಾಸ:
+ನೋಂದಣಿ ಸಂಖ್ಯೆ ನೋಂದಣಿ ದಿನಾಂಕ
+ದೃಢೀಕರಣ ದಿನಾಂಕ
+ಸಹಿ ಮತ್ತು ಚಿತ್ರವಿರುವ ದೃಢೀಕರಣ ಪ್ರಾಧಿಕಾರ
+ದೃಢೀಕರಣ ನೀಡಿದ ಪ್ರಾಧಿಕಾರಿಯ ವಿಳಾಸ
+ದಿನಾಂಕ ಸಹಿ
+"ಪ್ರತಿಯೊಂದು ಜನನ ಮತ್ತು ಮರಣದ ನೋಂದಣಿಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳ"
+ದಾಖಲೆಯಲ್ಲಿ ನಮೂದಿಸಿದಂತೆ, ಮರಣದ ಕಾರಣಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸುವಂತಿಲ್ಲ. ಪ್ರಕರಣ 17(1) ನೋಡಿ
+
+English:
+No. B.B.M.P 2712036
+Form - 6
+GOVERNMENT OF KARNATAKA
+Chief Registrar of Births and Deaths
+DEATH CERTIFICATE
+(Issued Under Section 12/17 of the RBD Act 1969 and Rule 8/13 of the KRBD Rules, 1999)
+This is to certify that the following information has been taken from the original record of death which is in the register for BBMP.
+Registration of Bengaluru district of Karnataka State
+R KRISHNA Sex Male
+24/03/2023 Place of Death:
+KIMS HOSPITAL, BBMP, Bengaluru, Karnataka
+MUNIYAMMA Name of the Father RAMAIAH
+PADMAVATHI
+Address of deceased at the time of death:
+No 20/4 A M STREET KALASIPALYA, BENGALURU
+BBMP, Bengaluru, Karnataka 560002 Permanent address of the deceased:
+603162/B/D/2023/021513 Date of Registration 10/04/2023
+Date of Approval 15/04/2023
+Address of the Issuing authority Medical Officer
+CHICKPET, Bengaluru District
+Date of Issue 12/07/2023
+Note: For Online Verification please Visit: www.ejanma.kar.nic.in
+
+=== Page 16 ===
+Document: type
+Names: R. KRISHNA
+Dates: 04-02-2025
+Amounts: 288.00, 74.88, 362.88, 0.00, 100.00, 18.00, 481.00
+Survey: 55-821-85
+
+Kannada:
+ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆ
+ಅರ್ಜಿ ಸಂಖ್ಯೆ
+ಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆ
+ಮತ್ತು ಹೆಸರು
+ಪಾವತಿಸಿದ ಸ್ಥಳ :
+ತೆರಿಗೆ ರಸೀತಿ (ಎಂ.ಎ.ಆರ್. 31ಎ ನಿಯಮ 73)
+ರಸೀತಿ ಸಂಖ್ಯೆ
+ದಿನಾಂಕ:
+ಮಾಲೀಕರ
+ಹೆಸರು
+ಸ್ವತ್ತಿನ ವಿಳಾಸ :
+ವಸತಿ ವಲಯ ವರ್ಗೀಕರಣ
+ವಸತಿಯೇತರ ವಲಯ ವರ್ಗೀಕರಣ
+ಪಾವತಿ ವ್ಯವಹಾರ ಸಂಖ್ಯೆ
+ತೆರಿಗೆ ಪಾವತಿ
+ವರ್ಷ
+ಅಸ್ತಿ ತೆರಿಗೆ
+ಉಪಕರಗಳು
+ಒಟ್ಟು ತೆರಿಗೆ
+ಪಡೆದಿರುವ
+ರಿಯಾಯಿತಿ
+ಘನ ತ್ಯಾಜ್ಯ
+ಪಾವತಿಸಬೇಕಾದ
+ಮುಂಗಡ ತೆರಿಗೆ
+ಪಾವತಿಸಲಾದ ಬಾಕಿ
+ಹೊಂದಾಣಿಕೆ
+ಮಾಡಬೇಕಾದ ಮೊತ್ತ
+
+English:
+BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT
+Application No: 1300062037
+SAS Base Application No: 1555015
+PROPERTY TAX RECEIPT (M.A.R. 31A Rule 73)
+Receipt No. 24254483391
+Date: 04-02-2025
+Owner's Name: R. KRISHNA
+Property Address: 85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY NO 50,,
+Old PID No/ Khatha / Survey No: 55-821-85
+Payment Transaction Number: 382740518224
+Tax Paid Year: 2024-2025
+Property Tax: 288.00
+Cesses: 74.88
+Total Tax: 362.88
+Rebate Availed: 0.00
+Penalty: 100.00
+Interest: 18.00
+SWM Cess: 0.00
+Net Tax to be Paid: 481.00
+Advance Tax: 0.00
+Balance Tax Paid: 481.00
+Excess amount to be adjusted: 0.00
+Amount in Words: Rupees Four Hundred And Eighty One only
+
+=== Page 17 ===
+Document: Property Tax Receipt
+Names: R. KRISHNA
+Dates: 07-04-2025, 2025-2026
+Amounts: 705.00, 288.00, 74.88, 362.88, 18.14, 0.00, 360.00
+Survey: 55-821-85
+
+Kannada:
+ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆ
+ಅರ್ಜಿ ಸಂಖ್ಯೆ
+ಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು
+ಎಸ್.ಎ.ಎಸ್. ಮೂಲ ಅರ್ಜಿ ಸಂಖ್ಯೆ
+ಪಾವತಿಸಿದ ಸ್ಥಳ :
+ಆಸ್ತಿ ತೆರಿಗೆ ರಸೀತಿ (ಎಂ.ಎ.ಆರ್. 31ಎ ನಿಯಮ 73)
+ರಸೀತಿ ಸಂಖ್ಯೆ
+ದಿನಾಂಕ:
+ವಸತಿ ವಲಯ ವರ್ಗೀಕರಣ
+ವಸತಿಯೇತರ ವಲಯ ವರ್ಗೀಕರಣ
+ಮಾಲೀಕರ ಹೆಸರು :
+ಸ್ವತ್ತಿನ ವಿಳಾಸ :
+ಪಾವತಿ ವಿಧಾನ
+ಪಾವತಿ ವಿವರ
+ಪಾವತಿ ವ್ಯವಹಾರ ಸಂಖ್ಯೆ:
+ಖಾತಾ/ಸಮೀಕ್ಷೆ ಸಂಖ್ಯೆ:
+ತೆರಿಗೆ ಪಾವತಿ ವರ್ಷ
+ಆಸ್ತಿ ತೆರಿಗೆ
+ಉಪಕರಗಳು
+ಒಟ್ಟು ತೆರಿಗೆ
+ರಿಯಾಯಿತಿ ಪಡೆದಿರುವ
+ದಂಡ
+ಬಡ್ಡಿ
+ಘನತ್ಯಾಜ್ಯ ಉಪಕರ ಮತ್ತು ಬಳಕೆದಾರ ಶುಲ್ಕ
+ಪಾವತಿಸಬೇಕಾದ ನಿವ್ವಳ ತೆರಿಗೆ ಮೊತ್ತ
+ಮುಂಗಡ ತೆರಿಗೆ
+ಪಾವತಿಸಲಾದ ಬಾಕಿ ತೆರಿಗೆ ಮೊತ್ತ
+ಹೊಂದಾಣಿಕೆ ಮಾಡಬೇಕಾದ ಮೊತ್ತ
+
+English:
+BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT
+2025-2026
+Application No:
+Ward No & Name as declared
+SAS Base Application No:
+Payment Location:
+PROPERTY TAX RECEIPT (M.A.R. 31A Rule 73)
+Receipt No:
+Date:
+Residential zone classification declared by tax payer
+Non Residential zone classification declared by tax payer
+Owner's Name:
+Property Address:
+Mode of payment
+Payment Details:
+Payment Transaction Number:
+Old PID No/ Khatha / Survey No:
+Tax Paid Year
+Property Tax
+Cesses
+Total Tax
+Rebate Availed
+Penalty
+Interest
+SWM Cess & User Fee
+Net Tax to be Paid
+Advance Tax
+Balance Tax Paid
+Excess amount to be adjusted
+Amount in Words: Rupees Seven Hundred And Five only
+Please Note: This payment is accepted subject to verification of accounts. If payment instrument is dishonored, then action as per Negotiable Instruments Act will be initiated.
+Further this payment is accepted subject to verification of the property by the BBMP. If the above declaration made under SAS is found to be false action as per BBMP Act 2020
+will be initiated. If the tax-reassessed is more than 5% than the tax remitted under self-declaration, the evaded tax shall be payable together with a penalty equal to the tax
+payable along with interest for the difference amount payable calculated @ 9% p.a. (Note: interest @ 9% p.a. shall be applicable from the AY 2021-22 on wards).
+Terms and conditions: This computation of property tax caping the increase to 20%-25% is subject to verfication of property and verification of previous property tax returns
+filed. The tax payer is liable to pay the balance property tax as per rules in all cases of discrepancies.
+This is a computer generated receipt and does not require a seal and signature.
+
+=== Page 18 ===
+Document: type
+Names: PADMAVATHI, R. KRISHNA, MANGAMMA, ONKARAPPA. N.R.
+Dates: 30-Sep-2024, 06-01-2027
+Amounts: 100
+
+English:
+INDIA NON JUDICIAL
+Government of Karnataka
+e-Stamp
+Certificate No.: IN-KA29670596134680W
+Certificate Issued Date: 30-Sep-2024 01:36 PM
+Account Reference: NONACC (FI)/ kaksfcl08/ RAJAJINAGAR12/KA-RJ
+Unique Doc. Reference: SUBIN-KAKAKSFCL0806354686958670W
+Purchased by: PADMAVATHI
+Description of Document: Article 4 Affidavit
+Property Description: FAMILY TREE AFFIDAVIT
+Consideration Price (Rs.): 0 (Zero)
+First Party: PADMAVATHI
+Second Party: NA
+Stamp Duty Paid By: PADMAVATHI
+Stamp Duty Amount (Rs.): 100 (One Hundred only)
+Please write or type below this line
+FAMILY TREE AFFIDAVIT
+I, PADMAVATHI, W/o. Late. R. KRISHNA, (Mother Name. Late. MANGAMMA ) aged about 55 years, have applied for Attestation of family tree and have submitted my permanent address No.20, A.M. Road, Kalasipalyam, Bangalore-560 002, and details of my family members accordingly.
+
+=== Page 19 ===
+Document: type
+Names: R. KRISHNA, PADMAVATHI, POORNA KUMAR. K, ROOPESH KUMAR. K, LOKESH KUMAR. K, ONKARAPPA N.R., ONKARAPPA.N.R., Gayathri Nagar, Rama Mandira, Pachma vathi
+Dates: 24/03/2023, 30/09/2024, 3.1024, 08-01-2027
+
+English:
+2-
+
+=== Page 20 ===
+Document: type
+Names: LATE. R. KRISHNA, LATE. MANGAMMA, PADMAVATHI, POORNA KUMAR. K, ROOPESH KUMAR. K, LOKESH KUMAR. K, NAGAMANI N
+Dates: 30/09/2024, 15/10/2024
+
+English:
+GOVERNMENT OF KARNATAKA
+REVENUE DEPARTMENT
+ATTESTATION OF FAMILY TREE
+Certificate No: RD5019267665238
+This family tree submitted by Sri/Smt/Kum/ PADMAVATHI S/o/D/o/W/o. Sri/Smt. LATE. R. KRISHNA and
+Smt. LATE. MANGAMMA (Mother Name) resident of NO. 20, A.M. ROAD,, KALASIPALYAM,, BANGALORE,
+560002 address of B.B.M.PVillage City Circle Hobli, Bengaluru North Taluk of Bengaluru District in the State of
+Karnataka, as detailed in e-stamp paper bearing No. IN-KA29670596134680W Dated 30/09/2024 issued by the Department of
+Stamps and Registration as per section 10A of Karnataka Registration Act 1957 below
+Sl.No
+Name and Age
+Relationship with Applicant
+Aadhar Card No/Pan Card No/EPIC
+No
+1
+LATE. R. KRISHNA, 88
+Husband
+Local bodies issued I-Card.:-.
+2
+PADMAVATHI, 67
+Self
+Aadhar Card.:-XXXXXXXX4230
+3
+POORNA KUMAR. K, 40
+Son
+Aadhar Card.:-XXXXXXXX2286
+4
+ROOPESH KUMAR. K, 34
+Son
+Aadhar Card.:-XXXXXXXX1642
+5
+LOKESH KUMAR. K, 31
+Son
+Aadhar Card.:-XXXXXXXX4695
+attested for the purpose of inheritance case / dispute case / pension settlement and obtain survival
+certificate to be produced only before Revenue Department authorities for the above said purposes.
+Note: This is a digitally signed attestation and does not require manual
+signature:
+Date: 15/10/2024
+Acknowledgement No: RD5019267665238
+The Attestation can be verified at www.nadakacheri.karnataka.gov.in
+Name: NAGAMANI N
+Deputy Tahsildar
+City Circle Hobli
+Bengaluru North Taluk
+Bengaluru District.
+
+=== Page 21 ===
+Document: family tree
+Names: PADMAVATHI, LATE. R. KRISHNA, LATE. MANGAMMA, POORNA KUMAR. K, ROOPESH KUMAR. K, LOKESH KUMAR. K, NAGAMANI N
+Dates: 30/09/2024, 15/10/2024
+
+English:
+GOVERNMENT OF KARNATAKA
+REVENUE DEPARTMENT
+ATTESTATION OF FAMILY TREE
+Certificate No: RD5019267665238
+This family tree submitted by Sri/Smt/Kum/ PADMAVATHI S/o/D/o/W/o. Sri/Smt. LATE. R. KRISHNA and
+Smt. LATE. MANGAMMA (Mother Name) resident of NO. 20, A.M. ROAD,, KALASIPALYAM,, BANGALORE,
+560002 address of B.B.M.PVillage City Circle Hobli, Bengaluru North Taluk of Bengaluru District in the State of
+Karnataka, as detailed in e-stamp paper bearing No. IN-KA29670596134680W Dated 30/09/2024 issued by the Department of
+Stamps and Registration as per section 10A of Karnataka Registration Act 1957 below
+Sl.No
+Name and Age
+Relationship with Applicant
+Aadhar Card No/Pan Card No/EPIC
+No
+1 LATE. R. KRISHNA, 88 Husband Local bodies issued I-Card.:-.
+2 PADMAVATHI, 67 Self Aadhar Card.:-XXXXXXXX4230
+3 POORNA KUMAR. K, 40 Son Aadhar Card.:-XXXXXXXX2286
+4 ROOPESH KUMAR. K, 34 Son Aadhar Card.:-XXXXXXXX1642
+5 LOKESH KUMAR. K, 31 Son Aadhar Card. :-XXXXXXXX4695
+attested for the purpose of inheritance case / dispute case / pension settlement and obtain survival
+certificate to be produced only before Revenue Department authorities for the above said purposes.
+Note: This is a digitally signed attestation and does not require manual.
+signature.
+Date: 15/10/2024
+Acknowledgement No: RD5019267665238
+The Attestation can be verified at www.nadakacheri.karnataka.gov.in
+Name: NAGAMANI N
+Deputy Tahsildar
+City Circle Hobli
+Bengaluru North Taluk
+Bengaluru District
