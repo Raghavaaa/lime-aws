@@ -1,0 +1,49 @@
+# Exclude test and demo files
+app.py
+test_app.py
+*.test.py
+*_test.py
+test_*.py
+
+# Exclude documentation
+*.md
+*.txt
+!requirements.txt
+!README.md
+
+# Exclude development files
+.env
+.env.local
+*.log
+logs/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Exclude diagnostics and reports
+diagnostics/
+reports/
+examples/
+
+# Exclude test data
+tests/
+test_*.sh
+*_test.sh
+
+# Exclude temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Exclude database files (if any)
+*.db
+*.sqlite
+
+# Exclude uploads (will be mounted as volume)
+uploads/*
+!uploads/.gitkeep
+

@@ -1,0 +1,164 @@
+version: "3.8"
+
+# Production Docker Compose for LegalIndia
+# =========================================
+#
+# Stack: FastAPI + MongoDB 7.0 + Redis 7
+# Observability: CloudWatch (structured JSON logs)
+# No SigNoz, no ClickHouse - AWS native
+#
+# To run: docker-compose -f docker-compose.prod.yaml up
+
+services:
+  # ===========================================
+  # BACKEND API
+  # ===========================================
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: legalindia-backend
+    restart: unless-stopped
+    ports:
+      - "1001:1001"
+    environment:
+      - ENVIRONMENT=production
+      - PORT=1001
+      - LOG_LEVEL=INFO
+      - ENFORCE_RESIDENCY=true
+      - MONGODB_URL=mongodb://mongodb:27017/legalindia
+      - MONGODB_DB_NAME=legalindia
+      - REDIS_URL=redis://redis:6379/0
+      # Secrets from .env file
+      - CLERK_SECRET_KEY=${CLERK_SECRET_KEY}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:1001/health/ready"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    networks:
+      - legalindia-net
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 2G
+        reservations:
+          cpus: "0.5"
+          memory: 512M
+
+  # ===========================================
+  # BACKGROUND WORKERS (asyncio - no Celery)
+  # ===========================================
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: legalindia-worker
+    restart: unless-stopped
+    command: python -m workers.worker_process --all
+    environment:
+      - ENVIRONMENT=production
+      - WORKER_TYPE=asyncio
+      - LOG_LEVEL=INFO
+      - ENFORCE_RESIDENCY=true
+      - MONGODB_URL=mongodb://mongodb:27017/legalindia
+      - REDIS_URL=redis://redis:6379/0
+      - OCR_CONCURRENCY=2
+      - LLM_CONCURRENCY=5
+      # Secrets
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - legalindia-net
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"
+    deploy:
+      resources:
+        limits:
+          cpus: "4"
+          memory: 4G
+        reservations:
+          cpus: "1"
+          memory: 1G
+
+  # ===========================================
+  # MONGODB 7.0
+  # ===========================================
+  mongodb:
+    image: mongo:7.0
+    container_name: legalindia-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: legalindia
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - legalindia-net
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 4G
+
+  # ===========================================
+  # REDIS 7
+  # ===========================================
+  redis:
+    image: redis:7-alpine
+    container_name: legalindia-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes --maxmemory 1gb --maxmemory-policy volatile-lru
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - legalindia-net
+    deploy:
+      resources:
+        limits:
+          cpus: "1"
+          memory: 1G
+
+networks:
+  legalindia-net:
+    driver: bridge
+
+volumes:
+  mongodb_data:
+  redis_data:

@@ -1,0 +1,178 @@
+---
+# Background Worker Deployment
+# Handles: OCR processing, LLM calls, PDF parsing, Opinion generation
+#
+# CRITICAL: These tasks MUST NOT run in HTTP request handlers
+# Scale: 2-50 replicas based on queue length
+# Region: ap-south-1 (Mumbai) ONLY - Data Residency
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legalindia-worker
+  namespace: legalindia
+  labels:
+    app: legalindia
+    component: worker
+    tier: background
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: legalindia
+      component: worker
+  template:
+    metadata:
+      labels:
+        app: legalindia
+        component: worker
+        tier: background
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "9090"
+    spec:
+      # Node affinity for India region (data residency)
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: topology.kubernetes.io/region
+                    operator: In
+                    values:
+                      - ap-south-1
+                      - ap-south-2
+
+      containers:
+        - name: worker
+          image: ${AWS_ACCOUNT_ID}.dkr.ecr.ap-south-1.amazonaws.com/legalindia-worker:latest
+          imagePullPolicy: Always
+          command: ["python", "-m", "celery", "-A", "workers.celery_app", "worker"]
+          args:
+            - "--loglevel=info"
+            - "--concurrency=4"
+            - "--queues=default,ocr,llm,priority"
+
+          env:
+            - name: ENVIRONMENT
+              value: "production"
+            - name: WORKER_TYPE
+              value: "celery"
+            - name: ENFORCE_RESIDENCY
+              value: "true"
+
+            # MongoDB
+            - name: MONGODB_URL
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: mongodb-url
+
+            # Redis (Celery broker)
+            - name: CELERY_BROKER_URL
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: redis-url
+            - name: CELERY_RESULT_BACKEND
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: redis-url
+
+            # AI Providers
+            - name: DEEPSEEK_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: deepseek-api-key
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: openai-api-key
+
+            # KMS
+            - name: AWS_KMS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: kms-key-id
+
+            # SigNoz
+            - name: OTEL_EXPORTER_OTLP_ENDPOINT
+              value: "http://signoz-otel-collector:4317"
+
+          resources:
+            requests:
+              cpu: "1000m"
+              memory: "1Gi"
+            limits:
+              cpu: "4000m"
+              memory: "4Gi"
+
+          # Workers don't need HTTP probes, use exec
+          livenessProbe:
+            exec:
+              command:
+                - python
+                - -c
+                - "import redis; r = redis.from_url('${CELERY_BROKER_URL}'); r.ping()"
+            initialDelaySeconds: 30
+            periodSeconds: 30
+            timeoutSeconds: 10
+            failureThreshold: 3
+
+      terminationGracePeriodSeconds: 300  # 5 min for task completion
+
+---
+# Worker HPA - Scale based on queue length
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: legalindia-worker-hpa
+  namespace: legalindia
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: legalindia-worker
+  minReplicas: 2
+  maxReplicas: 50
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 60
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 70
+    # Custom metric: Celery queue length
+    # Requires prometheus-adapter configuration
+    - type: External
+      external:
+        metric:
+          name: celery_queue_length
+          selector:
+            matchLabels:
+              queue: default
+        target:
+          type: AverageValue
+          averageValue: "50"
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 30
+      policies:
+        - type: Percent
+          value: 200
+          periodSeconds: 15
+    scaleDown:
+      stabilizationWindowSeconds: 600  # 10 min before scale down
+      policies:
+        - type: Percent
+          value: 10
+          periodSeconds: 120

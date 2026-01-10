@@ -1,0 +1,11 @@
+{% if letterhead and letterhead.name %}
+{{ letterhead.name | uppercase }}
+{{ letterhead.designation }}
+{% if letterhead.enrollment_number %}Enrollment No.: {{ letterhead.enrollment_number }}{% endif %}
+{% if letterhead.bar_council %}{{ letterhead.bar_council }}{% endif %}
+
+{% if letterhead.office_address %}{{ letterhead.office_address }}{% endif %}
+{% if letterhead.phone %}Phone: {{ letterhead.phone }}{% endif %}{% if letterhead.email %} | Email: {{ letterhead.email }}{% endif %}
+
+________________________________________________________________________________
+{% endif %}

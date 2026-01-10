@@ -1,0 +1,90 @@
+# =============================================================================
+# PROTECTED MODULES - Research & Drafting Algorithms
+# =============================================================================
+
+# UDRHE - Case Research 2 (proprietary algorithm)
+services/udrhe/*.py
+!services/udrhe/__init__.py
+
+# Consultation Engine (proprietary)
+modules/consultation_engine/*.py
+!modules/consultation_engine/__init__.py
+
+# Research Engine (proprietary)
+modules/research_engine/*.py
+!modules/research_engine/__init__.py
+
+# Keep compiled binaries (.so files work without source)
+!modules/*/*.so
+!services/*/*.so
+
+# =============================================================================
+# ENVIRONMENT & SECRETS
+# =============================================================================
+.env
+.env.local
+.env.production
+*.pem
+*.key
+credentials.json
+secrets/
+
+# =============================================================================
+# PYTHON
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+.venv/
+
+# =============================================================================
+# IDE & SYSTEM
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# LOGS & TEMP
+# =============================================================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# =============================================================================
+# BACKUP & PROTECTED
+# =============================================================================
+.legalindia_protected_backup/
+backup/
+*.backup
+
+# =============================================================================
+# DATABASE & CACHE
+# =============================================================================
+*.db
+*.sqlite3
+redis-data/
+mongo-data/

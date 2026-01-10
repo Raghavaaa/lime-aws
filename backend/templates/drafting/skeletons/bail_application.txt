@@ -1,0 +1,60 @@
+IN THE COURT OF {{ court_name | uppercase }}
+
+Criminal Misc. Application No. _______ of {{ current_year }}
+
+IN THE MATTER OF:
+
+{{ petitioner_name }}
+{{ petitioner_address }}
+                                                    ... Applicant/Accused
+
+VERSUS
+
+State of ______________
+Through: Station House Officer
+{{ police_station }} Police Station
+                                                    ... Respondent/State
+
+APPLICATION FOR GRANT OF REGULAR BAIL UNDER SECTION 439 OF THE CODE OF CRIMINAL PROCEDURE, 1973
+
+FIR No.: {{ fir_number }}
+Date of FIR: {{ fir_date | format_date_indian }}
+Police Station: {{ police_station }}
+Sections: {{ sections_charged }}
+
+MOST RESPECTFULLY SHOWETH:
+
+1. That the present application is being filed for grant of regular bail to the applicant/accused in connection with FIR No. {{ fir_number }} dated {{ fir_date | format_date_indian }} registered at Police Station {{ police_station }} under Sections {{ sections_charged }}.
+
+{% if arrest_date %}
+2. That the applicant was arrested on {{ arrest_date | format_date_indian }} and has been in custody since then.
+{% endif %}
+
+3. GROUNDS FOR BAIL:
+
+{{ grounds_for_bail }}
+
+4. That the applicant undertakes to:
+   a) Not tamper with evidence or influence witnesses
+   b) Appear before the Court as and when required
+   c) Not leave the jurisdiction without permission
+   d) Cooperate with the investigation
+
+PRAYER:
+
+In view of the facts and circumstances stated above, it is most respectfully prayed that this Hon'ble Court may be pleased to:
+
+a) Grant regular bail to the applicant/accused in the aforesaid case;
+b) Pass any other order(s) as this Hon'ble Court may deem fit and proper in the facts and circumstances of the case.
+
+AND FOR THIS ACT OF KINDNESS, THE APPLICANT AS IN DUTY BOUND SHALL EVER PRAY.
+
+Place: _______________
+Date: {{ current_date }}
+
+                                                    APPLICANT
+                                                    Through Counsel
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}

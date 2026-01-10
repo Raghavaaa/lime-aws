@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Module Control</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 13px;
+        }
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .btn-save {
+            width: 100%;
+            padding: 15px;
+            background: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .btn-save:hover {
+            background: #27ae60;
+        }
+        .alert {
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .char-count {
+            font-size: 12px;
+            color: #999;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: #667eea;">🎯 Module Control Panel</h1>
+    
+    <div id="alert"></div>
+
+    <!-- Property Opinion -->
+    <div class="section">
+        <h2>🏠 Property Opinion</h2>
+        <label>Template (added before user query):</label>
+        <textarea id="propertyTemplate" placeholder="Enter property template..."></textarea>
+        <div class="char-count"><span id="propertyCount">0</span> characters</div>
+        
+        <label style="margin-top: 15px;">Pipeline:</label>
+        <select id="propertyPipeline">
+            <option value="DeepSeek">DeepSeek</option>
+            <option value="LegalBERT,DeepSeek">LegalBERT → DeepSeek</option>
+        </select>
+    </div>
+
+    <!-- Research -->
+    <div class="section">
+        <h2>📚 Research</h2>
+        <label>Template (added before user query):</label>
+        <textarea id="researchTemplate" placeholder="Enter research template..."></textarea>
+        <div class="char-count"><span id="researchCount">0</span> characters</div>
+        
+        <label style="margin-top: 15px;">Pipeline:</label>
+        <select id="researchPipeline">
+            <option value="DeepSeek">DeepSeek</option>
+            <option value="LegalBERT,DeepSeek" selected>LegalBERT → DeepSeek</option>
+        </select>
+    </div>
+
+    <button class="btn-save" onclick="saveAll()">💾 SAVE ALL</button>
+
+    <script>
+        // Update character counts
+        document.getElementById('propertyTemplate').addEventListener('input', (e) => {
+            document.getElementById('propertyCount').textContent = e.target.value.length;
+        });
+        
+        document.getElementById('researchTemplate').addEventListener('input', (e) => {
+            document.getElementById('researchCount').textContent = e.target.value.length;
+        });
+
+        // Load existing templates on page load
+        window.addEventListener('load', async () => {
+            try {
+                // Get token (you need to login first at /api/crm/login)
+                const token = localStorage.getItem('admin_token');
+                
+                if (!token) {
+                    // Auto-login with default credentials
+                    const loginResp = await fetch('http://localhost:8005/api/crm/login', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            email: 'raghavkarta@gmail.com',
+                            password: 'test123'
+                        })
+                    });
+                    
+                    if (loginResp.ok) {
+                        const data = await loginResp.json();
+                        localStorage.setItem('admin_token', data.access_token);
+                        loadTemplates();
+                    } else {
+                        showAlert('Please login first');
+                    }
+                } else {
+                    loadTemplates();
+                }
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        });
+
+        async function loadTemplates() {
+            const token = localStorage.getItem('admin_token');
+            
+            try {
+                // Load property template
+                const propertyResp = await fetch('http://localhost:8005/api/pipeline/template/property_opinion', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                
+                if (propertyResp.ok) {
+                    const data = await propertyResp.json();
+                    document.getElementById('propertyTemplate').value = data.template || '';
+                    document.getElementById('propertyCount').textContent = data.template?.length || 0;
+                }
+                
+                // Load research template
+                const researchResp = await fetch('http://localhost:8005/api/pipeline/template/research', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                
+                if (researchResp.ok) {
+                    const data = await researchResp.json();
+                    document.getElementById('researchTemplate').value = data.template || '';
+                    document.getElementById('researchCount').textContent = data.template?.length || 0;
+                }
+            } catch (error) {
+                console.error('Load error:', error);
+            }
+        }
+
+        async function saveAll() {
+            const token = localStorage.getItem('admin_token');
+            
+            if (!token) {
+                showAlert('Please refresh and login');
+                return;
+            }
+
+            showAlert('Saving...');
+
+            try {
+                // Save Property
+                const propertyTemplate = document.getElementById('propertyTemplate').value;
+                const propertyPipeline = document.getElementById('propertyPipeline').value.split(',');
+                
+                await fetch('http://localhost:8005/api/pipeline/template/set', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        category: 'property_opinion',
+                        template: propertyTemplate,
+                        pipeline_order: propertyPipeline
+                    })
+                });
+
+                // Save Research
+                const researchTemplate = document.getElementById('researchTemplate').value;
+                const researchPipeline = document.getElementById('researchPipeline').value.split(',');
+                
+                await fetch('http://localhost:8005/api/pipeline/template/set', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        category: 'research',
+                        template: researchTemplate,
+                        pipeline_order: researchPipeline
+                    })
+                });
+
+                showAlert('✅ All changes saved!', true);
+
+            } catch (error) {
+                showAlert('Error: ' + error.message);
+            }
+        }
+
+        function showAlert(message, isSuccess = false) {
+            const alertDiv = document.getElementById('alert');
+            alertDiv.innerHTML = `<div class="alert ${isSuccess ? 'alert-success' : ''}">${message}</div>`;
+            setTimeout(() => alertDiv.innerHTML = '', 3000);
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+

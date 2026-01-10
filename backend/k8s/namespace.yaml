@@ -1,0 +1,10 @@
+---
+# Namespace for LegalIndia application
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: legalindia
+  labels:
+    name: legalindia
+    environment: production
+    data-residency: ap-south-1

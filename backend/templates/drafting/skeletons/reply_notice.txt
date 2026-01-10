@@ -1,0 +1,34 @@
+{% include 'blocks/letterhead.txt' %}
+
+REPLY TO LEGAL NOTICE
+
+Date: {{ date_formatted or current_date }}
+
+To,
+{{ respondent_name }}
+{{ respondent_address }}
+
+UNDER INSTRUCTIONS FROM AND ON BEHALF OF MY CLIENT:
+{{ petitioner_name }}
+{{ petitioner_address }}
+
+Subject: {{ subject }}
+
+Sir/Madam,
+
+This is in reply to your Legal Notice dated __________ received by my client on __________.
+
+{{ facts }}
+
+In view of the above, the allegations made in your notice are denied in toto as false, frivolous, vexatious and devoid of any merit.
+
+{{ demand }}
+
+My client reserves all rights to take appropriate legal action against you for issuing such baseless and defamatory notice.
+
+Place: {{ letterhead.office_address.split(',')[-2] if letterhead.office_address else '' }}
+Date: {{ current_date }}
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}

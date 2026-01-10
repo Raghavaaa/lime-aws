@@ -1,0 +1,214 @@
+---
+# Backend API Deployment
+# Handles: Authentication, Research, Property Opinions, Consultation
+#
+# Scale: 2-10 replicas based on CPU/Memory
+# Region: ap-south-1 (Mumbai) ONLY - Data Residency
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legalindia-backend
+  namespace: legalindia
+  labels:
+    app: legalindia
+    component: backend
+    tier: api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: legalindia
+      component: backend
+  template:
+    metadata:
+      labels:
+        app: legalindia
+        component: backend
+        tier: api
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "1001"
+        prometheus.io/path: "/metrics"
+    spec:
+      # Node affinity for India region (data residency)
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: topology.kubernetes.io/region
+                    operator: In
+                    values:
+                      - ap-south-1
+                      - ap-south-2  # Hyderabad fallback
+
+      containers:
+        - name: backend
+          image: ${AWS_ACCOUNT_ID}.dkr.ecr.ap-south-1.amazonaws.com/legalindia-backend:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 1001
+              name: http
+
+          # Environment variables
+          env:
+            - name: ENVIRONMENT
+              value: "production"
+            - name: PORT
+              value: "1001"
+            - name: ENFORCE_RESIDENCY
+              value: "true"
+
+            # MongoDB (from secret)
+            - name: MONGODB_URL
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: mongodb-url
+            - name: MONGODB_DB_NAME
+              value: "legalindia"
+
+            # Redis (from secret)
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: redis-url
+
+            # Clerk Auth (from secret)
+            - name: CLERK_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: clerk-secret-key
+
+            # AI Providers (from secret)
+            - name: DEEPSEEK_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: deepseek-api-key
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: openai-api-key
+
+            # KMS (envelope encryption)
+            - name: AWS_KMS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: legalindia-secrets
+                  key: kms-key-id
+
+            # SigNoz
+            - name: OTEL_EXPORTER_OTLP_ENDPOINT
+              value: "http://signoz-otel-collector:4317"
+            - name: SIGNOZ_ENDPOINT
+              value: "signoz-otel-collector:4317"
+
+          # Resource limits
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "512Mi"
+            limits:
+              cpu: "2000m"
+              memory: "2Gi"
+
+          # Health probes
+          livenessProbe:
+            httpGet:
+              path: /health/live
+              port: 1001
+            initialDelaySeconds: 10
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 3
+
+          readinessProbe:
+            httpGet:
+              path: /health/ready
+              port: 1001
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            timeoutSeconds: 10
+            failureThreshold: 3
+
+          # Startup probe (slow start allowed)
+          startupProbe:
+            httpGet:
+              path: /health/live
+              port: 1001
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 30  # 150 seconds to start
+
+      # Graceful shutdown
+      terminationGracePeriodSeconds: 30
+
+---
+# Backend Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: legalindia-backend
+  namespace: legalindia
+  labels:
+    app: legalindia
+    component: backend
+spec:
+  selector:
+    app: legalindia
+    component: backend
+  ports:
+    - port: 80
+      targetPort: 1001
+      protocol: TCP
+      name: http
+  type: ClusterIP
+
+---
+# Horizontal Pod Autoscaler
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: legalindia-backend-hpa
+  namespace: legalindia
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: legalindia-backend
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 80
+  behavior:
+    scaleDown:
+      stabilizationWindowSeconds: 300  # 5 min cooldown before scale down
+      policies:
+        - type: Percent
+          value: 25
+          periodSeconds: 60
+    scaleUp:
+      stabilizationWindowSeconds: 60  # 1 min before scale up
+      policies:
+        - type: Percent
+          value: 100
+          periodSeconds: 15
+        - type: Pods
+          value: 4
+          periodSeconds: 15
+      selectPolicy: Max

@@ -1,0 +1,136 @@
+# Core Framework
+fastapi
+uvicorn
+uvloop
+gunicorn
+starlette
+
+# Database
+motor
+pymongo
+aioredis
+redis
+
+# Authentication & Security
+bcrypt
+cryptography
+passlib
+PyJWT
+python-jose
+
+# Data Validation
+pydantic
+pydantic-settings
+pydantic_core
+email-validator
+
+# HTTP & Networking
+httpx
+httpcore
+httptools
+requests
+certifi
+urllib3<3
+idna
+charset-normalizer
+
+# Document Processing
+pdf2image
+pdfminer.six
+pdfplumber
+pikepdf
+pillow==10.4.0
+PyPDF2
+pypdfium2==4.30.0
+PyMuPDF
+python-docx
+reportlab
+pytesseract
+lxml
+
+# AI & ML
+huggingface-hub
+langdetect
+tenacity
+
+# Data Processing
+numpy==1.26.4
+pandas
+matplotlib
+
+# Utilities
+click
+python-dateutil
+python-dotenv
+python-multipart
+PyYAML
+Jinja2
+MarkupSafe
+loguru
+tqdm
+cachetools
+watchfiles
+
+# Async Support
+anyio
+sniffio
+async-timeout
+h11
+
+# Typing & Validation
+typing_extensions
+typing-inspection
+annotated-types
+
+# JSON Schema
+jsonschema
+jsonschema-specifications
+referencing
+rpds-py
+attrs
+
+# Rate Limiting
+slowapi
+
+# Testing
+pytest
+pytest-asyncio
+pluggy
+iniconfig
+tomli
+
+# Document Pipeline v2
+rapidfuzz
+indic-transliteration
+img2table
+camelot-py[cv]
+surya-ocr==0.4.0
+
+# Database (PostgreSQL for future)
+asyncpg
+
+# Misc Dependencies
+packaging
+psutil
+filelock
+fsspec
+wrapt
+Deprecated
+humanize
+six
+zipp
+contourpy
+cycler
+fonttools
+kiwisolver
+pyparsing
+pytz
+tzdata
+defusedxml
+networkx
+sympy
+mpmath
+toml
+exceptiongroup
+backports.asyncio.runner; python_version < "3.11"
+boto3

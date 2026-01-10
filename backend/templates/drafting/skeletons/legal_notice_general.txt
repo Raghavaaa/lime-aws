@@ -1,0 +1,38 @@
+{% include 'blocks/letterhead.txt' %}
+
+LEGAL NOTICE
+
+Date: {{ date_formatted or current_date }}
+
+To,
+{{ respondent_name }}
+{{ respondent_address }}
+
+UNDER INSTRUCTIONS FROM AND ON BEHALF OF MY CLIENT:
+{{ petitioner_name }}
+{{ petitioner_address }}
+
+Subject: {{ subject }}
+
+Sir/Madam,
+
+Under instructions from and on behalf of my client, whose name and address appears hereinabove, I do hereby serve upon you this Legal Notice as under:
+
+FACTS:
+
+{{ facts }}
+
+DEMAND:
+
+{{ demand }}
+
+You are hereby called upon to {{ demand | truncate(100) }} within {{ time_limit or '15 days' }} from the date of receipt of this notice, failing which my client shall be constrained to initiate appropriate legal proceedings against you, civil and/or criminal, at your sole risk, cost and consequences.
+
+A copy of this notice is being retained for record and further proceedings.
+
+Place: {{ letterhead.office_address.split(',')[-2] if letterhead.office_address else '' }}
+Date: {{ current_date }}
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}

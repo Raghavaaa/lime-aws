@@ -1,0 +1,40 @@
+{% include 'blocks/letterhead.txt' %}
+
+LEGAL NOTICE UNDER THE CONSUMER PROTECTION ACT, 2019
+
+Date: {{ date_formatted or current_date }}
+
+To,
+{{ respondent_name }}
+{{ respondent_address }}
+
+UNDER INSTRUCTIONS FROM AND ON BEHALF OF MY CLIENT:
+{{ petitioner_name }}
+{{ petitioner_address }}
+
+Subject: Legal Notice for deficiency in service / defect in goods regarding {{ product_service }}
+
+Sir/Madam,
+
+Under instructions from and on behalf of my client, I do hereby serve upon you this Legal Notice as under:
+
+1. That my client purchased/availed {{ product_service }} from you{% if purchase_date %} on {{ purchase_date | format_date_indian }}{% endif %}{% if invoice_number %} vide Invoice/Receipt No. {{ invoice_number }}{% endif %}{% if amount_paid %} for a sum of Rs. {{ amount_paid | format_amount }}/-{% endif %}.
+
+2. DEFECT/DEFICIENCY:
+
+{{ defect_description }}
+
+3. RELIEF SOUGHT:
+
+{{ relief_sought }}
+
+4. You are hereby called upon to redress the grievance of my client as mentioned above within 15 days from the date of receipt of this notice, failing which my client shall be constrained to file a complaint before the appropriate Consumer Forum under the Consumer Protection Act, 2019, seeking compensation for the deficiency/defect along with costs and damages, at your sole risk and consequences.
+
+A copy of this notice is being retained for record and further proceedings.
+
+Place: {{ letterhead.office_address.split(',')[-2] if letterhead.office_address else '' }}
+Date: {{ current_date }}
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}

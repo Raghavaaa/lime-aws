@@ -1,0 +1,65 @@
+IN THE COURT OF {{ court_name | uppercase }}
+
+COMPLAINT UNDER SECTION 138 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881
+
+Complaint Case No. _______ of {{ current_year }}
+
+IN THE MATTER OF:
+
+{{ petitioner_name }}
+{{ petitioner_address }}
+                                                    ... Complainant
+
+VERSUS
+
+{{ respondent_name }}
+{{ respondent_address }}
+                                                    ... Accused
+
+The Complainant above-named most respectfully submits as under:
+
+1. That the complainant is a respectable person residing at the address mentioned above.
+
+2. That the accused is known to the complainant and is residing at the address mentioned above.
+
+3. That the accused issued a cheque bearing No. {{ cheque_number }} dated {{ cheque_date | format_date_indian }} drawn on {{ bank_name }}{% if bank_branch %}, {{ bank_branch }} Branch{% endif %} for a sum of Rs. {{ amount_figures | format_amount }}/- ({{ amount_words }}) in favour of the complainant.
+
+4. That the said cheque was issued towards {{ transaction_context or 'discharge of legally enforceable debt/liability' }}.
+
+5. That when the said cheque was presented for encashment, the same was dishonoured by the bank on {{ dishonor_date | format_date_indian }} with the endorsement "{{ dishonor_reason }}".
+
+6. That the complainant issued a legal notice dated __________ to the accused demanding payment of the cheque amount within 15 days, which was duly served upon the accused.
+
+7. That despite receipt of the said notice, the accused has failed to make the payment within the stipulated period of 15 days.
+
+8. That the cause of action arose on:
+   a) {{ cheque_date | format_date_indian }} when the cheque was issued
+   b) {{ dishonor_date | format_date_indian }} when the cheque was dishonoured
+   c) __________ when the notice was sent
+   d) __________ when the notice was received by the accused
+   e) __________ when the statutory period of 15 days expired
+
+9. That this complaint is being filed within the period of limitation.
+
+PRAYER:
+
+It is, therefore, most respectfully prayed that:
+
+a) Summons be issued to the accused;
+b) The accused be tried and punished under Section 138 of the Negotiable Instruments Act, 1881;
+c) The accused be directed to pay compensation to the complainant under Section 357 of Cr.P.C.
+
+AND FOR THIS ACT OF KINDNESS, THE COMPLAINANT SHALL EVER PRAY.
+
+Place: _______________
+Date: {{ current_date }}
+
+                                                    COMPLAINANT
+
+VERIFICATION
+
+I, {{ petitioner_name }}, the complainant above-named, do hereby verify that the contents of the above complaint are true and correct to my knowledge and belief.
+
+Verified at _____________ on this {{ current_date }}.
+
+                                                    COMPLAINANT

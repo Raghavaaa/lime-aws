@@ -1,0 +1,38 @@
+{% include 'blocks/letterhead.txt' %}
+
+LEGAL NOTICE UNDER SECTION 138 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881
+
+Date: {{ date_formatted or current_date }}
+
+To,
+{{ respondent_name }}
+{{ respondent_address }}
+
+UNDER INSTRUCTIONS FROM AND ON BEHALF OF MY CLIENT:
+{{ petitioner_name }}
+{{ petitioner_address }}
+
+Subject: Legal Notice for dishonour of cheque bearing No. {{ cheque_number }} dated {{ cheque_date | format_date_indian }} for Rs. {{ amount_figures | format_amount }}/- ({{ amount_words }})
+
+Sir/Madam,
+
+Under instructions from and on behalf of my client, whose name and address appears hereinabove, I do hereby serve upon you this Legal Notice as under:
+
+1. That my client states that you had issued a cheque bearing No. {{ cheque_number }} dated {{ cheque_date | format_date_indian }} drawn on {{ bank_name }}{% if bank_branch %}, {{ bank_branch }} Branch{% endif %} for a sum of Rs. {{ amount_figures | format_amount }}/- ({{ amount_words }}) in favour of my client.
+
+2. That the said cheque was issued by you towards {{ transaction_context or 'discharge of your legal liability' }}.
+
+3. That when the said cheque was presented by my client through their banker for encashment, the same was returned unpaid/dishonoured by the bank on {{ dishonor_date | format_date_indian }} with the remarks "{{ dishonor_reason }}".
+
+4. That the dishonour of the said cheque has caused great loss, damage, mental agony and harassment to my client.
+
+5. That you are, therefore, called upon to pay the said amount of Rs. {{ amount_figures | format_amount }}/- ({{ amount_words }}) to my client within 15 days from the date of receipt of this notice, failing which my client shall be constrained to initiate appropriate legal proceedings against you under Section 138 of the Negotiable Instruments Act, 1881 and you shall be liable to be punished with imprisonment for a term which may extend to two years and with fine which may extend to twice the amount of the cheque, besides cost of litigation, at your sole risk and consequences.
+
+6. That a copy of this notice is being retained for further proceedings.
+
+Place: {{ letterhead.office_address.split(',')[-2] if letterhead.office_address else '' }}
+Date: {{ current_date }}
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}

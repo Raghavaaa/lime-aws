@@ -1,0 +1,39 @@
+{% include 'blocks/letterhead.txt' %}
+
+NOTICE FOR EVICTION
+
+Date: {{ date_formatted or current_date }}
+
+To,
+{{ respondent_name }}
+{{ respondent_address }}
+
+FROM:
+{{ petitioner_name }}
+{{ petitioner_address }}
+
+Subject: Notice for Eviction of premises situated at {{ property_address }}
+
+Sir/Madam,
+
+Under instructions from my client, the landlord of the premises described below, I hereby serve upon you this Notice for Eviction as under:
+
+PREMISES: {{ property_address }}
+{% if tenancy_start_date %}TENANCY COMMENCED: {{ tenancy_start_date | format_date_indian }}{% endif %}
+{% if monthly_rent %}MONTHLY RENT: Rs. {{ monthly_rent | format_amount }}/-{% endif %}
+{% if rent_arrears %}RENT ARREARS: Rs. {{ rent_arrears | format_amount }}/-{% endif %}
+
+GROUND FOR EVICTION: {{ eviction_ground }}
+
+You are hereby called upon to vacate and hand over peaceful vacant possession of the above-described premises to my client within {{ notice_period or '30 days' }} from the date of receipt of this notice{% if rent_arrears %}, along with payment of all arrears of rent amounting to Rs. {{ rent_arrears | format_amount }}/-{% endif %}.
+
+In the event of your failure to comply with this notice, my client shall be constrained to initiate appropriate legal proceedings for your eviction before the competent court/authority, at your sole risk, cost and consequences.
+
+A copy of this notice is being retained for record and further proceedings.
+
+Place: {{ letterhead.office_address.split(',')[-2] if letterhead.office_address else '' }}
+Date: {{ current_date }}
+
+{{ letterhead.name }}
+{{ letterhead.designation }}
+Enrollment No.: {{ letterhead.enrollment_number }}
