@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-10T23:50:49.588861",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are providing the FIRST RESPONSE in a legal consultation.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\n\n\nTASK:\n1. Start with the framework slice provided below\n2. Ask the question provided\n3. Total response: 150-250 words\n\nFRAMEWORK SLICE:\nUnder Section 34 of the Trade Marks Act, 1999, the rights of a prior user are protected against a later registered proprietor. The statutory defense is complete if continuous use predating registration is established. The leading authority i",
+  "response": "Under Section 34 of the Trade Marks Act, 1999, a prior user who has continuously used a trademark before the date of registration of an identical or deceptively similar mark is entitled to a statutory defense against infringement. This right is established by the Supreme Court in *Ramdev Food Products v. Arvindbhai*, which confirms that honest prior use is a complete defense against a later registered proprietor.\n\nTo substantiate this defense, you must provide documentary evidence demonstrating continuous use from a date earlier than the plaintiff's registration date and your user date.\n\nWhat documents do you have to support your position?"
+}

@@ -1,0 +1,43 @@
+{
+  "page": 17,
+  "doc_type": "property tax receipt",
+  "text_english": "BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT\nApplication No: 1300062037\nWard No & Name as declared 182-Padmanabhanagar\nSAS Base Application No: 1555015\nPayment Location : HDFC\nPROPERTY TAX RECEIPT (M.A.R. 31A Rule 73)\nReceipt No. 25261080800 Date: 07-04-2025\nResidential zone classification declared by tax payer D\nNon Residential zone classification declared by tax payer\nOwner's Name : R. KRISHNA Property Address: 85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY\nNO 50,,\nOld PID No/ Khatha / Survey No : 55-821-85\nMode of payment Online / Cheque/DD/PO/Cash\nPayment Details: Full Payment Payment Transaction Number: 105944918225\nTax Paid Year: 2025-2026\nProperty Tax: 288.00\nCesses: 74.88\nTotal Tax: 362.88\nRebate Availed: 18.14\nPenalty: 0.00\nInterest: 0.00\nSWM Cess & User Fee: 360.00\nNet Tax to be Paid: 705.00\nAdvance Tax: 0.00\nBalance Tax Paid: 705.00\nExcess amount to be adjusted: 0.00\nAmount in Words: Rupees Seven Hundred And Five only\nThis is a computer generated receipt and does not require a seal and signature.",
+  "text_kannada": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆ\nಅರ್ಜಿ ಸಂಖ್ಯೆ\nಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆ\nಮತ್ತು ಹೆಸರು\nಎಸ್.ಎ.ಎಸ್. ಮೂಲ ಅರ್ಜಿ ಸಂಖ್ಯೆ\nಪಾವತಿಸಿದ ಸ್ಥಳ :\nಸ್ವತ್ತಿನ ವಿಳಾಸ :\nಪಾವತಿ ವ್ಯವಹಾರ ಸಂಖ್ಯೆ\nಪಾವತಿ ವಿವರ\nಪಾವತಿಸಬೇಕಾದ\nತೆರಿಗೆ ಪಾವತಿ\nಆಸ್ತಿ ತೆರಿಗೆ\nಉಪಕರಗಳು\nಒಟ್ಟು ತೆರಿಗೆ\nರಿಯಾಯಿತಿ\nದಂಡ\nಬಡ್ಡಿ\nಘನ ತ್ಯಾಜ್ಯ\nಉಪಕರ ಮತ್ತು\nಬಳಕೆದಾರ ಶುಲ್ಕ\nನಿವ್ವಳ ತೆರಿಗೆ ಮೊತ್ತ\nಮುಂಗಡ ತೆರಿಗೆ\nಪಾವತಿಸಲಾದ ಬಾಕಿ\nಹೊಂದಾಣಿಕೆ\nಮಾಡಬೇಕಾದ ಮೊತ್ತ\nಪಡೆದಿರುವ\nವರ್ಷ",
+  "names": [
+    "R. KRISHNA"
+  ],
+  "dates": [
+    "07-04-2025",
+    "2025-2026"
+  ],
+  "amounts": [
+    "288.00",
+    "74.88",
+    "362.88",
+    "18.14",
+    "0.00",
+    "0.00",
+    "360.00",
+    "705.00",
+    "0.00",
+    "705.00",
+    "0.00"
+  ],
+  "survey_numbers": [
+    "55-821-85"
+  ],
+  "addresses": [
+    "182-Padmanabhanagar",
+    "85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY NO 50,,"
+  ],
+  "key_data": {
+    "application_no": "1300062037",
+    "receipt_no": "25261080800",
+    "date": "07-04-2025",
+    "property_address": "85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY NO 50,,",
+    "total_tax": "362.88",
+    "net_tax": "705.00",
+    "amount_paid": "705.00",
+    "owner_name": "R. KRISHNA"
+  }
+}

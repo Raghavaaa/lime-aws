@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:59:20.000086",
+  "session_id": "cbd19ad0-b4c7-467c-96a4-64d3300f5016",
+  "turn_number": 4,
+  "user_input": "They registered in 2015 based on their application. I do not know if they claim earlier use.",
+  "shell_output_text": "What triggered this dispute?",
+  "llm_response": "Did you discover their 2015 registration first, or did they send a legal notice objecting to your use since 2013?",
+  "mode": "question_only",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}

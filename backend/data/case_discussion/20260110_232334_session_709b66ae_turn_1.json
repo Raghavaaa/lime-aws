@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:23:34.259373",
+  "session_id": "709b66ae-4777-4e87-b169-ddaf3ab4af82",
+  "turn_number": 1,
+  "user_input": "MongoDB test now",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "The initial step in any legal matter is to correctly identify your procedural posture, as this dictates the applicable legal framework, strategy, and burden of proof. The law distinguishes between a party who must answer allegations (the defender or respondent) and a party who initiates proceedings to seek a remedy (the claimant or plaintiff). Your position determines the structure of your legal arguments, the evidence you must marshal, and the procedural rules you must follow. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": null,
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

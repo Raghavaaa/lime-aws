@@ -130,6 +130,7 @@ property_opinion_deterministic_router = safe_import("routes.property_opinion_det
 property_folders_router = safe_import("routes.property_folders", "Property Folders")
 property_health_router = safe_import("routes.property_opinion_health", "Property Opinion Health")
 property_opinion_3_router = safe_import("modules.property_opinion_3.router", "Property Opinion 3 (PO3)")
+property_opinion_workflow_router = safe_import("routes.property_opinion_workflow", "Property Opinion Workflow")
 
 # Storage & OCR
 storage_router = safe_import("routes.storage", "Storage")
@@ -348,6 +349,8 @@ def create_app() -> FastAPI:
         app.include_router(property_health_router)
     if property_opinion_3_router:
         app.include_router(property_opinion_3_router, prefix="/api")
+    if property_opinion_workflow_router:
+        app.include_router(property_opinion_workflow_router)  # Has /api/property-opinion prefix
 
     # Storage & OCR
     if storage_router:

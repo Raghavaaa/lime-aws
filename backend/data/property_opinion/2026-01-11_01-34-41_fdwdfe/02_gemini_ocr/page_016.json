@@ -1,0 +1,40 @@
+{
+  "page": 16,
+  "doc_type": "property tax receipt",
+  "text_english": "BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT\nApplication No: 1300062037\nSAS Base Application No: 1555015\nPROPERTY TAX RECEIPT (M.A.R. 31A Rule 73)\nReceipt No: 24254483391\nDate: 04-02-2025\nOwner's Name: R. KRISHNA\nProperty Address: 85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY NO 50,\nPayment Transaction Number: 382740518224\nTax Paid Year: 2024-2025\nProperty Tax: 288.00\nCesses: 74.88\nTotal Tax: 362.88\nRebate Availed: 0.00\nPenalty: 100.00\nInterest: 18.00\nSWM Cess: 0.00\nNet Tax to be Paid: 481.00\nAdvance Tax: 0.00\nBalance Tax Paid: 481.00\nExcess amount to be adjusted: 0.00\nAmount in Words: Rupees Four Hundred And Eighty One only\nWard No & Name as declared: 182- Padmanabhanagar\nPayment Location: HDFC\nResidential zone classification declared by tax payer: D\nNon Residential zone classification declared by tax payer\nOld PID No/Khatha / Survey No: 55-821-85\nMode of payment: Online/Cheque /DD/PO/Cash\nPayment Details: Full Payment",
+  "text_kannada": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆ\nಅರ್ಜಿ ಸಂಖ್ಯೆ\nಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆ\nಮತ್ತು ಹೆಸರು\nಎಸ್.ಎ.ಎಸ್. ಮೂಲ ಅರ್ಜಿ ಸಂಖ್ಯೆ\nಪಾವತಿಸಿದ ಸ್ಥಳ :\nತೆರಿಗೆ ರಶೀದಿ (ಎಂ.ಎ.ಆರ್. 31ಎ ನಿಯಮ 73)\nರಸೀತಿ ಸಂಖ್ಯೆ\nದಿನಾಂಕ:\nಮಾಲೀಕರ\nಹೆಸರು\nಸ್ವತ್ತಿನ ವಿಳಾಸ :\nಪಾವತಿ ವ್ಯವಹಾರ ಸಂಖ್ಯೆ :\nತೆರಿಗೆ ಪಾವತಿ\nವರ್ಷ\nಅಸ್ತಿ ತೆರಿಗೆ\nಉಪಕರಗಳು\nಒಟ್ಟು ತೆರಿಗೆ\nಪಡೆದಿರುವ\nರಿಯಾಯಿತಿ\nದಂಡ\nಬಡ್ಡಿ\nಘನ ತ್ಯಾಜ್ಯ\nಉಪಕರ\nಪಾವತಿಸಬೇಕಾದ\nನಿವ್ವಳ ತೆರಿಗೆ ಮೊತ್ತ\nಮುಂಗಡ ತೆರಿಗೆ\nಪಾವತಿಸಲಾದ ಬಾಕಿ\nತೆರಿಗೆ ಮೊತ್ತ\nಹೊಂದಾಣಿಕೆ\nಮಾಡಬೇಕಾದ ಮೊತ್ತ",
+  "names": [
+    "R. KRISHNA",
+    "Padmanabhanagar"
+  ],
+  "dates": [
+    "04-02-2025"
+  ],
+  "amounts": [
+    "288.00",
+    "74.88",
+    "362.88",
+    "0.00",
+    "100.00",
+    "18.00",
+    "0.00",
+    "481.00",
+    "0.00",
+    "481.00",
+    "0.00"
+  ],
+  "survey_numbers": [
+    "55-821-85"
+  ],
+  "addresses": [
+    "85 5TH CROSS KUMARSWAMY LAYOUT 2ND STAGE GOVINAYAKANA HALLI SY NO 50,,"
+  ],
+  "key_data": {
+    "application_no": "1300062037",
+    "receipt_no": "24254483391",
+    "owner_name": "R. KRISHNA",
+    "total_tax": "362.88",
+    "tax_paid": "481.00",
+    "date": "04-02-2025"
+  }
+}

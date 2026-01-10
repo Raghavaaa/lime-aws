@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:59:32.605981",
+  "session_id": "cbd19ad0-b4c7-467c-96a4-64d3300f5016",
+  "turn_number": 5,
+  "user_input": "I believe they only started using after filing. My concern is they will sue me for infringement.",
+  "shell_output_text": "Let me understand the strategic heart of this matter. What is your biggest concern about this matter?",
+  "llm_response": "This moment is critical because your Section 34 defense under the Trade Marks Act, 1999, hinges on proving continuous prior use from a date earlier than the registered proprietor's date of registration (2015) and their first use. The invoices from 2013 and 2014 are foundational, but The period from your start in 2013 through to the registration in 2015 must be evidenced without significant interruption. Any substantial gap weakens your claim to \"continuous bona fide use,\" giving the registered owner a decisive advantage. The strategic fork is now clear: you must either **immediately consolidate and fortify your evidence chain** to prove continuity, or **prepare for a high-risk legal confrontation** with a vulnerable defense. Your biggest risk is an **ex parte interim injunction**. The registered owner, upon discovering your use, is likely to file for an injunction alleging infringement. The court, seeing a valid registration certificate from 2015, will grant an *ad interim* injunction unless you can *immediately* demonstrate a serious triable issue\u2014namely, your prior use defense under Section 34. If your evidence appears fragmented or shows gaps, the injunction will be granted. This would force an immediate cessation of your business under that mark, causing irreparable financial damage and loss of goodwill long before a full trial. The question of damages is secondary; an injunction is the existential threat. Your advertisements and testimonials must be dated and linked to the specific mark. Are your 2013-2014 invoices consistent in branding? Do",
+  "mode": "hinge",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}

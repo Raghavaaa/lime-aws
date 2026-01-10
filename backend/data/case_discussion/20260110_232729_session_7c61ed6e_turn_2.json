@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:27:29.440432",
+  "session_id": "7c61ed6e-f41d-4025-9005-d7312b08c6d5",
+  "turn_number": 2,
+  "user_input": "I am defending against a trademark claim",
+  "shell_output_text": "What documents do you have to support your position?",
+  "llm_response": "To build your defense, what documents do you have to support your position?",
+  "mode": "question_only",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}

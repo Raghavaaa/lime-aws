@@ -1,0 +1,22 @@
+{
+  "page": 1,
+  "doc_type": "property document",
+  "text_english": "Property Document - Test\nOwner: Test Owner\nProperty Address: 123 Test Street, Mumbai\nSurvey Number: SN-123/456",
+  "text_kannada": null,
+  "names": [
+    "Test Owner"
+  ],
+  "dates": [],
+  "amounts": [],
+  "survey_numbers": [
+    "SN-123/456"
+  ],
+  "addresses": [
+    "123 Test Street, Mumbai"
+  ],
+  "key_data": {
+    "owner": "Test Owner",
+    "address": "123 Test Street, Mumbai",
+    "survey_number": "SN-123/456"
+  }
+}

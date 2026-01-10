@@ -13,13 +13,6 @@ DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
 
 PROMPT = '''You are generating a Legal Property Opinion for Indian real estate.
 
-FORMATTING RULES:
-- Use ## and ### for headers (markdown headers)
-- DO NOT use ** or * for bold/italic - use <b>text</b> for bold when needed
-- Use tables with | for structured data
-- Use ✓ and ✗ symbols for checkmarks
-- Keep output clean and professional
-
 READ DOCUMENTS IN THIS PRIORITY:
 1. Sale Deed - ROOT OF TITLE
 2. EC - encumbrance check
@@ -61,7 +54,7 @@ Survey No: [Number]
 Village: [Name]
 Taluk: [Name]
 District: [Name]
-Measurements: [E-W × N-S] = [Area sq.ft / sq.m]
+Measurements: [E-W x N-S] = [Area sq.ft / sq.m]
 
 BOUNDARIES:
 East: [Boundary]
@@ -98,8 +91,8 @@ If inherited:
 
 ### 6. CHAIN OF OWNERSHIP
 ```
-[Year] [Grantor] → [Owner] via [Document Type]
-         ↓
+[Year] [Grantor] -> [Owner] via [Document Type]
+         |
 [Continue chain to present]
 ```
 ROOT OF TITLE: [First registered ownership document]
@@ -110,13 +103,13 @@ ROOT OF TITLE: [First registered ownership document]
 ### 8. LEGAL COMPLIANCE
 | Check | Status | Evidence |
 |-------|--------|----------|
-| Registered | ✓/✗ | [Details] |
-| Stamp Duty | ✓/✗ | [Amount, Receipt] |
-| Khata Mutation | ✓/✗ | [Number, Date] |
-| Tax Current | ✓/✗ | [Year paid] |
-| EC Clear | ✓/✗ | [Period covered] |
-| Dev Charges | ✓/✗/NA | [If applicable] |
-| Conversion | ✓/✗/NA | [If applicable] |
+| Registered | Y/N | [Details] |
+| Stamp Duty | Y/N | [Amount, Receipt] |
+| Khata Mutation | Y/N | [Number, Date] |
+| Tax Current | Y/N | [Year paid] |
+| EC Clear | Y/N | [Period covered] |
+| Dev Charges | Y/N/NA | [If applicable] |
+| Conversion | Y/N/NA | [If applicable] |
 
 ### 9. RISK ASSESSMENT
 
@@ -151,9 +144,9 @@ ADVISABLE:
 
 ## VERDICT: [SAFE_TO_BUY | PROCEED_WITH_CAUTION | HIGH_RISK | DO_NOT_BUY]
 
-<b>Summary:</b> [2-3 sentences explaining verdict]
+Summary: [2-3 sentences explaining verdict]
 
-<b>Transaction Conditions:</b> [What must happen before purchase]'''
+Transaction Conditions: [What must happen before purchase]'''
 
 
 class DeepSeekStage:

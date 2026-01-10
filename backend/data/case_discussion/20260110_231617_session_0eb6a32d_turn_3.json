@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:16:17.949530",
+  "session_id": "0eb6a32d-f481-4365-9fe5-d79cf5ac36c6",
+  "turn_number": 3,
+  "user_input": "I want to prevent the registered owner from stopping me from using my unregistered mark.",
+  "shell_output_text": "Who is the opposing party?",
+  "llm_response": "Please identify the opposing party in this trademark dispute.",
+  "mode": "question_only",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}

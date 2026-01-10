@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:25:11.183896",
+  "session_id": "72874552-4d7d-48cb-8745-73f24a5b9938",
+  "turn_number": 1,
+  "user_input": "test",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "The initial step in any legal consultation is to establish the precise nature of the dispute. The applicable legal framework is determined by whether you are in an offensive or defensive posture. This distinction dictates the procedural rules, burden of proof, available remedies, and overall litigation strategy. If you are asserting a claim, you are the claimant or plaintiff, initiating legal action to enforce a right or seek redress. The legal framework will focus on substantiating your cause of action. If you are defending against a claim, you are the respondent or defendant, answering allegations made against you. The framework here centers on rebutting the claimant's case and raising permissible defenses. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": null,
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

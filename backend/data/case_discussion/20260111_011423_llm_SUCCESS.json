@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-11T01:14:23.219208",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are initiating a STRATEGIC legal consultation.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\nUSER'S SITUATION:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"New\ntrademark registered in 2015 and there is another unregister. but used from 2013 . so how the un\"\n\nFRAMEWORK CONTEXT (reference briefly, do not lecture):\nUnder Section 34 of the Trade Marks Act, 1999, the rights of a prior user are protected against a later registered proprietor. The statutory defen",
+  "response": "The strategic pivot is proving continuous commercial use from 2013 to the present day.\n\nThis fact pattern matters because your unregistered use predates their 2015 registration.\n\nSection 34 provides a complete defense for prior, honest, and continuous use. The registered owner's rights do not affect your earlier established rights.\n\nThe Ramdev precedent confirms prior use trumps later registration. Your evidence must demonstrate this use was public, commercial, and consistent. Any significant gap in the evidence chain can defeat the defense.\n\nFor prior user defense, the documentary chain is critical. What evidence establishes commercial use predating their registration - invoices, advertisements, trade catalogues, GST returns?"
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-11T00:28:04.670403",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are initiating a STRATEGIC legal consultation - NOT lecturing.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\nCRITICAL RULES:\n1. Do NOT dump legal framework at the start - lawyers know the law\n2. Identify the STRATEGIC PIVOT POINT for THIS specific fact pattern\n3. Reference law in ONE sentence max, then ask the DETERMINATIVE question\n\nUSER'S SITUATION:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"New\ntrademark registered in 2015 and there is another unregis",
+  "response": "The determinative issue is whether your 2013 use constitutes continuous, commercial, and public use sufficient to establish a prior user right under Section 34 against the 2015 registration.\n\nThe strategic pivot is the nature and scale of use in the two-year window before their registration; sporadic or internal use will not sustain the defense.\n\nPrecisely what evidence\u2014such as dated invoices to unrelated parties, advertisements in publicly circulated media, or early tax filings\u2014conclusively demonstrates your trade mark's commercial exploitation in the marketplace from 2013 onward?"
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-11T00:00:07.860144",
+  "session_id": "2a8e87e4-0d8b-426f-90f7-c3d35d87eee5",
+  "turn_number": 1,
+  "user_input": "I have been using a trademark since 2010 but someone registered the same mark in 2018. They sent me a legal notice. What should I do?",
+  "shell_output_text": "Let me check the statutory position for you. Starting from 2010, can you produce at least one dated commercial document for each year up to registration?",
+  "llm_response": "The key issue under the relevant provision is determinative here. For each year from 2010 to 2018, what specific dated evidence\u2014such as invoices, purchase orders, or audited financial records\u2014can you produce to demonstrate the mark's active, public, and commercial use, particularly for the period immediately preceding their registration?",
+  "mode": "first_response",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

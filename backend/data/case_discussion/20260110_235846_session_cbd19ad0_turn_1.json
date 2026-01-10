@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:58:46.848113",
+  "session_id": "cbd19ad0-b4c7-467c-96a4-64d3300f5016",
+  "turn_number": 1,
+  "user_input": "New trademark registered in 2015 and there is another unregistered but used from 2013. How can the unregistered be protected?",
+  "shell_output_text": "Let me check the statutory position for you. For the period between 2015 and 2013, what documentary evidence can you produce - invoices, advertisements, trade records?",
+  "llm_response": "The key issue under the relevant provision is determinative here. What is the nature and volume of your commercial activity between 2013 and 2015\u2014do you have dated invoices, purchase orders, or advertising material demonstrating public marketplace engagement, or was the use sporadic, internal, or preparatory?",
+  "mode": "first_response",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:26:42.139964",
+  "session_id": "c954bd55-32dc-4474-9bb9-c05bdef5dac5",
+  "turn_number": 1,
+  "user_input": "test",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "The legal framework for general matters is governed by the Code of Civil Procedure, 1908 (CPC), the Indian Contract Act, 1872, the Specific Relief Act, 1963, and other substantive laws depending on the nature of the dispute. The procedural and substantive rights, obligations, and available remedies are determined by whether a party is initiating a claim or responding to one. This distinction dictates the applicable legal strategy, burden of proof, and the nature of pleadings required. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": null,
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

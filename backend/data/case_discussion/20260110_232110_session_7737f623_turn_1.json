@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:21:10.030592",
+  "session_id": "7737f623-77bf-4401-9642-b9743cf1cf68",
+  "turn_number": 1,
+  "user_input": "Trademark test for MongoDB debug",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "Under Section 34 of the Trade Marks Act, 1999, a statutory defense is available to a prior user against a registered proprietor. The provision grants immunity from infringement if the defendant can establish continuous and honest use of an identical or similar mark, for identical or similar goods, from a date prior to the plaintiff's registration or use. The defense is complete upon such proof, irrespective of the registration's validity. This principle was authoritatively settled in *Ramdev Food Products Pvt. Ltd. v. Arvindbhai Rambhai Patel & Ors.* (2006) 8 SCC 726, where the Supreme Court upheld the rights of the honest prior user. The strategic approach and applicable legal tests differ depending on whether you are in a defensive or offensive posture. To anchor the consultation correctly, I must first clarify your position. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

@@ -1,0 +1,31 @@
+{
+  "page": 12,
+  "doc_type": "type",
+  "text_english": "Karnataka Government\nDepartment of Stamps and Registration\nCertificate\nSri R. Krishna S/O N. Ramaiah, have paid Rs 3600.00 as fixed stamp duty\nOthers Bank DD:\nDD No. 927042, D. 08/02/06, SBI Koramangala, Bangalore-20\nTotal:3600.00\nPlace: Bangalore\nDate: 08/02/2006\nDesigned and Developed by C-DAC ACTS Pune.",
+  "text_kannada": "ಕರ್ನಾಟಕ ಸರ್ಕಾರ\nನೋಂದಣಿ ಹಾಗೂ ಮುದ್ರಾಂಕ ಇಲಾಖೆ\nಪ್ರಮಾಣ ಪತ್ರ\nಶ್ರೀ ಆರ್. ಕೃಷ್ಣ S/O ಎನ್. ರಾಮಯ್ಯ, ಇವರು 3600.00 ರೂಪಾಯಿಗಳನ್ನು ನಿಗದಿತ ಮುದ್ರಾಂಕ ಶುಲ್ಕವಾಗಿ\nಪಾವತಿಸಿರುವದನ್ನು ದೃಡಿಕರಿಸಲಾಗಿದೆ\nಇತರ ಬ್ಯಾಂಕ್‌ ಡಿ.ಡಿ.\n໖໖ 3. 927042, 4. 08/02/06, 8 ,\nಬೆಂಗಳೂರು-20.\nಸ್ಥಳ : ಬೆಂಗಳೂರು\n໖: 08/02/2006",
+  "names": [
+    {
+      "name": "ಆರ್. ಕೃಷ್ಣ",
+      "prefix": "ಶ್ರೀ"
+    },
+    {
+      "name": "ಎನ್. ರಾಮಯ್ಯ",
+      "prefix": null
+    }
+  ],
+  "dates": [
+    "08/02/06",
+    "08/02/2006"
+  ],
+  "amounts": [
+    "3600.00",
+    "3600.00",
+    "3600.00"
+  ],
+  "survey_numbers": [],
+  "addresses": [
+    "ಬೆಂಗಳೂರು-20",
+    "Pune"
+  ],
+  "key_data": {}
+}

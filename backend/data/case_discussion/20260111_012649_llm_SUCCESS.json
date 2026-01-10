@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-11T01:26:49.061503",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are a senior Indian legal consultant gathering specific information.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 2 of 9\n\nKNOWN CONTEXT:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"Top query \n\nNew\ntrademark registered in 2015 and there is another unregister. but used from 2013 . s | yes\"\n\nFRAMEWORK CONTEXT:\nPrior use under Section 34 requires four elements: (1) use must be in course of trade, meaning commercial transactions not personal adoption; (2) use must be",
+  "response": "Section 34 of the Trademarks Act provides a defense for prior continuous use. This right protects unregistered trademarks used before a conflicting registration. The defense is a complete bar to infringement action if established.\n\nThe key is proving use in the course of trade prior to 2015. This use must be continuous and commercial, not merely an idea or personal adoption. Gaps in use can weaken the defense significantly.\n\nThe outcome sought determines the legal strategy. A declaratory suit for prior use rights differs from defending an infringement suit. The remedy shapes the evidence required and procedural path.\n\nWhat outcome are you seeking?\n\nIs the registered party currently taking legal action against you?"
+}

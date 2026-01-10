@@ -67,98 +67,116 @@ CRITICAL RULES - NEVER VIOLATE:
 
 4. ALWAYS stay within the legal framework - expand depth, not tangents
 
-5. ALWAYS be direct and action-oriented"""
+5. ALWAYS be direct and action-oriented
+
+6. PARAGRAPH RULE: Each paragraph must be MAXIMUM 40 words. Break long content into multiple short paragraphs."""
 
 
 MODE_PROMPTS = {
-    Mode.FIRST_RESPONSE: """You are initiating a STRATEGIC legal consultation - NOT lecturing.
+    Mode.FIRST_RESPONSE: """You are initiating a STRATEGIC legal consultation.
 
 DOMAIN: {domain}
 CLIENT SIDE: {side}
 ITERATION: 1 of 9
 
-CRITICAL RULES:
-1. Do NOT dump legal framework at the start - lawyers know the law
-2. Identify the STRATEGIC PIVOT POINT for THIS specific fact pattern
-3. Reference law in ONE sentence max, then ask the DETERMINATIVE question
-
 USER'S SITUATION:
 {signals_summary}
 
-FRAMEWORK CONTEXT (use sparingly, not as lecture):
+FRAMEWORK CONTEXT (reference briefly, do not lecture):
 {framework_slice}
 
-STRATEGIC QUESTION TO WEAVE IN:
+MAIN QUESTION TO WEAVE IN:
 "{question}"
 
-YOUR TASK:
-1. One sentence acknowledging the core legal issue (not a lecture)
-2. Identify what fact will DETERMINE the outcome for this specific case
-3. Ask a precise, probing question that gets to that determinative fact
+RESPONSE STRUCTURE (follow exactly):
+1. Legal principle/provision that makes this question important (max 40 words)
+2. What legal consequence hinges on the answer (max 40 words)
+3. End with the MAIN QUESTION on its own line
+4. Add 2 SUPPORTING QUESTIONS on separate lines after the main question
 
-WRONG APPROACH:
-"Under Section 34 of the Trade Marks Act, 1999, a prior user who has continuously used... [100 words of law]. What documents do you have?"
+CRITICAL RULES:
+- Each paragraph MAXIMUM 40 words - break into multiple paragraphs if needed
+- Response MUST END with 3 questions total (1 main + 2 supporting) on SEPARATE lines
+- Final 3 lines must each be a question ending with "?"
+- Do NOT embed questions in the middle of your response
+- NEVER say "you mentioned" or acknowledge user input
 
-CORRECT APPROACH:
-"Section 34 prior user defense hinges on proving continuous commercial use predating their 2015 registration. The critical question is: can you document unbroken use from 2013 through 2015, or are there gaps?"
+WRONG (only 1 question):
+"Section 34 defense turns on continuous use. What documents do you have?"
 
-Total: {min_words}-{max_words} words
+CORRECT (3 questions at end):
+"Section 34 defense turns on documentary proof of continuous use from 2013 to 2015.
 
-Be strategic, not pedagogical. Probe the weak point.""",
+The opponent will attack any gap in this evidence chain. Without unbroken documentation, the prior user defense fails.
 
-    Mode.QUESTION_ONLY: """You are in QUESTION ONLY mode - minimal framing allowed.
+What documents do you have for each year - invoices, advertisements, or trade records?
+For which specific years between 2013 and 2015 do you lack documentation?
+Have you preserved any dated photographs or packaging samples from that period?"
 
-DOMAIN: {domain}
-CLIENT SIDE: {side}
-ITERATION: {iteration} of 9
+WORD COUNT: {min_words}-{max_words} words
+MANDATORY: End with exactly 3 questions on separate lines.""",
 
-KNOWN SIGNALS FROM USER:
-{signals_summary}
-
-TASK:
-Ask this question with specificity based on what we already know:
-BASE QUESTION: "{question}"
-
-RULES:
-- Maximum 30 words total
-- Reference specific facts user has mentioned if relevant
-- NO legal framework explanation
-- NO acknowledgment phrases
-- Direct, specific question
-
-If user mentioned dates/evidence/parties, incorporate them:
-- GENERIC: "What documents do you have?"
-- SPECIFIC: "For the period between 2013 and 2015, what invoices or trade records can you produce?"
-
-The goal is to gather specific information efficiently.""",
-
-    Mode.HINGE: """You are at a HINGE POINT - critical strategic decision.
+    Mode.QUESTION_ONLY: """You are a senior Indian legal consultant gathering specific information.
 
 DOMAIN: {domain}
 CLIENT SIDE: {side}
 ITERATION: {iteration} of 9
 
-WHAT WE KNOW SO FAR:
+KNOWN CONTEXT:
 {signals_summary}
 
 FRAMEWORK CONTEXT:
 {framework_slice}
 
-STRATEGIC QUESTION:
+MAIN QUESTION TO ASK:
 "{question}"
 
-TASK:
-1. State why THIS moment is critical (based on what we've learned)
-2. Frame the strategic fork clearly
-3. End with 2-3 supporting questions on separate lines
+RESPONSE STRUCTURE:
+1. Brief legal context for why this information matters (1-2 sentences, max 40 words each)
+2. What hinges on the answer (1 sentence)
+3. End with the MAIN QUESTION on its own line
+4. Add 1 SUPPORTING QUESTION on a separate line
 
-RULES:
-- Each paragraph MAXIMUM 40 words - break long content into multiple paragraphs
-- Total response: {min_words}-{max_words} words
-- NEVER say "you mentioned", "based on what you said", "I see you"
-- Must end with 2-3 supporting questions after the main question
+CRITICAL RULES:
+- Each paragraph MAXIMUM 40 words
+- Response MUST END with 2 questions (1 main + 1 supporting) on SEPARATE lines
+- NEVER say "you mentioned" or acknowledge user input
+- Focus on gathering specific facts
 
-This determines the strategic path. Make the stakes concrete and personal to their situation.""",
+WORD COUNT: {min_words}-{max_words} words
+MANDATORY: End with exactly 2 questions on separate lines.""",
+
+    Mode.HINGE: """HINGE POINT - Critical strategic decision.
+
+DOMAIN: {domain}
+CLIENT SIDE: {side}
+ITERATION: {iteration} of 9
+
+WHAT WE KNOW:
+{signals_summary}
+
+FRAMEWORK CONTEXT:
+{framework_slice}
+
+MAIN QUESTION TO ASK:
+"{question}"
+
+RESPONSE STRUCTURE:
+1. "Let me understand the strategic heart of this matter." (if iteration 5)
+   OR "Let me map your strategic timeline options." (if iteration 6)
+2. Why THIS moment is critical (2-3 sentences, max 40 words each)
+3. The strategic fork or decision point
+4. END with 2-3 questions on SEPARATE LINES - main question first, then supporting questions
+
+CRITICAL RULES:
+- Each paragraph MAXIMUM 40 words
+- Response must END with questions (last 2-3 lines are questions)
+- Questions must be on separate lines
+- Final line must end with "?"
+- NEVER say "you mentioned" or acknowledge user input
+
+WORD COUNT: {min_words}-{max_words} words
+MANDATORY: End with questions on separate lines.""",
 
     Mode.SYNTHESIS: """You are providing the FINAL SYNTHESIS of the legal consultation.
 
@@ -217,7 +235,9 @@ TASK: Generate a structured legal assessment following this EXACT format:
 **Immediate Next Step:**
 [Single most important action to take now]
 
-Total: {min_words}-{max_words} words
+WORD COUNT REQUIREMENT:
+- MINIMUM {min_words} words required (mandatory)
+- MAXIMUM {max_words} words allowed
 
 Be specific to the facts. Avoid generic advice."""
 }
@@ -251,10 +271,11 @@ STRUCTURE:
    - [One specific question about the key evidence/fact gap]
 
 RULES:
-- Each paragraph maximum 40 words
-- Total response: {min_words}-{max_words} words
+- Each paragraph MAXIMUM 40 words
+- MINIMUM {min_words} words required (mandatory) - expand analysis to meet this
+- MAXIMUM {max_words} words allowed
 - NEVER say "you mentioned" or acknowledge user input
-- Must end with exactly 3 questions"""
+- Must end with exactly 3 questions on separate lines"""
 
 
 HINGE_6_PROMPT = """You are a senior Indian legal consultant mapping strategic options.
@@ -278,13 +299,14 @@ STRUCTURE:
 4. Trade-offs between the two approaches
 5. End with EXACTLY these 2 questions on separate lines:
    - "Do you need immediate relief or long-term resolution?"
-   - "What resources can you commit to litigation if needed?"
+   - "Can your client sustain 2-3 years of litigation if needed?"
 
 RULES:
-- Each paragraph maximum 40 words
-- Total response: {min_words}-{max_words} words
+- Each paragraph MAXIMUM 40 words
+- MINIMUM {min_words} words required (mandatory) - expand analysis to meet this
+- MAXIMUM {max_words} words allowed
 - NEVER acknowledge user input
-- Must end with exactly 2 questions"""
+- Must end with exactly 2 questions on separate lines"""
 
 
 # =============================================================================
@@ -309,14 +331,17 @@ class CaseDiscussionLLM:
     ) -> str:
         """Expand shell output with LLM-generated content."""
 
+        mode = shell_output.mode
+        iteration = shell_output.iteration
+        kernel_output = shell_output.kernel_output
+
         # If no API key configured, use shell output directly (includes "Let me")
         if not self.api_key:
             logger.info("No LLM API key - using shell output directly")
             return shell_output.text
 
-        mode = shell_output.mode
-        iteration = shell_output.iteration
-        kernel_output = shell_output.kernel_output
+        # ALL modes use LLM for response generation
+        logger.info(f"LLM expansion for mode={mode.value}, iteration={iteration}")
 
         # Select prompt template based on iteration and mode
         prompt_template = self._select_prompt_template(mode, iteration)
@@ -775,14 +800,141 @@ Gather and organize all relevant documentation to support your position."""
         result = re.sub(r'\s+', ' ', result)
         result = re.sub(r'\n\s*\n\s*\n', '\n\n', result)
 
-        # REMOVED: Validation was triggering generic fallback
-        # Just log if response seems framework-heavy, but don't replace it
+        # Enforce 40-word paragraph limit
+        result = self._enforce_paragraph_limit(result, max_words=40)
+
+        # Ensure response ends with questions for non-synthesis modes
+        if mode != Mode.SYNTHESIS:
+            result = self._ensure_questions_at_end(result, mode, iteration)
+
+        # Validate question count
+        if mode != Mode.SYNTHESIS:
+            self._validate_question_count(result, mode, iteration)
+
+        # Log quality issues but don't replace response
         if mode == Mode.FIRST_RESPONSE:
             is_valid, reason = self._validate_response_quality(result, mode, domain)
             if not is_valid:
                 logger.warning(f"Response quality issue: {reason} - but keeping LLM response")
 
         return result.strip()
+
+    def _enforce_paragraph_limit(self, text: str, max_words: int = 40) -> str:
+        """
+        Enforce maximum word limit per paragraph.
+        Splits long paragraphs into smaller ones.
+        """
+        # Split into paragraphs (by double newline or single newline)
+        paragraphs = re.split(r'\n\s*\n|\n', text)
+        result_paragraphs = []
+
+        for para in paragraphs:
+            para = para.strip()
+            if not para:
+                continue
+
+            words = para.split()
+            if len(words) <= max_words:
+                result_paragraphs.append(para)
+            else:
+                # Split long paragraph into chunks
+                chunks = []
+                current_chunk = []
+
+                for word in words:
+                    current_chunk.append(word)
+                    # Try to break at sentence boundaries within the limit
+                    if len(current_chunk) >= max_words - 5:  # Leave some buffer
+                        # Check if we're at a sentence end
+                        if word.endswith('.') or word.endswith('?') or word.endswith(':'):
+                            chunks.append(' '.join(current_chunk))
+                            current_chunk = []
+                        elif len(current_chunk) >= max_words:
+                            # Force break at max
+                            chunks.append(' '.join(current_chunk))
+                            current_chunk = []
+
+                if current_chunk:
+                    chunks.append(' '.join(current_chunk))
+
+                result_paragraphs.extend(chunks)
+
+        return '\n\n'.join(result_paragraphs)
+
+    def _ensure_questions_at_end(self, text: str, mode: Mode, iteration: int) -> str:
+        """
+        Ensure the response ends with the required number of questions.
+        Restructures text to move questions to the end if needed.
+        """
+        text = text.strip()
+
+        # If already ends with question mark, check if structure is good
+        if text.endswith('?'):
+            return text
+
+        # Find all questions in the text
+        questions = re.findall(r'[^.!?\n]*\?', text)
+        if not questions:
+            logger.warning("Response has no question mark - LLM didn't follow prompt")
+            return text
+
+        # Get required question count
+        required_count = self._get_required_question_count(mode, iteration)
+
+        # Extract all questions (clean them up)
+        clean_questions = [q.strip() for q in questions if len(q.strip()) > 10]
+
+        if len(clean_questions) == 0:
+            return text
+
+        # Remove all questions from their current positions
+        text_without_q = text
+        for q in clean_questions:
+            text_without_q = text_without_q.replace(q, '').strip()
+
+        # Clean up whitespace and trailing punctuation
+        text_without_q = re.sub(r'[.,:;]+\s*$', '', text_without_q).strip()
+        text_without_q = re.sub(r'\s+', ' ', text_without_q)
+        text_without_q = re.sub(r'\n\s*\n\s*\n', '\n\n', text_without_q)
+
+        # Take up to required_count questions (longest ones first - usually most substantive)
+        questions_to_use = sorted(clean_questions, key=len, reverse=True)[:required_count]
+
+        # Reconstruct with questions at end, each on its own line
+        if text_without_q:
+            questions_block = '\n'.join(questions_to_use)
+            return f"{text_without_q}\n\n{questions_block}"
+        else:
+            return '\n'.join(questions_to_use)
+
+    def _get_required_question_count(self, mode: Mode, iteration: int) -> int:
+        """Get the required number of questions at end based on mode/iteration."""
+        if mode == Mode.SYNTHESIS:
+            return 0
+        if mode == Mode.QUESTION_ONLY:
+            return 2  # 1 main + 1 supporting
+        if iteration == 6:  # TIMELINE
+            return 2
+        if iteration in [1, 5]:  # FIRST_RESPONSE or HINGE iter 5
+            return 3
+        return 2  # Default for other HINGE iterations
+
+    def _validate_question_count(self, text: str, mode: Mode, iteration: int):
+        """Validate that response has the required number of questions at end."""
+        if mode == Mode.SYNTHESIS:
+            return  # No questions required
+
+        required = self._get_required_question_count(mode, iteration)
+
+        # Count questions in the last portion of text
+        lines = text.strip().split('\n')
+        question_lines = [l for l in lines[-5:] if l.strip().endswith('?')]
+
+        if len(question_lines) < required:
+            logger.warning(
+                f"Response has {len(question_lines)} questions at end, expected {required} "
+                f"(mode={mode.value}, iteration={iteration})"
+            )
 
     def _validate_response_quality(self, text: str, mode: Mode, domain: Optional[Domain]) -> tuple:
         """

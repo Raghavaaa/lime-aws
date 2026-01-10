@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-11T01:18:58.487895",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are initiating a STRATEGIC legal consultation.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\nUSER'S SITUATION:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"New\ntrademark registered in 2015 and there is another unregister. but used from 2013 . so how the un\"\n\nFRAMEWORK CONTEXT (reference briefly, do not lecture):\nUnder Section 34 of the Trade Marks Act, 1999, the rights of a prior user are protected against a later registered proprietor. The statutory defen",
+  "response": "Section 34 of the Trade Marks Act, 1999 protects prior use rights. Your unregistered use from 2013 is a statutory defense against the 2015 registration. This principle is established in *Ramdev Food Products v. Arvindbhai*.\n\nThe legal consequence is absolute. Proving continuous commercial use before 2015 defeats the registered proprietor's infringement claim. Failure to evidence this prior use nullifies the defense. The court will scrutinize the evidence chain meticulously.\n\nWhat specific documents establish commercial use for each year from 2013 onward - invoices, advertisements, or GST returns?\nCan you produce dated purchase orders or trade catalogues showing the mark's market presence?\nDo your earliest documents clearly link the trademark to the specific goods or services offered?"
+}

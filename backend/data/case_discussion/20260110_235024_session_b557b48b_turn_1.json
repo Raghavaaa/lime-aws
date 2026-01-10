@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:50:24.362138",
+  "session_id": "b557b48b-f908-4052-95a6-d11f4abf9997",
+  "turn_number": 1,
+  "user_input": "New\ntrademark registered in 2015 and there is another unregister. but used from 2013 . so how the unregistered can be protected",
+  "shell_output_text": "Let me check the statutory position for you. What documents do you have to support your position?",
+  "llm_response": "Under Section 34 of the Trade Marks Act, 1999, a prior user who has continuously used a trademark before the date of registration of an identical or deceptively similar mark is entitled to a statutory defense against infringement. This right is protected even against a later registered proprietor. The Supreme Court in *Ramdev Food Products v. Arvindbhai* (2006) affirmed that honest prior use constitutes a complete defense. Establishing this defense requires conclusive evidence of continuous use from a date prior to the plaintiff's registration and use. Documentary proof is critical to demonstrate the volume, duration, and geographical extent of this prior use. What documents do",
+  "mode": "first_response",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-10T23:58:57.465625",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are in QUESTION ONLY mode - minimal framing allowed.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 2 of 9\n\nKNOWN SIGNALS FROM USER:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year), 2013 (year), 2014 (year), 2015 (year), 2013 (year)\nEvidence types mentioned: invoice\nUser said: \"New trademark registered in 2015 and there is another unregistered but used from 2013. How can the u | I have invoices from 2013 and 2014, some advertisements, and customer testimonials. But I am missing\"\n",
+  "response": "Given your 2013 unregistered mark and 2015 registration, what specific legal remedy are you seeking?"
+}

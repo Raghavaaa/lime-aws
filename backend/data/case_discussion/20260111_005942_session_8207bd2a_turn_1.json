@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-11T00:59:42.566647",
+  "session_id": "8207bd2a-0e50-481c-bc4c-79cf6e74f64b",
+  "turn_number": 1,
+  "user_input": "New\ntrademark registered in 2015 and there is another unregister. but used from 2013 . so how the unregistered can be protected",
+  "shell_output_text": "Let me check the statutory position for you. For the period between 2015 and 2013, what documentary evidence can you produce - invoices, advertisements, trade records?",
+  "llm_response": "The determinative issue is whether your 2013 use constitutes continuous, commercial, and prior-in-trade use sufficient to override their 2015 registration under Section 34. The strategic pivot is the nature and scale of your 2013 use\u2014was it genuine trade with public recognition, or merely internal/preparatory? A court will dissect the quality, not just the existence, of early use. What specific evidence\u2014such as dated sales invoices, purchase orders from unrelated parties, or advertisements in public media\u2014can you produce to demonstrate that your mark was actively projecting goods or services to the relevant consumer segment in 2013, thereby establishing a proprietary right prior to their registration?",
+  "mode": "first_response",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-11T01:28:31.598675",
+  "session_id": "a612233b-0c76-40ee-9871-2dc91924c14d",
+  "turn_number": 4,
+  "user_input": "they on registered usage",
+  "shell_output_text": "What triggered this dispute?",
+  "llm_response": "Section 34 protects prior user rights against registered trademarks. Your 2013 use predates the 2015 registration. This establishes a potential defense to infringement claims under the Trade Marks Act. The registered proprietor's exclusive rights under Section 29 are subject to\n\nthis prior use exception. The sequence of events leading to the conflict is legally significant for strategy. The timing of your awareness of their registration affects arguments regarding acquiescence or bad faith. It influences whether you can seek cancellation or\n\nclaim honest concurrent use. Your claim for compensation or continued use hinges on proving the extent and goodwill of your prior use. Documenting the dispute's origin is critical for evidence. How did this dispute arise?\n\nDid they send a cease-and-desist, or did you discover their registration independently? What specific actions have they taken to enforce their trademark against you?",
+  "mode": "question_only",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:22:50.237803",
+  "session_id": "aeed45ea-960d-431c-a495-7e5d28d9d19a",
+  "turn_number": 1,
+  "user_input": "Trademark test",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "Under Section 34 of the Trade Marks Act, 1999, a proprietor of a registered trademark cannot interfere with the rights of a prior user. The statute provides a complete defense to a prior user against infringement action by a later registered proprietor. The essential requirement is to establish honest and continuous use of the mark from a date prior to the use by the registered proprietor and the registration date. The Supreme Court in *Ramdev Food Products v. Arvindbhai* (2006) affirmed that prior use is a statutory right that defeats a claim based on subsequent registration. This defense is central to your position. To structure the consultation, I must first clarify the procedural context. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": "trademark",
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

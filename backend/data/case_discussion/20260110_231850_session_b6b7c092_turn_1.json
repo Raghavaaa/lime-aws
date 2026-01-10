@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-10T23:18:50.552880",
+  "session_id": "b6b7c092-976d-427b-a8eb-746e55f9ad0b",
+  "turn_number": 1,
+  "user_input": "Test MongoDB persistence",
+  "shell_output_text": "Are you defending against a claim or asserting one?",
+  "llm_response": "The initial step in any legal consultation requires establishing the nature of your position within the adversarial process. The applicable legal framework distinguishes between a defensive posture, where you respond to allegations to limit or negate liability, and an offensive posture, where you initiate action to enforce a right or claim a remedy. This distinction dictates the procedural rules, burdens of proof, and strategic options available. Your role determines whether we structure arguments around rebuttal and evidence challenging the claimant's case or around affirmative pleadings and proof of your own assertions. Are you defending against a claim or asserting one?",
+  "mode": "first_response",
+  "side_locked": false,
+  "side": null,
+  "domain": null,
+  "api_key_present": true,
+  "api_key_preview": "sk-9060755..."
+}

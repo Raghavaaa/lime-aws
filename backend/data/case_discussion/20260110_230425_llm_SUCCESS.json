@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-10T23:04:25.043258",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are providing the FIRST RESPONSE in a legal consultation.\n\nDOMAIN: general\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\n\n\nTASK:\n1. Start with the framework slice provided below\n2. Ask the question provided\n3. Total response: 150-250 words\n\nFRAMEWORK SLICE:\nApply the relevant legal framework for general matters.\n\nQUESTION TO ASK:\n\"Are you defending against a claim or asserting one?\"\n\nRemember: Establish the legal framework clearly, then ask the question. No acknowledgments.",
+  "response": "The initial step requires establishing the foundational legal posture. In any adversarial proceeding, the party's position dictates strategy, obligations, and available remedies. As the defender, your primary objective is to rebut, negate, or mitigate the claims brought against you. The applicable procedural codes, such as the Code of Civil Procedure, 1908, or relevant criminal procedure codes, impose specific pleading requirements, timelines for filing written statements or replies, and burdens of proof that differ fundamentally based on whether one is responding to an allegation or initiating one.\n\nA clear distinction is necessary: defending against a claim involves addressing the plaintiff's/complainant's assertions, while asserting a counter-claim or a separate claim transforms your role into a claimant within the same proceeding. This distinction is critical for determining the legal framework governing your next actions.\n\nAre you defending against a claim or asserting one?"
+}

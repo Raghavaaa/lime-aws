@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-11T01:33:51.918090",
+  "status": "SUCCESS",
+  "status_code": 200,
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "api_key_preview": "sk-9060755...",
+  "prompt_preview": "You are a senior Indian legal consultant gathering specific information.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 7 of 9\n\nKNOWN CONTEXT:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nEvidence types mentioned: notice\nRelief sought: damages\nUser said: \"Top query \n\nNew\ntrademark registered in 2015 and there is another unregister. but used from 2013 . s | yes | want compensation or further usage of trademark\"\n\nFRAMEWORK CONTEXT:\nApply the relevant legal framework for trademark ma",
+  "response": "Prior use claims require documentary proof to establish common law rights.  \nThe Trademarks Act recognizes rights from prior continuous commercial use.\n\nYour claim of use since 2013 must be substantiated with evidence.  \nThis evidence is foundational for a defense of prior use.\n\nThe strength of your position against the 2015 registration depends on this.  \nConcrete proof can support claims for compensation or continued usage.\n\nFor each year of claimed prior use, can you produce at least one dated commercial document - invoice, advertisement, or trade record?\n\nAre these documents in your business's name and show the trademark applied to goods/services?"
+}

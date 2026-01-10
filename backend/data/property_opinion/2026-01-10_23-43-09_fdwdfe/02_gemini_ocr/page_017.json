@@ -1,0 +1,48 @@
+{
+  "page": 17,
+  "doc_type": "type",
+  "text_english": "BRUHAT BENGALURU MAHANAGARA PALIKE - REVENUE DEPARTMENT2025-2026Application No: 1300062037Ward No & Name as declared 182-PadmanabhanagarSAS Base Application No: 1555015Payment Location : HDFCPROPERTY TAX RECEIPT ( M.A.R. 31A Rule 73)Receipt No. 25261080800Date: 07-04-2025Residential zone classificationdeclared by tax payer DNon Residential zoneclassification declared by tax Owner's Name : R. KRISHNA Property Address: 85 5TH CROSS KUMARSWAMY LAYOUT2ND STAGE GOVINAYAKANA HALLI SYNO 50,Old PID No/Khatha /Survey No: 55-821-85Mode of paymentOnline / Cheque/DD/PO/CashPayment Details:Payment Transaction Number: 105944918225Tax Paid Year Property Tax Cesses Total Tax Rebate Availed Penalty Interest SWM Cess &User Fee Net Tax to bePaid Advance Tax Balance TaxPaid Excess amountto be adjusted2025-2026288.0074.88362.8818.140.000.00360.00705.000.00705.000.00Amount in Words: Rupees Seven Hundred And Five onlyPlease Note : This payment is accepted subject to verification of accounts. If payment instrument is dishonored, then action as per Negotiable Instruments Act will be initiated.Further this payment is accepted subject to verification of the property by the BBMP. If the above declaration made under SAS is found to be false action as per BBMP Act 2020will be initiated. If the tax-reassessed is more than 5 % than the tax remitted under self-declaration, the evaded tax shall be payable together with a penalty equal to the taxpayable along with interest for the difference amount payable calculated @ 9% p.a. (Note: interest @ 9% p.a. shall be applicable from the AY 2021-22 on wards).Terms and conditions: This computation of property tax caping the increase to 20%-25% is subject to verfication of property and verification of previous property tax returnsfiled. The tax payer is liable to pay the balance property tax as per rules in all cases of discrepancies.This is a computer generated receipt and does not require a seal and signature.",
+  "text_kannada": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ - ಕಂದಾಯ ಇಲಾಖೆಆಯ್ಕೆ ಮಾಡಿದ ವಾರ್ಡ್ ಸಂಖ್ಯೆಮತ್ತು ಹೆಸರುವಸತಿಯೇತರ ವಲಯ ವರ್ಗೀಕರಣಮಾಲೀಕರಹೆಸರು :ಸ್ವತ್ತಿನ ವಿಳಾಸ :ಪಾವತಿ ವಿವರಪಾವತಿಸಬೇಕಾದನಿವ್ವಳ ತೆರಿಗೆ ಮೊತ್ತಹೊಂದಾಣಿಕೆಮಾಡಬೇಕಾದ ಮೊತ್ತ",
+  "names": [
+    "R. KRISHNA"
+  ],
+  "dates": [
+    "07-04-2025"
+  ],
+  "amounts": [
+    "288.00",
+    "74.88",
+    "362.88",
+    "18.14",
+    "0.00",
+    "0.00",
+    "360.00",
+    "705.00",
+    "0.00",
+    "705.00",
+    "0.00"
+  ],
+  "survey_numbers": [
+    "55-821-85"
+  ],
+  "addresses": [
+    "85 5TH CROSS KUMARSWAMY LAYOUT\n2ND STAGE GOVINAYAKANA HALLI SY\nNO 50,,"
+  ],
+  "key_data": {
+    "application_number": "1300062037",
+    "receipt_number": "25261080800",
+    "date": "07-04-2025",
+    "owner_name": "R. KRISHNA",
+    "property_address": "85 5TH CROSS KUMARSWAMY LAYOUT\n2ND STAGE GOVINAYAKANA HALLI SY\nNO 50,",
+    "old_pid_number": "55-821-85",
+    "total_tax": "362.88",
+    "rebate_availed": "18.14",
+    "penalty": "0.00",
+    "interest": "0.00",
+    "swm_cess_user_fee": "360.00",
+    "net_tax_to_be_paid": "705.00",
+    "advance_tax": "0.00",
+    "balance_tax_paid": "705.00",
+    "excess_amount_to_be_adjusted": "0.00"
+  }
+}

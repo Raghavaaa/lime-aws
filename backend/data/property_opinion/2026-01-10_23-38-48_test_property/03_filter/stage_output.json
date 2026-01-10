@@ -1,0 +1,54 @@
+{
+  "stage": "03_filter",
+  "created_at": "2026-01-10T23:39:03.094069",
+  "processing_time_seconds": 0.0,
+  "output": {
+    "total_pages": 2,
+    "pages_with_data": 2,
+    "cleaned_pages": [
+      {
+        "page": 1,
+        "doc_type": "property document",
+        "text_english": "Property Document - Test\nOwner: Test Owner\nProperty Address: 123 Test Street, Mumbai\nSurvey Number: SN-123/456",
+        "text_kannada": "",
+        "names": [
+          "Test Owner"
+        ],
+        "dates": [],
+        "amounts": [],
+        "survey_numbers": [
+          "SN-123/456"
+        ],
+        "addresses": [
+          "123 Test Street, Mumbai"
+        ],
+        "key_data": {
+          "owner": "Test Owner",
+          "address": "123 Test Street, Mumbai",
+          "survey_number": "SN-123/456"
+        }
+      },
+      {
+        "page": 2,
+        "doc_type": "type",
+        "text_english": "Page 2 - Additional Details\nDate of Purchase: 2020-01-15\nArea: 1000 sq ft",
+        "text_kannada": "",
+        "names": [],
+        "dates": [
+          "2020-01-15"
+        ],
+        "amounts": [
+          "1000"
+        ],
+        "survey_numbers": [],
+        "addresses": [],
+        "key_data": {
+          "date_of_purchase": "2020-01-15",
+          "area": "1000 sq ft"
+        }
+      }
+    ],
+    "llm_context": "\n=== Page 1 ===\nDocument: property document\nNames: Test Owner\nSurvey: SN-123/456\n\nEnglish:\nProperty Document - Test\nOwner: Test Owner\nProperty Address: 123 Test Street, Mumbai\nSurvey Number: SN-123/456\n\n=== Page 2 ===\nDocument: type\nDates: 2020-01-15\nAmounts: 1000\n\nEnglish:\nPage 2 - Additional Details\nDate of Purchase: 2020-01-15\nArea: 1000 sq ft",
+    "llm_context_length": 348
+  }
+}

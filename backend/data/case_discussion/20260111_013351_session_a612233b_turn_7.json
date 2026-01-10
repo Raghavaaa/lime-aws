@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-01-11T01:33:51.919155",
+  "session_id": "a612233b-0c76-40ee-9871-2dc91924c14d",
+  "turn_number": 7,
+  "user_input": "yesh then",
+  "shell_output_text": "Starting from 2015, can you produce at least one dated commercial document for each year up to registration?",
+  "llm_response": "Prior use claims require documentary proof to establish common law rights. The Trademarks Act recognizes rights from prior continuous commercial use. Your claim of use since 2013 must be substantiated with evidence. This evidence is foundational for a defense of\n\nprior use. The strength of your position against the 2015 registration depends on this. Concrete proof can support claims for compensation or continued usage. For each year of claimed prior use, can you produce at least one dated commercial document\n\n- invoice, advertisement, or trade record? Are these documents in your business's name and show the trademark applied to goods/services?",
+  "mode": "question_only",
+  "side_locked": true,
+  "side": "defender",
+  "domain": "trademark",
+  "posture": "defend_strategic",
+  "api_key_present": true
+}
