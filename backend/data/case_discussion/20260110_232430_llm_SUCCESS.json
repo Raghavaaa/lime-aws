@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-10T23:24:30.388581",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are providing the FIRST RESPONSE in a legal consultation.\n\nDOMAIN: general\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\n\n\nTASK:\n1. Start with the framework slice provided below\n2. Ask the question provided\n3. Total response: 150-250 words\n\nFRAMEWORK SLICE:\nApply the relevant legal framework for general matters.\n\nQUESTION TO ASK:\n\"Are you defending against a claim or asserting one?\"\n\nRemember: Establish the legal framework clearly, then ask the question. No acknowledgments.",
-  "response": "The initial step in any legal consultation is to establish the correct procedural posture. This determines the applicable legal framework, the burden of proof, and the strategic options available. As the defender, your position dictates whether you are in a reactive posture, seeking to negate a claim brought against you, or in a proactive posture, seeking a declaratory judgment or counterclaim to assert your own rights.\n\nThe choice between defending against a claim or asserting one is fundamental. Defending against a claim involves addressing allegations of liability, breach, or wrongdoing. The legal framework will center on rebutting the claimant's evidence, challenging their legal standing, and raising applicable defenses such as limitation, estoppel, or force majeure. Asserting a claim, even from a defensive position, shifts the initiative. This involves framing your own cause of action, establishing its legal elements, and seeking affirmative relief.\n\nAre you defending against a claim or asserting one?"
-}

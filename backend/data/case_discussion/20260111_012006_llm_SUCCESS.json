@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-11T01:20:06.460647",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "QUESTION ONLY MODE - NO EXPLANATION ALLOWED.\n\nITERATION: 2 of 9\n\nKNOWN CONTEXT:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nEvidence types mentioned: invoice\nUser said: \"New\ntrademark registered in 2015 and there is another unregister. but used from 2013 . so how the un | yes, i have invoices and i can present the invoices\"\n\nASK THIS QUESTION DIRECTLY:\n\"What outcome are you seeking?\"\n\nRULES:\n- Output ONLY the question - nothing else\n- Maximum 30 words\n- Response must be a question end",
-  "response": "What specific legal outcome are you seeking regarding the 2013 unregistered trademark?"
-}

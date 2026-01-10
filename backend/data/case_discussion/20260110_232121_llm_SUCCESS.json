@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-10T23:21:21.459514",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are providing the FIRST RESPONSE in a legal consultation.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\n\n\nTASK:\n1. Start with the framework slice provided below\n2. Ask the question provided\n3. Total response: 150-250 words\n\nFRAMEWORK SLICE:\nUnder Section 34 of the Trade Marks Act, 1999, the rights of a prior user are protected against a later registered proprietor. The statutory defense is complete if continuous use predating registration is established. The leading authority i",
-  "response": "Under Section 34 of the Trade Marks Act, 1999, a proprietor of a registered trademark cannot interfere with the rights of a prior user. The provision grants a complete defense to a person who has continuously used an identical or similar mark for the same goods or services from a date prior to the use and registration by the registered proprietor. The Supreme Court in *Ramdev Food Products v. Arvindbhai* (2006) affirmed that honest concurrent use by a prior user is protected, and such a right is not merely a defense but can be asserted as a right in itself.\n\nThis foundational principle applies differently depending on whether you are in a defensive or offensive posture. Your strategic approach, evidence requirements, and legal arguments will diverge significantly.\n\nAre you defending against a claim or asserting one?"
-}

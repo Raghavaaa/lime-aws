@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-11T01:26:29.917079",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are initiating a STRATEGIC legal consultation.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\nUSER'S SITUATION:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"Top query \n\nNew\ntrademark registered in 2015 and there is another unregister. but used from 2013 . s\"\n\nFRAMEWORK CONTEXT (reference briefly, do not lecture):\nUnder Section 34 of the Trade Marks Act, 1999, the rights of a prior user are protected against a later registered proprietor. The statutory defen",
-  "response": "Section 34 of the Trade Marks Act, 1999 protects prior use rights. A registered 2015 mark is vulnerable to a prior user from 2013. The statutory defense is absolute if continuous prior use is proven.\n\nThe legal consequence is the potential cancellation of the 2015 registration. Your defense hinges entirely on demonstrating unbroken commercial use before their filing date. Documentary evidence creates this timeline.\n\nRamdev Food Products v. Arvindbhai establishes honest prior use as a complete defense. The burden is on you to evidence this use. The court scrutinizes the authenticity and continuity of your proof.\n\nWhat specific documents establish your commercial use for each year from 2013 onward?\nAre your invoices or GST returns consistently dated and addressed to customers?\nDo you have dated advertisements or catalogues showing the mark in trade?"
-}

@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-11T01:27:19.927833",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are a senior Indian legal consultant gathering specific information.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 3 of 9\n\nKNOWN CONTEXT:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nRelief sought: damages\nUser said: \"Top query \n\nNew\ntrademark registered in 2015 and there is another unregister. but used from 2013 . s | yes | want compensation or further usage of trademark\"\n\nFRAMEWORK CONTEXT:\nDocumentary evidence for prior use must establish: date of transaction (proving time",
-  "response": "Registration provides prima facie validity and exclusive rights from 2015. However, prior use from 2013 can challenge this under common law and Section 34 of the Trademarks Act. The registered owner's defense strategy depends on their evidence foundation.\n\nTheir argument's strength determines if they can negate your prior use claim. It dictates whether they hold an incontestable right or a vulnerable registration. The court's assessment of honest concurrent use may also be affected.\n\nWhat is the registered owner's strongest argument? Do they have evidence of their own earlier use, or are they relying solely on registration?\nWhat specific year does the registered owner claim their own first use began, if any?"
-}

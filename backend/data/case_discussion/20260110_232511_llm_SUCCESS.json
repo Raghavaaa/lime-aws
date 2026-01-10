@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-10T23:25:11.175856",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are providing the FIRST RESPONSE in a legal consultation.\n\nDOMAIN: general\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\n\n\nTASK:\n1. Start with the framework slice provided below\n2. Ask the question provided\n3. Total response: 150-250 words\n\nFRAMEWORK SLICE:\nApply the relevant legal framework for general matters.\n\nQUESTION TO ASK:\n\"Are you defending against a claim or asserting one?\"\n\nRemember: Establish the legal framework clearly, then ask the question. No acknowledgments.",
-  "response": "The initial step in any legal consultation is to establish the precise nature of the dispute. The applicable legal framework is determined by whether you are in an offensive or defensive posture. This distinction dictates the procedural rules, burden of proof, available remedies, and overall litigation strategy.\n\nIf you are asserting a claim, you are the claimant or plaintiff, initiating legal action to enforce a right or seek redress. The legal framework will focus on substantiating your cause of action.\n\nIf you are defending against a claim, you are the respondent or defendant, answering allegations made against you. The framework here centers on rebutting the claimant's case and raising permissible defenses.\n\nAre you defending against a claim or asserting one?"
-}

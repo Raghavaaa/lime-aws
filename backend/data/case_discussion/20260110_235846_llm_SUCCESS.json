@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-01-10T23:58:46.845001",
-  "status": "SUCCESS",
-  "status_code": 200,
-  "api_url": "https://api.deepseek.com/chat/completions",
-  "api_key_preview": "sk-9060755...",
-  "prompt_preview": "You are initiating a STRATEGIC legal consultation - NOT lecturing.\n\nDOMAIN: trademark\nCLIENT SIDE: defender\nITERATION: 1 of 9\n\nCRITICAL RULES:\n1. Do NOT dump legal framework at the start - lawyers know the law\n2. Identify the STRATEGIC PIVOT POINT for THIS specific fact pattern\n3. Reference law in ONE sentence max, then ask the DETERMINATIVE question\n\nUSER'S SITUATION:\nDates mentioned: 2015 (year), 2013 (year), 2013 (year)\nUser said: \"New trademark registered in 2015 and there is another unregis",
-  "response": "The determinative pivot is whether your 2013 use constitutes continuous, commercial, and public use sufficient to create a proprietary right prior to their 2015 registration date.\n\nA mere claim of use from 2013 is insufficient; the legal standard requires evidence of trade and public identification of the mark with your goods/services. What is the nature and volume of your commercial activity between 2013 and 2015\u2014do you have dated invoices, purchase orders, or advertising material demonstrating public marketplace engagement, or was the use sporadic, internal, or preparatory?"
-}

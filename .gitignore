@@ -1,10 +1,28 @@
+# Build artifacts
 *.enc
-pipeline_debug/
-package-lock.json
+.next/
 node_modules/
 venv/
 .venv/
 __pycache__/
+pipeline_debug/
+
+# Data folders - not code
+backend/data/
+backend/uploads/
+
+# Lock files
+package-lock.json
+
+# Environment
+.env
+.DS_Store
+
+# Debug/temp
 *.log
 *.sqlite
 *.db
+
+# Archives
+*.zip
+*.png
