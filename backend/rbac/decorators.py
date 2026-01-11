@@ -1,21 +1,20 @@
 """
 RBAC Decorators for FastAPI
-Provides @require_role, @require_permission, @require_tier decorators
+Provides @require_role, @require_permission decorators
+
+Roles:
+- CEO: Full system access
+- ADMIN: Administrative access (view/monitor only)
 
 Usage:
     @router.get("/admin/stats")
-    @require_role(Role.HEAD, Role.SYSTEM_ADMIN)
+    @require_role(Role.CEO, Role.ADMIN)
     async def get_stats(current_user: dict = Depends(get_current_user_with_role)):
         ...
 
-    @router.post("/research")
-    @require_permission(Permission.RESEARCH_CREATE)
-    async def create_research(current_user: dict = Depends(get_current_user_with_role)):
-        ...
-
-    @router.post("/tcre")
-    @require_tier(Tier.PREMIUM)
-    async def use_tcre(current_user: dict = Depends(get_current_user_with_role)):
+    @router.post("/config")
+    @require_permission(Permission.SYSTEM_CONFIG)
+    async def update_config(current_user: dict = Depends(get_current_user_with_role)):
         ...
 """
 import os
@@ -24,7 +23,7 @@ from functools import wraps
 from typing import Union, List, Callable, Any
 from fastapi import HTTPException, status, Depends, Request
 
-from rbac.models import Role, Tier, Permission, ROLE_PERMISSIONS
+from rbac.models import Role, Permission, ROLE_PERMISSIONS
 
 logger = logging.getLogger(__name__)
 
@@ -42,45 +41,34 @@ class RBACError(HTTPException):
         )
 
 
-async def get_user_role_from_db(clerk_user_id: str) -> dict:
+async def get_user_role_from_db(user_id: str) -> dict:
     """
-    Fetch user role and tier from database.
-    Returns dict with role, tier, and permissions.
+    Fetch user role from database.
+    Returns dict with role and permissions.
     """
     from db import get_client
 
     client = get_client()
     db = client.legalindia
-    collection = db.lawyers
+    collection = db.admin_users
 
-    lawyer = await collection.find_one({"clerk_user_id": clerk_user_id})
+    user = await collection.find_one({"user_id": user_id})
 
-    if not lawyer:
-        # New user - default to LAWYER_FREE
-        return {
-            "role": Role.LAWYER_FREE.value,
-            "tier": Tier.FREE.value,
-            "permissions": list(p.value for p in ROLE_PERMISSIONS.get(Role.LAWYER_FREE, set()))
-        }
+    if not user:
+        # Deny access for unknown users
+        raise RBACError("User not found in admin system", required="valid admin user")
 
-    role_str = lawyer.get("role", Role.LAWYER_FREE.value)
-    tier_str = lawyer.get("tier", Tier.FREE.value)
+    role_str = user.get("role", Role.ADMIN.value)
 
     try:
         role = Role(role_str)
     except ValueError:
-        role = Role.LAWYER_FREE
-
-    try:
-        tier = Tier(tier_str)
-    except ValueError:
-        tier = Tier.FREE
+        role = Role.ADMIN
 
     permissions = list(p.value for p in ROLE_PERMISSIONS.get(role, set()))
 
     return {
         "role": role.value,
-        "tier": tier.value,
         "permissions": permissions
     }
 
@@ -103,14 +91,13 @@ async def get_current_user_with_role(
     current_user = await verify_clerk_token(credentials, request)
 
     # Get role from database
-    clerk_user_id = current_user.get("clerk_user_id")
-    role_info = await get_user_role_from_db(clerk_user_id)
+    user_id = current_user.get("clerk_user_id") or current_user.get("user_id")
+    role_info = await get_user_role_from_db(user_id)
 
     # Merge user info with role info
     return {
         **current_user,
         "role": role_info["role"],
-        "tier": role_info["tier"],
         "permissions": role_info["permissions"]
     }
 
@@ -120,7 +107,7 @@ def require_role(*allowed_roles: Role):
     Decorator to require specific roles for a route.
 
     Usage:
-        @require_role(Role.HEAD, Role.SYSTEM_ADMIN)
+        @require_role(Role.CEO, Role.ADMIN)
         async def admin_route(current_user: dict = Depends(get_current_user_with_role)):
             ...
     """
@@ -133,17 +120,17 @@ def require_role(*allowed_roles: Role):
             if not current_user:
                 raise RBACError("User context not found", required="authentication")
 
-            user_role_str = current_user.get("role", Role.LAWYER_FREE.value)
+            user_role_str = current_user.get("role", Role.ADMIN.value)
 
             try:
                 user_role = Role(user_role_str)
             except ValueError:
-                user_role = Role.LAWYER_FREE
+                user_role = Role.ADMIN
 
             if user_role not in allowed_roles:
                 allowed_str = ", ".join(r.value for r in allowed_roles)
                 logger.warning(
-                    f"Role check failed: user={current_user.get('clerk_user_id')}, "
+                    f"Role check failed: user={current_user.get('user_id')}, "
                     f"role={user_role.value}, required={allowed_str}"
                 )
                 raise RBACError(
@@ -163,8 +150,8 @@ def require_permission(*required_permissions: Permission):
     Decorator to require specific permissions for a route.
 
     Usage:
-        @require_permission(Permission.RESEARCH_CREATE)
-        async def create_research(current_user: dict = Depends(get_current_user_with_role)):
+        @require_permission(Permission.SYSTEM_CONFIG)
+        async def update_config(current_user: dict = Depends(get_current_user_with_role)):
             ...
     """
     def decorator(func: Callable) -> Callable:
@@ -181,7 +168,7 @@ def require_permission(*required_permissions: Permission):
             if not required_set.issubset(user_permissions):
                 missing = required_set - user_permissions
                 logger.warning(
-                    f"Permission check failed: user={current_user.get('clerk_user_id')}, "
+                    f"Permission check failed: user={current_user.get('user_id')}, "
                     f"missing={missing}"
                 )
                 raise RBACError(
@@ -196,13 +183,13 @@ def require_permission(*required_permissions: Permission):
     return decorator
 
 
-def require_tier(required_tier: Tier):
+def require_ceo_only():
     """
-    Decorator to require a specific tier or higher.
+    Decorator to require CEO role only.
 
     Usage:
-        @require_tier(Tier.PREMIUM)
-        async def premium_feature(current_user: dict = Depends(get_current_user_with_role)):
+        @require_ceo_only()
+        async def ceo_action(current_user: dict = Depends(get_current_user_with_role)):
             ...
     """
     def decorator(func: Callable) -> Callable:
@@ -213,84 +200,16 @@ def require_tier(required_tier: Tier):
             if not current_user:
                 raise RBACError("User context not found", required="authentication")
 
-            user_tier_str = current_user.get("tier", Tier.FREE.value)
+            user_role_str = current_user.get("role")
 
-            try:
-                user_tier = Tier(user_tier_str)
-            except ValueError:
-                user_tier = Tier.FREE
-
-            # Tier hierarchy: PREMIUM > FREE
-            tier_level = {Tier.FREE: 0, Tier.PREMIUM: 1}
-            required_level = tier_level.get(required_tier, 0)
-            user_level = tier_level.get(user_tier, 0)
-
-            if user_level < required_level:
-                logger.info(
-                    f"Tier check failed: user={current_user.get('clerk_user_id')}, "
-                    f"tier={user_tier.value}, required={required_tier.value}"
-                )
-                raise HTTPException(
-                    status_code=status.HTTP_402_PAYMENT_REQUIRED,
-                    detail={
-                        "error": "upgrade_required",
-                        "message": f"This feature requires {required_tier.value} tier",
-                        "required_tier": required_tier.value,
-                        "current_tier": user_tier.value,
-                        "upgrade_url": "/pricing"
-                    }
-                )
-
-            return await func(*args, **kwargs)
-
-        return wrapper
-
-    return decorator
-
-
-def require_own_data(resource_id_param: str = "resource_id"):
-    """
-    Decorator to ensure user can only access their own data.
-
-    Usage:
-        @require_own_data(resource_id_param="lawyer_id")
-        async def get_my_data(lawyer_id: str, current_user: dict = Depends(...)):
-            ...
-    """
-    def decorator(func: Callable) -> Callable:
-        @wraps(func)
-        async def wrapper(*args, **kwargs):
-            current_user = kwargs.get("current_user")
-
-            if not current_user:
-                raise RBACError("User context not found", required="authentication")
-
-            # Get the resource ID from kwargs
-            resource_owner_id = kwargs.get(resource_id_param)
-            clerk_user_id = current_user.get("clerk_user_id")
-
-            # Admins cannot access individual user data
-            user_role_str = current_user.get("role", Role.LAWYER_FREE.value)
-            try:
-                user_role = Role(user_role_str)
-            except ValueError:
-                user_role = Role.LAWYER_FREE
-
-            if user_role in {Role.HEAD, Role.SYSTEM_ADMIN}:
-                raise RBACError(
-                    "Admin roles cannot access individual user data",
-                    required="lawyer role"
-                )
-
-            # For lawyers, verify ownership
-            if resource_owner_id and resource_owner_id != clerk_user_id:
+            if user_role_str != Role.CEO.value:
                 logger.warning(
-                    f"Cross-tenant access attempt: user={clerk_user_id}, "
-                    f"resource_owner={resource_owner_id}"
+                    f"CEO-only action attempted by non-CEO: user={current_user.get('user_id')}, "
+                    f"role={user_role_str}"
                 )
                 raise RBACError(
-                    "You can only access your own data",
-                    required="resource ownership"
+                    "This action requires CEO role",
+                    required="CEO"
                 )
 
             return await func(*args, **kwargs)
@@ -300,48 +219,46 @@ def require_own_data(resource_id_param: str = "resource_id"):
     return decorator
 
 
-# Dependency for injecting user with role
-async def get_current_lawyer(
+# Dependency for injecting admin user
+async def get_current_admin(
     current_user: dict = Depends(get_current_user_with_role)
 ) -> dict:
     """
-    Get current lawyer user. Blocks admin roles.
-    Use this for lawyer-only endpoints.
+    Get current admin user (CEO or ADMIN).
+    Use this for admin panel endpoints.
     """
-    user_role_str = current_user.get("role", Role.LAWYER_FREE.value)
+    user_role_str = current_user.get("role")
 
     try:
         user_role = Role(user_role_str)
     except ValueError:
-        user_role = Role.LAWYER_FREE
-
-    if user_role in {Role.HEAD, Role.SYSTEM_ADMIN}:
         raise RBACError(
-            "This endpoint is for lawyers only",
-            required="LAWYER_FREE or LAWYER_PREMIUM"
+            "Invalid role",
+            required="CEO or ADMIN"
+        )
+
+    if user_role not in {Role.CEO, Role.ADMIN}:
+        raise RBACError(
+            "This endpoint is for admins only",
+            required="CEO or ADMIN"
         )
 
     return current_user
 
 
-async def get_current_admin(
+async def get_current_ceo(
     current_user: dict = Depends(get_current_user_with_role)
 ) -> dict:
     """
-    Get current admin user. Blocks lawyer roles.
-    Use this for admin-only endpoints.
+    Get current CEO user.
+    Use this for CEO-only endpoints.
     """
-    user_role_str = current_user.get("role", Role.LAWYER_FREE.value)
+    user_role_str = current_user.get("role")
 
-    try:
-        user_role = Role(user_role_str)
-    except ValueError:
-        user_role = Role.LAWYER_FREE
-
-    if user_role not in {Role.HEAD, Role.SYSTEM_ADMIN}:
+    if user_role_str != Role.CEO.value:
         raise RBACError(
-            "This endpoint is for admins only",
-            required="HEAD or SYSTEM_ADMIN"
+            "This endpoint is for CEO only",
+            required="CEO"
         )
 
     return current_user

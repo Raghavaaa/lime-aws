@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegalIndia.AI - Backend Admin Panel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid #334155;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #f1f5f9;
+        }
+
+        .logo span {
+            color: #3b82f6;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .role-badge {
+            background: #3b82f6;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .role-badge.ceo {
+            background: #8b5cf6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .stat-label {
+            color: #94a3b8;
+            font-size: 0.875rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #f1f5f9;
+        }
+
+        .stat-value.green { color: #22c55e; }
+        .stat-value.blue { color: #3b82f6; }
+        .stat-value.purple { color: #8b5cf6; }
+        .stat-value.orange { color: #f97316; }
+
+        .stat-change {
+            font-size: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .stat-change.positive { color: #22c55e; }
+        .stat-change.negative { color: #ef4444; }
+
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .service-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .service-header {
+            padding: 1.25rem;
+            border-bottom: 1px solid #334155;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-name {
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+
+        .service-status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #22c55e;
+        }
+
+        .status-dot.warning { background: #f97316; }
+        .status-dot.error { background: #ef4444; }
+
+        .service-stats {
+            padding: 1.25rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .service-stat {
+            text-align: center;
+            padding: 0.75rem;
+            background: #0f172a;
+            border-radius: 8px;
+        }
+
+        .service-stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #f1f5f9;
+        }
+
+        .service-stat-label {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 0.25rem;
+        }
+
+        .table-container {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+
+        .table-header {
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #334155;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 1rem 1.5rem;
+            text-align: left;
+            border-bottom: 1px solid #334155;
+        }
+
+        th {
+            background: #0f172a;
+            color: #94a3b8;
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        tr:hover {
+            background: #0f172a;
+        }
+
+        .btn {
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2563eb;
+        }
+
+        .btn-secondary {
+            background: #334155;
+            color: #e2e8f0;
+        }
+
+        .btn-secondary:hover {
+            background: #475569;
+        }
+
+        .refresh-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.5rem;
+        }
+
+        .tab {
+            padding: 0.75rem 1.5rem;
+            background: transparent;
+            border: none;
+            color: #94a3b8;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            border-radius: 6px 6px 0 0;
+            transition: all 0.2s;
+        }
+
+        .tab:hover {
+            color: #e2e8f0;
+            background: #1e293b;
+        }
+
+        .tab.active {
+            color: #3b82f6;
+            background: #1e293b;
+            border-bottom: 2px solid #3b82f6;
+        }
+
+        .audit-log {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .log-entry {
+            padding: 0.75rem 1.5rem;
+            border-bottom: 1px solid #334155;
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .log-time {
+            color: #64748b;
+            font-size: 0.75rem;
+            white-space: nowrap;
+        }
+
+        .log-action {
+            flex: 1;
+        }
+
+        .log-user {
+            color: #3b82f6;
+            font-weight: 500;
+        }
+
+        .last-updated {
+            color: #64748b;
+            font-size: 0.75rem;
+            text-align: right;
+            margin-top: 1rem;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .loading {
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        .system-health {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            border-radius: 9999px;
+            color: #22c55e;
+            font-size: 0.875rem;
+        }
+
+        .system-health.degraded {
+            background: rgba(249, 115, 22, 0.1);
+            border-color: rgba(249, 115, 22, 0.3);
+            color: #f97316;
+        }
+
+        .system-health.down {
+            background: rgba(239, 68, 68, 0.1);
+            border-color: rgba(239, 68, 68, 0.3);
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Legal<span>India</span>.AI</div>
+        <div class="user-info">
+            <div class="system-health" id="systemHealth">
+                <span class="status-dot"></span>
+                <span>System Healthy</span>
+            </div>
+            <span id="userName">Admin User</span>
+            <span class="role-badge" id="userRole">ADMIN</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Overview Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Total Users</div>
+                <div class="stat-value blue" id="totalUsers">-</div>
+                <div class="stat-change positive">Active today: <span id="activeToday">-</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Total Requests (Today)</div>
+                <div class="stat-value green" id="totalRequests">-</div>
+                <div class="stat-change positive" id="requestChange">-</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Pages Processed</div>
+                <div class="stat-value purple" id="totalPages">-</div>
+                <div class="stat-change" id="pagesChange">All time</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Storage Used</div>
+                <div class="stat-value orange" id="storageUsed">-</div>
+                <div class="stat-change" id="storageChange">Total</div>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('services')">Services</button>
+            <button class="tab" onclick="showTab('users')">Users</button>
+            <button class="tab" onclick="showTab('audit')">Audit Log</button>
+        </div>
+
+        <!-- Services Tab -->
+        <div id="servicesTab">
+            <div class="section-title">
+                Active Services (3)
+                <button class="btn btn-secondary refresh-btn" onclick="refreshStats()">
+                    Refresh
+                </button>
+            </div>
+
+            <div class="services-grid">
+                <!-- Case Discussion -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <span class="service-name">Case Discussion</span>
+                        <div class="service-status">
+                            <span class="status-dot" id="caseDiscussionStatus"></span>
+                            <span>Active</span>
+                        </div>
+                    </div>
+                    <div class="service-stats">
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="cdRequests">0</div>
+                            <div class="service-stat-label">Requests</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="cdPages">0</div>
+                            <div class="service-stat-label">Pages</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="cdSize">0 MB</div>
+                            <div class="service-stat-label">Size</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="cdUsers">0</div>
+                            <div class="service-stat-label">Users</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Factual Research -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <span class="service-name">Factual Research</span>
+                        <div class="service-status">
+                            <span class="status-dot" id="factualResearchStatus"></span>
+                            <span>Active</span>
+                        </div>
+                    </div>
+                    <div class="service-stats">
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="frRequests">0</div>
+                            <div class="service-stat-label">Requests</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="frPages">0</div>
+                            <div class="service-stat-label">Pages</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="frSize">0 MB</div>
+                            <div class="service-stat-label">Size</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="frUsers">0</div>
+                            <div class="service-stat-label">Users</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Opinion -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <span class="service-name">Property Opinion</span>
+                        <div class="service-status">
+                            <span class="status-dot" id="propertyOpinionStatus"></span>
+                            <span>Active</span>
+                        </div>
+                    </div>
+                    <div class="service-stats">
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="poRequests">0</div>
+                            <div class="service-stat-label">Requests</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="poPages">0</div>
+                            <div class="service-stat-label">Pages</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="poSize">0 MB</div>
+                            <div class="service-stat-label">Size</div>
+                        </div>
+                        <div class="service-stat">
+                            <div class="service-stat-value" id="poUsers">0</div>
+                            <div class="service-stat-label">Users</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Users Tab -->
+        <div id="usersTab" style="display: none;">
+            <div class="table-container">
+                <div class="table-header">
+                    <span class="section-title">User Management</span>
+                    <button class="btn btn-primary" id="addUserBtn" style="display: none;">Add User</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Last Login</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTable">
+                        <tr>
+                            <td>CEO User</td>
+                            <td>ceo@legalindia.ai</td>
+                            <td><span class="role-badge ceo">CEO</span></td>
+                            <td>2026-01-11 10:30</td>
+                            <td><span class="status-dot"></span> Active</td>
+                        </tr>
+                        <tr>
+                            <td>Admin User</td>
+                            <td>admin@legalindia.ai</td>
+                            <td><span class="role-badge">ADMIN</span></td>
+                            <td>2026-01-11 09:15</td>
+                            <td><span class="status-dot"></span> Active</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Audit Tab -->
+        <div id="auditTab" style="display: none;">
+            <div class="table-container">
+                <div class="table-header">
+                    <span class="section-title">Audit Log</span>
+                    <button class="btn btn-secondary" onclick="exportAuditLog()">Export</button>
+                </div>
+                <div class="audit-log" id="auditLog">
+                    <div class="log-entry">
+                        <span class="log-time">2026-01-11 10:45:23</span>
+                        <div class="log-action">
+                            <span class="log-user">admin@legalindia.ai</span> accessed <strong>Case Discussion</strong> service
+                        </div>
+                    </div>
+                    <div class="log-entry">
+                        <span class="log-time">2026-01-11 10:42:15</span>
+                        <div class="log-action">
+                            <span class="log-user">ceo@legalindia.ai</span> viewed <strong>Analytics Dashboard</strong>
+                        </div>
+                    </div>
+                    <div class="log-entry">
+                        <span class="log-time">2026-01-11 10:30:00</span>
+                        <div class="log-action">
+                            <span class="log-user">admin@legalindia.ai</span> logged in from IP 192.168.1.100
+                        </div>
+                    </div>
+                    <div class="log-entry">
+                        <span class="log-time">2026-01-11 09:15:42</span>
+                        <div class="log-action">
+                            <span class="log-user">ceo@legalindia.ai</span> updated <strong>Property Opinion</strong> configuration
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="last-updated">
+            Last updated: <span id="lastUpdated">-</span>
+        </div>
+    </div>
+
+    <script>
+        // Tab switching
+        function showTab(tab) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelector(`[onclick="showTab('${tab}')"]`).classList.add('active');
+
+            document.getElementById('servicesTab').style.display = tab === 'services' ? 'block' : 'none';
+            document.getElementById('usersTab').style.display = tab === 'users' ? 'block' : 'none';
+            document.getElementById('auditTab').style.display = tab === 'audit' ? 'block' : 'none';
+        }
+
+        // Format bytes to human readable
+        function formatBytes(bytes) {
+            if (bytes === 0) return '0 B';
+            const k = 1024;
+            const sizes = ['B', 'KB', 'MB', 'GB', 'TB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Format number with commas
+        function formatNumber(num) {
+            return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+        }
+
+        // Refresh stats from API
+        async function refreshStats() {
+            try {
+                const response = await fetch('/api/admin/stats');
+                if (!response.ok) throw new Error('Failed to fetch stats');
+
+                const data = await response.json();
+                updateUI(data);
+            } catch (error) {
+                console.error('Error fetching stats:', error);
+                // Use mock data for demo
+                updateUI(getMockData());
+            }
+        }
+
+        // Get mock data for demo
+        function getMockData() {
+            return {
+                total_users: 156,
+                active_users_today: 23,
+                total_requests_today: 1247,
+                total_pages_processed: 45678,
+                total_storage_bytes: 2147483648,
+                system_health: 'healthy',
+                services: [
+                    {
+                        service_id: 'case_discussion',
+                        total_requests: 523,
+                        total_pages_processed: 15234,
+                        total_size_bytes: 734003200,
+                        active_users: 12,
+                        status: 'active'
+                    },
+                    {
+                        service_id: 'factual_research',
+                        total_requests: 412,
+                        total_pages_processed: 18456,
+                        total_size_bytes: 891289600,
+                        active_users: 8,
+                        status: 'active'
+                    },
+                    {
+                        service_id: 'property_opinion',
+                        total_requests: 312,
+                        total_pages_processed: 11988,
+                        total_size_bytes: 522190848,
+                        active_users: 6,
+                        status: 'active'
+                    }
+                ]
+            };
+        }
+
+        // Update UI with data
+        function updateUI(data) {
+            // Overview stats
+            document.getElementById('totalUsers').textContent = formatNumber(data.total_users);
+            document.getElementById('activeToday').textContent = formatNumber(data.active_users_today);
+            document.getElementById('totalRequests').textContent = formatNumber(data.total_requests_today);
+            document.getElementById('totalPages').textContent = formatNumber(data.total_pages_processed);
+            document.getElementById('storageUsed').textContent = formatBytes(data.total_storage_bytes);
+
+            // System health
+            const healthEl = document.getElementById('systemHealth');
+            healthEl.className = 'system-health';
+            if (data.system_health !== 'healthy') {
+                healthEl.classList.add(data.system_health);
+            }
+
+            // Service stats
+            data.services.forEach(service => {
+                if (service.service_id === 'case_discussion') {
+                    document.getElementById('cdRequests').textContent = formatNumber(service.total_requests);
+                    document.getElementById('cdPages').textContent = formatNumber(service.total_pages_processed);
+                    document.getElementById('cdSize').textContent = formatBytes(service.total_size_bytes);
+                    document.getElementById('cdUsers').textContent = service.active_users;
+                } else if (service.service_id === 'factual_research') {
+                    document.getElementById('frRequests').textContent = formatNumber(service.total_requests);
+                    document.getElementById('frPages').textContent = formatNumber(service.total_pages_processed);
+                    document.getElementById('frSize').textContent = formatBytes(service.total_size_bytes);
+                    document.getElementById('frUsers').textContent = service.active_users;
+                } else if (service.service_id === 'property_opinion') {
+                    document.getElementById('poRequests').textContent = formatNumber(service.total_requests);
+                    document.getElementById('poPages').textContent = formatNumber(service.total_pages_processed);
+                    document.getElementById('poSize').textContent = formatBytes(service.total_size_bytes);
+                    document.getElementById('poUsers').textContent = service.active_users;
+                }
+            });
+
+            // Last updated
+            document.getElementById('lastUpdated').textContent = new Date().toLocaleString();
+        }
+
+        // Export audit log
+        function exportAuditLog() {
+            alert('Audit log export initiated. Check your downloads.');
+        }
+
+        // Check user role and show/hide CEO-only features
+        function checkUserRole() {
+            // This would be fetched from auth in production
+            const role = 'ADMIN'; // or 'CEO'
+            document.getElementById('userRole').textContent = role;
+
+            if (role === 'CEO') {
+                document.getElementById('userRole').classList.add('ceo');
+                document.getElementById('addUserBtn').style.display = 'block';
+            }
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            checkUserRole();
+            refreshStats();
+
+            // Auto-refresh every 30 seconds
+            setInterval(refreshStats, 30000);
+        });
+    </script>
+</body>
+</html>

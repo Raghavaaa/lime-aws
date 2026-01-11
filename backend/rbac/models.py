@@ -1,12 +1,15 @@
 """
-RBAC Models - Role, Tier, and Permission Definitions
-Based on LegalIndia.AI Data Isolation & RBAC Meta-Architecture
+RBAC Models - Simplified Role and Permission Definitions
+LegalIndia.AI Admin Panel
 
-Role Hierarchy:
-- HEAD: Business intelligence, k-anonymized aggregates only, pricing control
-- SYSTEM_ADMIN: Infrastructure monitoring, system metrics, no user PII
-- LAWYER_FREE: End user with basic tier limits
-- LAWYER_PREMIUM: End user with premium tier limits
+Roles:
+- CEO: Full access to all services, analytics, and system management
+- ADMIN: Service management, user management, analytics view
+
+Active Services:
+1. case_discussion - Legal case discussion and analysis
+2. factual_research - Factual legal research engine
+3. property_opinion - Property title opinion generation
 """
 from enum import Enum
 from typing import Set, Dict, List, Optional
@@ -15,95 +18,114 @@ from datetime import datetime
 
 
 class Role(str, Enum):
-    """System roles with strict separation of concerns."""
-    HEAD = "HEAD"                    # Business intelligence (no raw PII)
-    SYSTEM_ADMIN = "SYSTEM_ADMIN"    # Infrastructure (no raw PII)
-    LAWYER_FREE = "LAWYER_FREE"      # Free tier lawyer
-    LAWYER_PREMIUM = "LAWYER_PREMIUM"  # Premium tier lawyer
-
-
-class Tier(str, Enum):
-    """Usage tiers for lawyers."""
-    FREE = "FREE"
-    PREMIUM = "PREMIUM"
+    """System roles - simplified hierarchy."""
+    CEO = "CEO"          # Full system access
+    ADMIN = "ADMIN"      # Administrative access
 
 
 class Permission(str, Enum):
     """Granular permissions for RBAC."""
-    # Lawyer permissions
-    RESEARCH_CREATE = "research:create"
-    RESEARCH_READ = "research:read"
-    CASE_DISCUSSION_CREATE = "case_discussion:create"
-    CASE_DISCUSSION_READ = "case_discussion:read"
-    OPINION_CREATE = "opinion:create"
-    OPINION_READ = "opinion:read"
-    DOCUMENT_UPLOAD = "document:upload"
-    DOCUMENT_READ = "document:read"
-    HISTORY_READ = "history:read"
-    PROFILE_UPDATE = "profile:update"
+    # Service permissions - Case Discussion
+    CASE_DISCUSSION_VIEW = "case_discussion:view"
+    CASE_DISCUSSION_MANAGE = "case_discussion:manage"
+    CASE_DISCUSSION_STATS = "case_discussion:stats"
 
-    # Premium-only permissions
-    TCRE_ALGORITHM = "tcre:use"           # Truth Convergence Research Engine
-    BULK_EXPORT = "export:bulk"
-    PRIVATE_TEMPLATES = "templates:private"
-    PRIORITY_PROCESSING = "processing:priority"
+    # Service permissions - Factual Research
+    FACTUAL_RESEARCH_VIEW = "factual_research:view"
+    FACTUAL_RESEARCH_MANAGE = "factual_research:manage"
+    FACTUAL_RESEARCH_STATS = "factual_research:stats"
 
-    # Admin permissions (k-anonymized data only)
-    ANALYTICS_VIEW = "analytics:view"      # k-anonymized aggregates
-    PRICING_MANAGE = "pricing:manage"      # Tier pricing control
+    # Service permissions - Property Opinion
+    PROPERTY_OPINION_VIEW = "property_opinion:view"
+    PROPERTY_OPINION_MANAGE = "property_opinion:manage"
+    PROPERTY_OPINION_STATS = "property_opinion:stats"
 
-    # System admin permissions (no PII)
-    SYSTEM_MONITOR = "system:monitor"      # Infrastructure metrics
-    SYSTEM_CONFIG = "system:config"        # System configuration
-    AUDIT_VIEW_SYSTEM = "audit:view_system"  # Anonymized system logs
+    # Analytics permissions
+    ANALYTICS_VIEW = "analytics:view"
+    ANALYTICS_EXPORT = "analytics:export"
+
+    # User management
+    USERS_VIEW = "users:view"
+    USERS_MANAGE = "users:manage"
+
+    # System permissions
+    SYSTEM_MONITOR = "system:monitor"
+    SYSTEM_CONFIG = "system:config"
+    AUDIT_VIEW = "audit:view"
+
+    # Admin panel
+    ADMIN_PANEL_ACCESS = "admin_panel:access"
 
 
 # Role -> Permissions mapping
 ROLE_PERMISSIONS: Dict[Role, Set[Permission]] = {
-    Role.HEAD: {
+    Role.CEO: {
+        # All service permissions
+        Permission.CASE_DISCUSSION_VIEW,
+        Permission.CASE_DISCUSSION_MANAGE,
+        Permission.CASE_DISCUSSION_STATS,
+        Permission.FACTUAL_RESEARCH_VIEW,
+        Permission.FACTUAL_RESEARCH_MANAGE,
+        Permission.FACTUAL_RESEARCH_STATS,
+        Permission.PROPERTY_OPINION_VIEW,
+        Permission.PROPERTY_OPINION_MANAGE,
+        Permission.PROPERTY_OPINION_STATS,
+        # Analytics
         Permission.ANALYTICS_VIEW,
-        Permission.PRICING_MANAGE,
-        Permission.SYSTEM_MONITOR,  # Can see system health
-    },
-
-    Role.SYSTEM_ADMIN: {
+        Permission.ANALYTICS_EXPORT,
+        # User management
+        Permission.USERS_VIEW,
+        Permission.USERS_MANAGE,
+        # System
         Permission.SYSTEM_MONITOR,
         Permission.SYSTEM_CONFIG,
-        Permission.AUDIT_VIEW_SYSTEM,
+        Permission.AUDIT_VIEW,
+        # Admin panel
+        Permission.ADMIN_PANEL_ACCESS,
     },
 
-    Role.LAWYER_FREE: {
-        Permission.RESEARCH_CREATE,
-        Permission.RESEARCH_READ,
-        Permission.CASE_DISCUSSION_CREATE,
-        Permission.CASE_DISCUSSION_READ,
-        Permission.OPINION_CREATE,
-        Permission.OPINION_READ,
-        Permission.DOCUMENT_UPLOAD,
-        Permission.DOCUMENT_READ,
-        Permission.HISTORY_READ,
-        Permission.PROFILE_UPDATE,
-    },
-
-    Role.LAWYER_PREMIUM: {
-        # All free tier permissions
-        Permission.RESEARCH_CREATE,
-        Permission.RESEARCH_READ,
-        Permission.CASE_DISCUSSION_CREATE,
-        Permission.CASE_DISCUSSION_READ,
-        Permission.OPINION_CREATE,
-        Permission.OPINION_READ,
-        Permission.DOCUMENT_UPLOAD,
-        Permission.DOCUMENT_READ,
-        Permission.HISTORY_READ,
-        Permission.PROFILE_UPDATE,
-        # Premium-only permissions
-        Permission.TCRE_ALGORITHM,
-        Permission.BULK_EXPORT,
-        Permission.PRIVATE_TEMPLATES,
-        Permission.PRIORITY_PROCESSING,
+    Role.ADMIN: {
+        # Service view and stats (no manage for CEO-level changes)
+        Permission.CASE_DISCUSSION_VIEW,
+        Permission.CASE_DISCUSSION_STATS,
+        Permission.FACTUAL_RESEARCH_VIEW,
+        Permission.FACTUAL_RESEARCH_STATS,
+        Permission.PROPERTY_OPINION_VIEW,
+        Permission.PROPERTY_OPINION_STATS,
+        # Analytics view only
+        Permission.ANALYTICS_VIEW,
+        # User view only
+        Permission.USERS_VIEW,
+        # System monitor only
+        Permission.SYSTEM_MONITOR,
+        Permission.AUDIT_VIEW,
+        # Admin panel
+        Permission.ADMIN_PANEL_ACCESS,
     },
 }
+
+
+# Active services configuration
+ACTIVE_SERVICES = [
+    {
+        "id": "case_discussion",
+        "name": "Case Discussion",
+        "description": "Legal case discussion and analysis module",
+        "status": "active",
+    },
+    {
+        "id": "factual_research",
+        "name": "Factual Research",
+        "description": "Factual legal research engine",
+        "status": "active",
+    },
+    {
+        "id": "property_opinion",
+        "name": "Property Opinion",
+        "description": "Property title opinion generation",
+        "status": "active",
+    },
+]
 
 
 def get_role_permissions(role: Role) -> Set[Permission]:
@@ -116,32 +138,30 @@ def has_permission(role: Role, permission: Permission) -> bool:
     return permission in ROLE_PERMISSIONS.get(role, set())
 
 
-def is_admin_role(role: Role) -> bool:
-    """Check if role is an admin role (HEAD or SYSTEM_ADMIN)."""
-    return role in {Role.HEAD, Role.SYSTEM_ADMIN}
+def is_ceo(role: Role) -> bool:
+    """Check if role is CEO."""
+    return role == Role.CEO
 
 
-def is_lawyer_role(role: Role) -> bool:
-    """Check if role is a lawyer role."""
-    return role in {Role.LAWYER_FREE, Role.LAWYER_PREMIUM}
+def is_admin(role: Role) -> bool:
+    """Check if role is ADMIN or CEO."""
+    return role in {Role.CEO, Role.ADMIN}
 
 
-def get_tier_from_role(role: Role) -> Optional[Tier]:
-    """Get tier for lawyer roles."""
-    if role == Role.LAWYER_FREE:
-        return Tier.FREE
-    elif role == Role.LAWYER_PREMIUM:
-        return Tier.PREMIUM
-    return None
+def get_active_services() -> List[dict]:
+    """Get list of active services."""
+    return ACTIVE_SERVICES
 
 
 class UserRoleInfo(BaseModel):
     """User role information returned from auth."""
-    clerk_user_id: str
+    user_id: str
     email: str
+    name: Optional[str] = None
     role: Role
-    tier: Optional[Tier] = None
     permissions: Set[str] = set()
+    created_at: Optional[datetime] = None
+    last_login: Optional[datetime] = None
 
     class Config:
         use_enum_values = True
@@ -153,47 +173,66 @@ class AuditEvent(BaseModel):
     timestamp: datetime
     event_type: str
     actor_id: str
-    actor_id_hash: str  # SHA256 hash for admin views
     actor_email: Optional[str] = None
     actor_role: str
-    target_resource: str
-    target_id: Optional[str] = None
-    target_owner_id: Optional[str] = None
+    action: str
+    resource: str
+    resource_id: Optional[str] = None
     ip_address: Optional[str] = None
+    user_agent: Optional[str] = None
     metadata: Dict = {}
 
     class Config:
         json_schema_extra = {
             "example": {
                 "event_id": "evt_abc123",
-                "timestamp": "2026-01-02T10:00:00Z",
-                "event_type": "research:create",
+                "timestamp": "2026-01-11T10:00:00Z",
+                "event_type": "service:access",
                 "actor_id": "user_xyz",
-                "actor_id_hash": "a1b2c3...",
-                "actor_role": "LAWYER_FREE",
-                "target_resource": "research",
+                "actor_role": "ADMIN",
+                "action": "view",
+                "resource": "case_discussion",
                 "ip_address": "192.168.1.1"
             }
         }
 
 
-class UsageMetric(BaseModel):
-    """Usage tracking for quota enforcement."""
-    clerk_user_id: str
-    action_type: str  # research, case_discussion, opinion_generation
-    period: str       # "2026-01" format
-    count: int = 0
-    limit: int
+class ServiceStats(BaseModel):
+    """Service usage statistics."""
+    service_id: str
+    service_name: str
+    total_requests: int = 0
+    total_pages_processed: int = 0
+    total_size_bytes: int = 0
+    active_users: int = 0
+    avg_response_time_ms: float = 0.0
+    error_rate: float = 0.0
     last_updated: datetime
 
     class Config:
         json_schema_extra = {
             "example": {
-                "clerk_user_id": "user_xyz",
-                "action_type": "research",
-                "period": "2026-01",
-                "count": 15,
-                "limit": 25,
-                "last_updated": "2026-01-02T10:00:00Z"
+                "service_id": "case_discussion",
+                "service_name": "Case Discussion",
+                "total_requests": 1500,
+                "total_pages_processed": 4500,
+                "total_size_bytes": 157286400,
+                "active_users": 25,
+                "avg_response_time_ms": 245.5,
+                "error_rate": 0.02,
+                "last_updated": "2026-01-11T10:00:00Z"
             }
         }
+
+
+class SystemOverview(BaseModel):
+    """System overview for admin panel."""
+    total_users: int = 0
+    active_users_today: int = 0
+    total_requests_today: int = 0
+    total_pages_processed: int = 0
+    total_storage_bytes: int = 0
+    services: List[ServiceStats] = []
+    system_health: str = "healthy"  # healthy, degraded, down
+    uptime_percentage: float = 99.9
+    last_updated: datetime
