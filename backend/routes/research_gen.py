@@ -131,8 +131,27 @@ async def call_llm(context: str, user_input: str, max_tokens: int = 800) -> Dict
 
             if response.status_code == 200:
                 data = response.json()
+                choices = data.get("choices", [])
+                if not choices or not isinstance(choices, list):
+                    logger.warning("DeepSeek returned empty or invalid choices array")
+                    return {
+                        "answer": context,
+                        "tokens_used": data.get("usage", {}).get("total_tokens", 0),
+                        "model": "deepseek-chat",
+                        "error_detail": "Empty choices in API response"
+                    }
+                message = choices[0].get("message", {})
+                content = message.get("content", "")
+                if not content:
+                    logger.warning("DeepSeek returned empty content in message")
+                    return {
+                        "answer": context,
+                        "tokens_used": data.get("usage", {}).get("total_tokens", 0),
+                        "model": "deepseek-chat",
+                        "error_detail": "Empty content in API response"
+                    }
                 return {
-                    "answer": data["choices"][0]["message"]["content"],
+                    "answer": content,
                     "tokens_used": data.get("usage", {}).get("total_tokens", 0),
                     "model": "deepseek-chat"
                 }
